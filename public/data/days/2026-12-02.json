@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-02",
-  "updatedAt": "2026-11-26T19:36:56.005Z",
+  "updatedAt": "2026-11-28T18:13:01.430Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "06",
+    "id": "04",
     "date": "02.12",
-    "now": "2026-11-26 20:34:00",
+    "now": "2026-11-28 19:12:11",
     "info": [],
     "repertoire": [
       {
@@ -46,8 +46,8 @@
           "imdb": {
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
-            "rating": 6.9,
-            "votes": 2256
+            "rating": 7,
+            "votes": 2730
           },
           "filmweb": {
             "id": "10113103",
@@ -57,7 +57,7 @@
               "Dramat"
             ],
             "rating": 5.7,
-            "votes": 660
+            "votes": 716
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -67,7 +67,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 151,
+            "criticsVotes": 158,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -105,25 +105,25 @@
         "description": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "shortDescription": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "genres": [
-          "Biograficzny",
-          "Dramat obyczajowy"
+          "Dramat obyczajowy",
+          "Biograficzny"
         ],
         "external": {
           "imdb": {
             "id": "tt35571123",
             "url": "https://www.imdb.com/title/tt35571123/",
-            "rating": 6.6,
-            "votes": 77
+            "rating": 6.7,
+            "votes": 80
           },
           "filmweb": {
             "id": "10065018",
             "url": "https://www.filmweb.pl/film/Nasza+rewolucja-2026-10065018",
             "genres": [
-              "Biograficzny",
-              "Dramat obyczajowy"
+              "Dramat obyczajowy",
+              "Biograficzny"
             ],
             "rating": 6.4,
-            "votes": 2056
+            "votes": 2126
           },
           "rottenTomatoes": null
         },
@@ -168,7 +168,7 @@
             "id": "tt38468551",
             "url": "https://www.imdb.com/title/tt38468551/",
             "rating": 5.5,
-            "votes": 92
+            "votes": 94
           },
           "filmweb": {
             "id": "10121239",
@@ -176,8 +176,8 @@
             "genres": [
               "Dramat"
             ],
-            "rating": 5.7,
-            "votes": 410
+            "rating": 5.6,
+            "votes": 413
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/la_perra",
@@ -233,7 +233,7 @@
             "id": "tt13609648",
             "url": "https://www.imdb.com/title/tt13609648/",
             "rating": 7.2,
-            "votes": 13664
+            "votes": 13808
           },
           "filmweb": {
             "id": "10087170",
@@ -243,7 +243,7 @@
               "Melodramat"
             ],
             "rating": 7.1,
-            "votes": 3956
+            "votes": 3967
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/sense_and_sensibility_2026",
@@ -298,7 +298,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 865
+            "votes": 866
           },
           "filmweb": {
             "id": "10110275",
@@ -307,7 +307,7 @@
               "Dokumentalny"
             ],
             "rating": 7.5,
-            "votes": 879
+            "votes": 1020
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -362,7 +362,7 @@
             "id": "tt23782554",
             "url": "https://www.imdb.com/title/tt23782554/",
             "rating": 6.9,
-            "votes": 272
+            "votes": 273
           },
           "filmweb": {
             "id": "10058003",
@@ -371,7 +371,7 @@
               "Dramat"
             ],
             "rating": 6.6,
-            "votes": 129
+            "votes": 130
           },
           "rottenTomatoes": null
         },
@@ -416,7 +416,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 27930
+            "votes": 29071
           },
           "filmweb": {
             "id": "10075493",
@@ -426,7 +426,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 5791
+            "votes": 6252
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -481,8 +481,8 @@
           "imdb": {
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
-            "rating": 6.9,
-            "votes": 2256
+            "rating": 7,
+            "votes": 2730
           },
           "filmweb": {
             "id": "10113103",
@@ -492,7 +492,7 @@
               "Dramat"
             ],
             "rating": 5.7,
-            "votes": 660
+            "votes": 716
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -502,7 +502,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 151,
+            "criticsVotes": 158,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -547,7 +547,7 @@
             "id": "tt33451014",
             "url": "https://www.imdb.com/title/tt33451014/",
             "rating": 7.2,
-            "votes": 4626
+            "votes": 4659
           },
           "filmweb": {
             "id": "10084250",
@@ -556,7 +556,7 @@
               "Dramat"
             ],
             "rating": 7.2,
-            "votes": 949
+            "votes": 953
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_beloved_2026",
@@ -611,8 +611,8 @@
           "imdb": {
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
-            "rating": 6.9,
-            "votes": 2256
+            "rating": 7,
+            "votes": 2730
           },
           "filmweb": {
             "id": "10113103",
@@ -622,7 +622,7 @@
               "Dramat"
             ],
             "rating": 5.7,
-            "votes": 660
+            "votes": 716
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -632,7 +632,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 151,
+            "criticsVotes": 158,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -678,7 +678,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 27930
+            "votes": 29071
           },
           "filmweb": {
             "id": "10075493",
@@ -688,7 +688,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 5791
+            "votes": 6252
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",

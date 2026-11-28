@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-11-29",
-  "updatedAt": "2026-11-26T19:36:56.005Z",
+  "updatedAt": "2026-11-28T18:13:01.430Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "03",
+    "id": "01",
     "date": "29.11",
-    "now": "2026-11-26 20:33:59",
+    "now": "2026-11-28 19:12:07",
     "info": [],
     "repertoire": [
       {
@@ -41,23 +41,25 @@
         "description": "Kiedy Boże Narodzenie zostaje odwołane, rezolutny ptaszek Pikkuli wyrusza z przyjaciółmi na zimową przygodę, aby odnaleźć Świątecznego Renifera i przywrócić magię świąt.",
         "shortDescription": "Kiedy Boże Narodzenie zostaje odwołane, rezolutny ptaszek Pikkuli wyrusza z przyjaciółmi na zimową przygodę, aby odnaleźć Świątecznego Renifera i przywrócić magię świąt.",
         "genres": [
-          "Animacja"
+          "Animacja",
+          "Świąteczny"
         ],
         "external": {
           "imdb": {
             "id": "tt48314447",
             "url": "https://www.imdb.com/title/tt48314447/",
             "rating": 6.6,
-            "votes": 14
+            "votes": 16
           },
           "filmweb": {
             "id": "10133435",
             "url": "https://www.filmweb.pl/film/Pikkuli+i+%C5%9Awi%C4%85teczny+Renifer-2026-10133435",
             "genres": [
-              "Animacja"
+              "Animacja",
+              "Świąteczny"
             ],
-            "rating": 5.5,
-            "votes": 4
+            "rating": 5.6,
+            "votes": 8
           },
           "rottenTomatoes": null
         },
@@ -114,7 +116,7 @@
               "Przygodowy"
             ],
             "rating": 7.4,
-            "votes": 36
+            "votes": 38
           },
           "rottenTomatoes": null
         },
@@ -248,7 +250,7 @@
             "id": "tt45368240",
             "url": "https://www.imdb.com/title/tt45368240/",
             "rating": 8.9,
-            "votes": 47644
+            "votes": 53059
           },
           "filmweb": {
             "id": "10133825",
@@ -257,7 +259,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 27391
+            "votes": 28204
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -268,7 +270,7 @@
               "Lance Oppenheim"
             ],
             "criticsRating": null,
-            "criticsVotes": 254,
+            "criticsVotes": 257,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -306,25 +308,25 @@
         "description": "Dzieło Prusa od blisko 140 lat rozpala emocje i wyobraźnię kolejnych pokoleń. Teraz ta ponadczasowa historia trafia na wielki ekran w nowej, spektakularnej, filmowej odsłonie.",
         "shortDescription": "Dzieło Prusa od blisko 140 lat rozpala emocje i wyobraźnię kolejnych pokoleń. Teraz ta ponadczasowa historia trafia na wielki ekran w nowej, spektakularnej, filmowej odsłonie.",
         "genres": [
-          "Dramat obyczajowy",
-          "Kostiumowy"
+          "Kostiumowy",
+          "Dramat obyczajowy"
         ],
         "external": {
           "imdb": {
             "id": "tt37082105",
             "url": "https://www.imdb.com/title/tt37082105/",
             "rating": 7.7,
-            "votes": 1784
+            "votes": 1793
           },
           "filmweb": {
             "id": "10057628",
             "url": "https://www.filmweb.pl/film/Lalka-2026-10057628",
             "genres": [
-              "Dramat obyczajowy",
-              "Kostiumowy"
+              "Kostiumowy",
+              "Dramat obyczajowy"
             ],
             "rating": 7.7,
-            "votes": 43733
+            "votes": 43942
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/lalka",
@@ -380,7 +382,7 @@
             "id": "tt13609648",
             "url": "https://www.imdb.com/title/tt13609648/",
             "rating": 7.2,
-            "votes": 13664
+            "votes": 13808
           },
           "filmweb": {
             "id": "10087170",
@@ -390,7 +392,7 @@
               "Melodramat"
             ],
             "rating": 7.1,
-            "votes": 3956
+            "votes": 3967
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/sense_and_sensibility_2026",
@@ -438,25 +440,25 @@
         "description": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "shortDescription": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "genres": [
-          "Biograficzny",
-          "Dramat obyczajowy"
+          "Dramat obyczajowy",
+          "Biograficzny"
         ],
         "external": {
           "imdb": {
             "id": "tt35571123",
             "url": "https://www.imdb.com/title/tt35571123/",
-            "rating": 6.6,
-            "votes": 77
+            "rating": 6.7,
+            "votes": 80
           },
           "filmweb": {
             "id": "10065018",
             "url": "https://www.filmweb.pl/film/Nasza+rewolucja-2026-10065018",
             "genres": [
-              "Biograficzny",
-              "Dramat obyczajowy"
+              "Dramat obyczajowy",
+              "Biograficzny"
             ],
             "rating": 6.4,
-            "votes": 2056
+            "votes": 2126
           },
           "rottenTomatoes": null
         },
@@ -501,7 +503,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 27930
+            "votes": 29071
           },
           "filmweb": {
             "id": "10075493",
@@ -511,7 +513,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 5791
+            "votes": 6252
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -566,8 +568,8 @@
           "imdb": {
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
-            "rating": 6.9,
-            "votes": 2256
+            "rating": 7,
+            "votes": 2730
           },
           "filmweb": {
             "id": "10113103",
@@ -577,7 +579,7 @@
               "Dramat"
             ],
             "rating": 5.7,
-            "votes": 660
+            "votes": 716
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -587,7 +589,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 151,
+            "criticsVotes": 158,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -633,7 +635,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 27930
+            "votes": 29071
           },
           "filmweb": {
             "id": "10075493",
@@ -643,7 +645,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 5791
+            "votes": 6252
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -746,7 +748,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 865
+            "votes": 866
           },
           "filmweb": {
             "id": "10110275",
@@ -755,7 +757,7 @@
               "Dokumentalny"
             ],
             "rating": 7.5,
-            "votes": 879
+            "votes": 1020
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -803,25 +805,25 @@
         "description": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "shortDescription": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "genres": [
-          "Biograficzny",
-          "Dramat obyczajowy"
+          "Dramat obyczajowy",
+          "Biograficzny"
         ],
         "external": {
           "imdb": {
             "id": "tt35571123",
             "url": "https://www.imdb.com/title/tt35571123/",
-            "rating": 6.6,
-            "votes": 77
+            "rating": 6.7,
+            "votes": 80
           },
           "filmweb": {
             "id": "10065018",
             "url": "https://www.filmweb.pl/film/Nasza+rewolucja-2026-10065018",
             "genres": [
-              "Biograficzny",
-              "Dramat obyczajowy"
+              "Dramat obyczajowy",
+              "Biograficzny"
             ],
             "rating": 6.4,
-            "votes": 2056
+            "votes": 2126
           },
           "rottenTomatoes": null
         },
@@ -866,7 +868,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 27930
+            "votes": 29071
           },
           "filmweb": {
             "id": "10075493",
@@ -876,7 +878,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 5791
+            "votes": 6252
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -931,8 +933,8 @@
           "imdb": {
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
-            "rating": 6.9,
-            "votes": 2256
+            "rating": 7,
+            "votes": 2730
           },
           "filmweb": {
             "id": "10113103",
@@ -942,7 +944,7 @@
               "Dramat"
             ],
             "rating": 5.7,
-            "votes": 660
+            "votes": 716
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -952,7 +954,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 151,
+            "criticsVotes": 158,
             "audienceRating": null,
             "audienceVotes": null
           }

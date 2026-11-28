@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-15",
-  "updatedAt": "2026-11-26T19:36:56.005Z",
+  "updatedAt": "2026-11-28T18:13:01.430Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "19",
+    "id": "17",
     "date": "15.12",
-    "now": "2026-11-26 20:35:32",
+    "now": "2026-11-28 19:12:27",
     "info": [],
     "repertoire": [
       {
@@ -58,7 +58,7 @@
               "Romans"
             ],
             "rating": 7.1,
-            "votes": 6083
+            "votes": 6086
           },
           "rottenTomatoes": null
         },

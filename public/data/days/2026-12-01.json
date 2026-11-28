@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-01",
-  "updatedAt": "2026-11-26T19:36:56.005Z",
+  "updatedAt": "2026-11-28T18:13:01.430Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "05",
+    "id": "03",
     "date": "01.12",
-    "now": "2026-11-26 20:34:19",
+    "now": "2026-11-28 19:12:10",
     "info": [],
     "repertoire": [
       {
@@ -46,7 +46,7 @@
             "id": "tt36364208",
             "url": "https://www.imdb.com/title/tt36364208/",
             "rating": 6.8,
-            "votes": 142
+            "votes": 145
           },
           "filmweb": {
             "id": "10090938",
@@ -54,8 +54,8 @@
             "genres": [
               "Dramat obyczajowy"
             ],
-            "rating": 6,
-            "votes": 84
+            "rating": 6.1,
+            "votes": 97
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/yakushimas_illusion",
@@ -110,7 +110,7 @@
             "id": "tt44766123",
             "url": "https://www.imdb.com/title/tt44766123/",
             "rating": 8.4,
-            "votes": 8067
+            "votes": 8146
           },
           "filmweb": {
             "id": "10133039",
@@ -119,7 +119,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 1272
+            "votes": 1286
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/naza",
@@ -175,7 +175,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 865
+            "votes": 866
           },
           "filmweb": {
             "id": "10110275",
@@ -184,7 +184,7 @@
               "Dokumentalny"
             ],
             "rating": 7.5,
-            "votes": 879
+            "votes": 1020
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -239,8 +239,8 @@
           "imdb": {
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
-            "rating": 6.9,
-            "votes": 2256
+            "rating": 7,
+            "votes": 2730
           },
           "filmweb": {
             "id": "10113103",
@@ -250,7 +250,7 @@
               "Dramat"
             ],
             "rating": 5.7,
-            "votes": 660
+            "votes": 716
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -260,7 +260,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 151,
+            "criticsVotes": 158,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -298,25 +298,25 @@
         "description": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "shortDescription": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "genres": [
-          "Biograficzny",
-          "Dramat obyczajowy"
+          "Dramat obyczajowy",
+          "Biograficzny"
         ],
         "external": {
           "imdb": {
             "id": "tt35571123",
             "url": "https://www.imdb.com/title/tt35571123/",
-            "rating": 6.6,
-            "votes": 77
+            "rating": 6.7,
+            "votes": 80
           },
           "filmweb": {
             "id": "10065018",
             "url": "https://www.filmweb.pl/film/Nasza+rewolucja-2026-10065018",
             "genres": [
-              "Biograficzny",
-              "Dramat obyczajowy"
+              "Dramat obyczajowy",
+              "Biograficzny"
             ],
             "rating": 6.4,
-            "votes": 2056
+            "votes": 2126
           },
           "rottenTomatoes": null
         },
@@ -361,7 +361,7 @@
             "id": "tt13609648",
             "url": "https://www.imdb.com/title/tt13609648/",
             "rating": 7.2,
-            "votes": 13664
+            "votes": 13808
           },
           "filmweb": {
             "id": "10087170",
@@ -371,7 +371,7 @@
               "Melodramat"
             ],
             "rating": 7.1,
-            "votes": 3956
+            "votes": 3967
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/sense_and_sensibility_2026",
@@ -427,7 +427,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 27930
+            "votes": 29071
           },
           "filmweb": {
             "id": "10075493",
@@ -437,7 +437,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 5791
+            "votes": 6252
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -495,7 +495,7 @@
             "id": "tt0057490",
             "url": "https://www.imdb.com/title/tt0057490/",
             "rating": 7.7,
-            "votes": 16269
+            "votes": 16277
           },
           "filmweb": {
             "id": "32557",
@@ -506,7 +506,7 @@
               "Psychologiczny"
             ],
             "rating": 7.6,
-            "votes": 3400
+            "votes": 3417
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/servant",
@@ -555,25 +555,25 @@
         "description": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "shortDescription": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "genres": [
-          "Biograficzny",
-          "Dramat obyczajowy"
+          "Dramat obyczajowy",
+          "Biograficzny"
         ],
         "external": {
           "imdb": {
             "id": "tt35571123",
             "url": "https://www.imdb.com/title/tt35571123/",
-            "rating": 6.6,
-            "votes": 77
+            "rating": 6.7,
+            "votes": 80
           },
           "filmweb": {
             "id": "10065018",
             "url": "https://www.filmweb.pl/film/Nasza+rewolucja-2026-10065018",
             "genres": [
-              "Biograficzny",
-              "Dramat obyczajowy"
+              "Dramat obyczajowy",
+              "Biograficzny"
             ],
             "rating": 6.4,
-            "votes": 2056
+            "votes": 2126
           },
           "rottenTomatoes": null
         },
@@ -626,7 +626,7 @@
               "Dramat"
             ],
             "rating": 7.2,
-            "votes": 7235
+            "votes": 7238
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/everything_for_sale_1987",
@@ -682,7 +682,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 27930
+            "votes": 29071
           },
           "filmweb": {
             "id": "10075493",
@@ -692,7 +692,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 5791
+            "votes": 6252
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -747,8 +747,8 @@
           "imdb": {
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
-            "rating": 6.9,
-            "votes": 2256
+            "rating": 7,
+            "votes": 2730
           },
           "filmweb": {
             "id": "10113103",
@@ -758,7 +758,7 @@
               "Dramat"
             ],
             "rating": 5.7,
-            "votes": 660
+            "votes": 716
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -768,7 +768,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 151,
+            "criticsVotes": 158,
             "audienceRating": null,
             "audienceVotes": null
           }

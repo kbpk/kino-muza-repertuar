@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-11-28",
-  "updatedAt": "2026-11-26T19:36:56.005Z",
+  "updatedAt": "2026-11-28T18:13:01.430Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "02",
+    "id": "00",
     "date": "28.11",
-    "now": "2026-11-26 20:33:59",
+    "now": "2026-11-28 19:12:06",
     "info": [],
     "repertoire": [
       {
@@ -640,7 +640,7 @@
             "id": "tt37661902",
             "url": "https://www.imdb.com/title/tt37661902/",
             "rating": 6.9,
-            "votes": 125
+            "votes": 128
           },
           "filmweb": {
             "id": "10090787",
@@ -707,7 +707,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 27930
+            "votes": 29071
           },
           "filmweb": {
             "id": "10075493",
@@ -717,7 +717,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 5791
+            "votes": 6252
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -765,25 +765,25 @@
         "description": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "shortDescription": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "genres": [
-          "Biograficzny",
-          "Dramat obyczajowy"
+          "Dramat obyczajowy",
+          "Biograficzny"
         ],
         "external": {
           "imdb": {
             "id": "tt35571123",
             "url": "https://www.imdb.com/title/tt35571123/",
-            "rating": 6.6,
-            "votes": 77
+            "rating": 6.7,
+            "votes": 80
           },
           "filmweb": {
             "id": "10065018",
             "url": "https://www.filmweb.pl/film/Nasza+rewolucja-2026-10065018",
             "genres": [
-              "Biograficzny",
-              "Dramat obyczajowy"
+              "Dramat obyczajowy",
+              "Biograficzny"
             ],
             "rating": 6.4,
-            "votes": 2056
+            "votes": 2126
           },
           "rottenTomatoes": null
         },
@@ -828,7 +828,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 27930
+            "votes": 29071
           },
           "filmweb": {
             "id": "10075493",
@@ -838,7 +838,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 5791
+            "votes": 6252
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -893,8 +893,8 @@
           "imdb": {
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
-            "rating": 6.9,
-            "votes": 2256
+            "rating": 7,
+            "votes": 2730
           },
           "filmweb": {
             "id": "10113103",
@@ -904,7 +904,7 @@
               "Dramat"
             ],
             "rating": 5.7,
-            "votes": 660
+            "votes": 716
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -914,7 +914,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 151,
+            "criticsVotes": 158,
             "audienceRating": null,
             "audienceVotes": null
           }

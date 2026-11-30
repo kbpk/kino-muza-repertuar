@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-01",
-  "updatedAt": "2026-11-28T18:13:01.430Z",
+  "updatedAt": "2026-11-30T23:22:12.587Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "03",
+    "id": "00",
     "date": "01.12",
-    "now": "2026-11-28 19:12:10",
+    "now": "2026-12-01 00:21:29",
     "info": [],
     "repertoire": [
       {
@@ -46,7 +46,7 @@
             "id": "tt36364208",
             "url": "https://www.imdb.com/title/tt36364208/",
             "rating": 6.8,
-            "votes": 145
+            "votes": 147
           },
           "filmweb": {
             "id": "10090938",
@@ -55,7 +55,7 @@
               "Dramat obyczajowy"
             ],
             "rating": 6.1,
-            "votes": 97
+            "votes": 101
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/yakushimas_illusion",
@@ -110,7 +110,7 @@
             "id": "tt44766123",
             "url": "https://www.imdb.com/title/tt44766123/",
             "rating": 8.4,
-            "votes": 8146
+            "votes": 8227
           },
           "filmweb": {
             "id": "10133039",
@@ -119,7 +119,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 1286
+            "votes": 1314
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/naza",
@@ -175,7 +175,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 866
+            "votes": 892
           },
           "filmweb": {
             "id": "10110275",
@@ -184,7 +184,7 @@
               "Dokumentalny"
             ],
             "rating": 7.5,
-            "votes": 1020
+            "votes": 1331
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -232,25 +232,25 @@
         "description": "Dwaj bracia prowadzący biznes w Nowym Jorku muszą ocalić rodzinę przed zemstą rosyjskiej mafii.",
         "shortDescription": "Dwaj bracia prowadzący biznes w Nowym Jorku muszą ocalić rodzinę przed zemstą rosyjskiej mafii.",
         "genres": [
-          "Kryminał",
-          "Dramat"
+          "Dramat",
+          "Kryminał"
         ],
         "external": {
           "imdb": {
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
             "rating": 7,
-            "votes": 2730
+            "votes": 3475
           },
           "filmweb": {
             "id": "10113103",
             "url": "https://www.filmweb.pl/film/Papierowy+tygrys-2026-10113103",
             "genres": [
-              "Kryminał",
-              "Dramat"
+              "Dramat",
+              "Kryminał"
             ],
             "rating": 5.7,
-            "votes": 716
+            "votes": 846
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -260,7 +260,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 158,
+            "criticsVotes": 165,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -298,25 +298,25 @@
         "description": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "shortDescription": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "genres": [
-          "Dramat obyczajowy",
-          "Biograficzny"
+          "Biograficzny",
+          "Dramat obyczajowy"
         ],
         "external": {
           "imdb": {
             "id": "tt35571123",
             "url": "https://www.imdb.com/title/tt35571123/",
-            "rating": 6.7,
-            "votes": 80
+            "rating": 6.6,
+            "votes": 82
           },
           "filmweb": {
             "id": "10065018",
             "url": "https://www.filmweb.pl/film/Nasza+rewolucja-2026-10065018",
             "genres": [
-              "Dramat obyczajowy",
-              "Biograficzny"
+              "Biograficzny",
+              "Dramat obyczajowy"
             ],
             "rating": 6.4,
-            "votes": 2126
+            "votes": 2212
           },
           "rottenTomatoes": null
         },
@@ -360,8 +360,8 @@
           "imdb": {
             "id": "tt13609648",
             "url": "https://www.imdb.com/title/tt13609648/",
-            "rating": 7.2,
-            "votes": 13808
+            "rating": 7.1,
+            "votes": 14015
           },
           "filmweb": {
             "id": "10087170",
@@ -371,7 +371,7 @@
               "Melodramat"
             ],
             "rating": 7.1,
-            "votes": 3967
+            "votes": 3991
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/sense_and_sensibility_2026",
@@ -381,7 +381,7 @@
               "Georgia Oakley"
             ],
             "criticsRating": null,
-            "criticsVotes": 144,
+            "criticsVotes": 145,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -427,7 +427,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 29071
+            "votes": 30409
           },
           "filmweb": {
             "id": "10075493",
@@ -437,7 +437,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 6252
+            "votes": 6810
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -447,7 +447,7 @@
               "Martin McDonagh"
             ],
             "criticsRating": null,
-            "criticsVotes": 275,
+            "criticsVotes": 277,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -486,8 +486,8 @@
         "description": "Hipnotyzuje i konsekwentnie podkopuje poczucie pewności, pokazując, jak łatwo pozory mogą mylić.",
         "shortDescription": "Hipnotyzuje i konsekwentnie podkopuje poczucie pewności, pokazując, jak łatwo pozory mogą mylić.",
         "genres": [
-          "Thriller",
           "Dramat",
+          "Thriller",
           "Psychologiczny"
         ],
         "external": {
@@ -495,18 +495,18 @@
             "id": "tt0057490",
             "url": "https://www.imdb.com/title/tt0057490/",
             "rating": 7.7,
-            "votes": 16277
+            "votes": 16285
           },
           "filmweb": {
             "id": "32557",
             "url": "https://www.filmweb.pl/film/S%C5%82u%C5%BC%C4%85cy-1963-32557",
             "genres": [
-              "Thriller",
               "Dramat",
+              "Thriller",
               "Psychologiczny"
             ],
             "rating": 7.6,
-            "votes": 3417
+            "votes": 3428
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/servant",
@@ -555,25 +555,25 @@
         "description": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "shortDescription": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "genres": [
-          "Dramat obyczajowy",
-          "Biograficzny"
+          "Biograficzny",
+          "Dramat obyczajowy"
         ],
         "external": {
           "imdb": {
             "id": "tt35571123",
             "url": "https://www.imdb.com/title/tt35571123/",
-            "rating": 6.7,
-            "votes": 80
+            "rating": 6.6,
+            "votes": 82
           },
           "filmweb": {
             "id": "10065018",
             "url": "https://www.filmweb.pl/film/Nasza+rewolucja-2026-10065018",
             "genres": [
-              "Dramat obyczajowy",
-              "Biograficzny"
+              "Biograficzny",
+              "Dramat obyczajowy"
             ],
             "rating": 6.4,
-            "votes": 2126
+            "votes": 2212
           },
           "rottenTomatoes": null
         },
@@ -626,7 +626,7 @@
               "Dramat"
             ],
             "rating": 7.2,
-            "votes": 7238
+            "votes": 7240
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/everything_for_sale_1987",
@@ -682,7 +682,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 29071
+            "votes": 30409
           },
           "filmweb": {
             "id": "10075493",
@@ -692,7 +692,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 6252
+            "votes": 6810
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -702,7 +702,7 @@
               "Martin McDonagh"
             ],
             "criticsRating": null,
-            "criticsVotes": 275,
+            "criticsVotes": 277,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -740,25 +740,25 @@
         "description": "Dwaj bracia prowadzący biznes w Nowym Jorku muszą ocalić rodzinę przed zemstą rosyjskiej mafii.",
         "shortDescription": "Dwaj bracia prowadzący biznes w Nowym Jorku muszą ocalić rodzinę przed zemstą rosyjskiej mafii.",
         "genres": [
-          "Kryminał",
-          "Dramat"
+          "Dramat",
+          "Kryminał"
         ],
         "external": {
           "imdb": {
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
             "rating": 7,
-            "votes": 2730
+            "votes": 3475
           },
           "filmweb": {
             "id": "10113103",
             "url": "https://www.filmweb.pl/film/Papierowy+tygrys-2026-10113103",
             "genres": [
-              "Kryminał",
-              "Dramat"
+              "Dramat",
+              "Kryminał"
             ],
             "rating": 5.7,
-            "votes": 716
+            "votes": 846
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -768,7 +768,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 158,
+            "criticsVotes": 165,
             "audienceRating": null,
             "audienceVotes": null
           }

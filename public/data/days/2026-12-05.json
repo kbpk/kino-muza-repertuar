@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "updatedAt": "2026-11-30T23:22:12.587Z",
+  "source": "https://www.kinomuza.pl/repertoire/day/",
+  "day": {
+    "id": "04",
+    "date": "05.12",
+    "now": "2026-12-01 00:21:33",
+    "info": [],
+    "repertoire": [
+      {
+        "hour": "16:30",
+        "datetime": "2026-12-05 16:30:00",
+        "title": "Naja - wiadomość z innego świata",
+        "originalTitle": "",
+        "director": "Jacek Kościuszko",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "64",
+        "countries": "Polska",
+        "shortDesc": "<p>To poruszający dokument opowiadający historię Anny Skrobiszewskiej &#8211; prywatnie wdowy po Grzegorzu Ciechowskim &#8211; i jej niezwykłą, duchową podróż do Narodu Navaho w Arizonie.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Jacek Kościuszko <br>Polska <br>2026,64’",
+        "desc": "<p>To poruszający dokument opowiadający historię Anny Skrobiszewskiej &#8211; prywatnie wdowy po Grzegorzu Ciechowskim &#8211; i jej niezwykłą, duchową podróż do Narodu Navaho w Arizonie.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/naja-wiadomosc-z-innego-swiata/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1029986#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Naja - wiadomość z innego świata",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/naja-1-800x450.jpg",
+        "event": "FESTIWA MADE IN NATIVE AMERICA",
+        "description": "To poruszający dokument opowiadający historię Anny Skrobiszewskiej &#8211; prywatnie wdowy po Grzegorzu Ciechowskim &#8211; i jej niezwykłą, duchową podróż do Narodu Navaho w Arizonie.",
+        "shortDescription": "To poruszający dokument opowiadający historię Anny Skrobiszewskiej &#8211; prywatnie wdowy po Grzegorzu Ciechowskim &#8211; i jej niezwykłą, duchową podróż do Narodu Navaho w Arizonie.",
+        "genres": [
+          "Dokumentalny"
+        ],
+        "external": {
+          "imdb": null,
+          "filmweb": {
+            "id": "10125758",
+            "url": "https://www.filmweb.pl/film/Naja+-+wiadomo%C5%9B%C4%87+z+innego+%C5%9Bwiata-2026-10125758",
+            "genres": [
+              "Dokumentalny"
+            ],
+            "rating": 7.7,
+            "votes": 7
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "To poruszający dokument opowiadający historię Anny Skrobiszewskiej – prywatnie wdowy po Grzegorzu Ciechowskim – i jej niezwykłą, duchową podróż do Narodu Navaho w Arizonie.\n\nPojawiające się od dzieciństwa silne migreny stały się przyczyną poszukiwań układających się niemalże w gotowy scenariusz filmowy.\n\nKluczowym elementem tej historii jest indiański naszyjnik, który przemierzył kontynenty, połączył odległe kultury i okazał się impulsem do osobistej przemiany.\n\nFilm stawia pytania o granicę między tym, co racjonalne, a tym, czego nie potrafimy wyjaśnić, stoi w kontrze do zdominowanego przez cyfrowe technologie świata i zmusza do zadumy nad samym sobą.\n\nHistoria opowiedziana w „Naja – Wiadomość z innego świata” odsłania bardzo osobistą stronę Anny Skrobiszewskiej – jej własne doświadczenia, poszukiwania i drogę, która stała się kanwą filmu.\n\nFilm pokazuje także jej niezwykłą wrażliwość w poznawaniu kultury Navaho z bardzo uniwersalnym, również dla Polaków, przesłaniem.\n\nJest to pierwszy w historii Festiwalu Made in Native America pokaz filmowy, podczas którego, poza projekcją, odbędzie się spotkanie z główną bohaterką filmu, Anną Skrobiszewską i twórcami filmu. Po raz pierwszy w Poznaniu!",
+        "poster": "media/posters/f642176c6c002c5ea6c4.webp"
+      }
+    ]
+  }
+}

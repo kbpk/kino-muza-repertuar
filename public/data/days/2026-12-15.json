@@ -1,14 +1,80 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-15",
-  "updatedAt": "2026-11-28T18:13:01.430Z",
+  "updatedAt": "2026-11-30T23:22:12.587Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "17",
+    "id": "14",
     "date": "15.12",
-    "now": "2026-11-28 19:12:27",
+    "now": "2026-12-01 00:21:42",
     "info": [],
     "repertoire": [
+      {
+        "hour": "18:00",
+        "datetime": "2026-12-15 18:00:00",
+        "title": "Seans Dla Nauczycieli_Ek | Filmoczule Dla Edukacji - Klara i słońce",
+        "originalTitle": "Klara and the Sun",
+        "director": "Taika Waititi",
+        "year": "2026",
+        "premiereDate": "2026-10-23",
+        "duration": "116",
+        "countries": "USA",
+        "shortDesc": "<p>Cykl kameralnych seansów filmowych dla Nauczycielek i Nauczycieli, organizowany przez Kino Muza we współpracy z Ośrodkiem Doskonalenia Nauczycieli w Poznaniu oraz Wydziałem Zdrowia i Spraw Społecznych UMP.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Taika Waititi <br>USA <br>2026,116’",
+        "desc": "<p>Cykl kameralnych seansów filmowych dla Nauczycielek i Nauczycieli, organizowany przez Kino Muza we współpracy z Ośrodkiem Doskonalenia Nauczycieli w Poznaniu oraz Wydziałem Zdrowia i Spraw Społecznych UMP.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/seans-dla-nauczycieli_ek-filmoczule-dla-edukacji-klara-i-slonce/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1025619#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Seans Dla Nauczycieli_Ek | Filmoczule Dla Edukacji - Klara i słońce",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/08/zdjęcie-3-800x450.jpg",
+        "description": "Cykl kameralnych seansów filmowych dla Nauczycielek i Nauczycieli, organizowany przez Kino Muza we współpracy z Ośrodkiem Doskonalenia Nauczycieli w Poznaniu oraz Wydziałem Zdrowia i Spraw Społecznych UMP.",
+        "shortDescription": "Cykl kameralnych seansów filmowych dla Nauczycielek i Nauczycieli, organizowany przez Kino Muza we współpracy z Ośrodkiem Doskonalenia Nauczycieli w Poznaniu oraz Wydziałem Zdrowia i Spraw Społecznych UMP.",
+        "genres": [
+          "Dramat",
+          "Sci-Fi"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt14371256",
+            "url": "https://www.imdb.com/title/tt14371256/",
+            "rating": 6.4,
+            "votes": 3032
+          },
+          "filmweb": {
+            "id": "10035554",
+            "url": "https://www.filmweb.pl/film/Klara+i+s%C5%82o%C5%84ce-2026-10035554",
+            "genres": [
+              "Dramat",
+              "Sci-Fi"
+            ],
+            "rating": 6.3,
+            "votes": 1540
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/klara_and_the_sun",
+            "title": "Klara and the Sun",
+            "year": "2026",
+            "directors": [
+              "Taika Waititi"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 103,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "FILMOCZULE DLA EDUKACJI to comiesięczny cykl kameralnych seansów filmowych dla Nauczycielek i Nauczycieli, organizowany przez Kino Muza we współpracy z Ośrodkiem Doskonalenia Nauczycieli w Poznaniu oraz Wydziałem Zdrowia i Spraw Społecznych UMP. Każde spotkanie to pokaz wyselekcjonowanego filmu połączony z prelekcją i rozmową, która inspiruje do refleksji nad edukacją, zdrowiem, emocjami i wyzwaniami szkolnej codzienności. Wspólnie szukamy filmowych tropów dydaktycznych, rozmawiamy o profilaktyce i wspieramy się w budowaniu wrażliwszej szkoły – a przy tym wszystkim po prostu oglądamy i przeżywamy wartościowe kino w miłej atmosferze. Do zobaczenia!\n\n“KLARA I SŁOŃCE” | reż. Taika Waititi | USA 2026 | 116′\n\nFilm oparty na bestsellerowej powieści laureata Nagrody Nobla Kazuo Ishiguro. Za scenariusz i reżyserię odpowiada laureat Oscara® Taika Waititi („Jojo Rabbit”).\n\nTo historia Klary (Jenna Ortega), robota zasilanego energią słoneczną, stworzonego po to, by wspierać i towarzyszyć ludziom w ich codziennym życiu.\n\nKiedy Klara poznaje Josie (Mia Tharia), każda z nich od razu wyczuwa w drugiej pokrewną duszę. Josie ma trudną relację ze swoją matką (Amy Adams), a to właśnie Klara zaczyna uzdrawiać rodzinę i wnosić światło do skomplikowanego świata Josie.\n\n„Klara i słońce” to pełna nadziei opowieść o przyjaźni w czasach, gdy technologia sprawia, że czujemy się coraz bardziej samotni.\n\nSpotkanie poprowadzi: \n\nAGNIESZKA CIENCIAŁA | Edukatorka filmowa, animatorka sztuki i producentka wydarzeń kulturalnych. Certyfikowana Trenerka Familylab Association, międzynarodowej organizacji założonej przez duńskiego pedagoga i terapeutę Jespera Juula. Absolwentka Psychologii Dziecka na Uniwersytecie SWPS. Od 2007 roku związana z Kinem Muza w Poznaniu, gdzie realizuje projekty edukacyjne, artystyczne i warsztatowe dla różnych grup wiekowych. Od 2011 roku trenerka certyfikowana przez Pracownię Psychologiczną „Spotkanie” rekomendowaną przez Polskie Towarzystwo Psychologiczne. Ukończyła Studium Pracy z Grupą metodą warsztatową. Współpracuje z licznymi instytucjami tworząc scenariusze zajęć, prowadząc zajęcia w szkołach podstawowych oraz szkolenia dla nauczycieli.\n\nKolejne spotkania w cyklu:\n\n12.01.2027 r. | informacje wkrótce!\n\n9.02.2027 r.\n\n16.03.2027 r.\n\n13.04.2027 r.\n\n18.05.2027 r.\n\n15.06.2027 r.",
+        "poster": "media/posters/11a5fcade58e9468b409.webp"
+      },
       {
         "hour": "20:00",
         "datetime": "2026-12-15 20:00:00",
@@ -48,7 +114,7 @@
             "id": "tt0093412",
             "url": "https://www.imdb.com/title/tt0093412/",
             "rating": 7.1,
-            "votes": 15720
+            "votes": 15723
           },
           "filmweb": {
             "id": "7061",
@@ -58,11 +124,11 @@
               "Romans"
             ],
             "rating": 7.1,
-            "votes": 6086
+            "votes": 6087
           },
           "rottenTomatoes": null
         },
-        "longDescription": "Tina (Carmen Maura) jest siostrą Pabla. Ich rodzice rozstali się, kiedy Tina miała na imię Tino i była chłopcem, a gdy zamieszkała z ojcem, od pewnego czasu już z nim sypiała. Tino przechodzi zmianę płci, staje się Tiną i jednocześnie żoną ojca, którą ten po kilku latach porzuca, a zraniona Tina nie chce nawet słyszeć o mężczyznach. Nienawidzi ich. Pablo (Eusebio Poncela) jest zakochany w Juanie (Miguel Molina), który nie jest pewien swoich uczuć, więc Pablo próbuje o nim zapomnieć. Poznaje zaborczego, pełnego sprzeczności Antonia (Antonio Banderas) i nawiązuje z nim romans, jednak jego życie staje się jeszcze bardziej skomplikowane. Nie może z tego wyjść nic dobrego…",
+        "longDescription": "Tina (Carmen Maura) jest siostrą Pabla. Ich rodzice rozstali się, kiedy Tina miała na imię Tino i była chłopcem, a gdy zamieszkała z ojcem, od pewnego czasu już z nim sypiała. Tino przechodzi zmianę płci, staje się Tiną i jednocześnie żoną ojca, którą ten po kilku latach porzuca, a zraniona Tina nie chce nawet słyszeć o mężczyznach. Nienawidzi ich. Pablo (Eusebio Poncela) jest zakochany w Juanie (Miguel Molina), który nie jest pewien swoich uczuć, więc Pablo próbuje o nim zapomnieć. Poznaje zaborczego, pełnego sprzeczności Antonia (Antonio Banderas) i nawiązuje z nim romans, jednak jego życie staje się jeszcze bardziej skomplikowane. Nie może z tego wyjść nic dobrego…\n\nGość DKF Kamera: Bartosz Żurawiecki – pisarz, krytyk filmowy, dziennikarz, dramaturg, felietonista. Szef działu recenzji w miesięczniku „Kino”. Laureat Nagrody im. Krzysztofa Mętraka dla krytyków filmowych. Laureat nagrody Polskiego Instytutu Sztuki Filmowej za blog „Czego nie widać”. Autor powieści „Trzech panów w łóżku, nie licząc kota”, „Ja, czyli 66 moich miłości”, „Nieobecni”, „Do Lolelaj. Gejowska utopia”. W 2019 roku opublikował książkę reporterską „Festiwale wyklęte”. W 2023 roku ukazała się „Ojczyzna moralnie czysta. Początki HIV w Polsce”, za którą otrzymał nominację do Nagrody im. Ryszarda Kapuścińskiego dla najlepszego reportażu literackiego. Rok później na półki księgarni trafiła biografia Bogusława Kaczyńskiego zatytułowana „Primadonna”. Ostatnio wydał powieść „Ach, Ustka! Wspomnienia starego idioty”. Publikował m.in. w „Filmie”, „Kinie”, Dwutygodniku.com, „Gazecie Wyborczej”, „Newsweeku”, „Przekroju”, „Tygodniku Powszechnym”, „Ruchu Muzycznym”, filmwebie.pl.",
         "poster": "media/posters/8dbc899174cb4eed3fa2.webp"
       }
     ]

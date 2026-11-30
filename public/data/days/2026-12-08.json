@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-08",
-  "updatedAt": "2026-11-28T18:13:01.430Z",
+  "updatedAt": "2026-11-30T23:22:12.587Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "10",
+    "id": "07",
     "date": "08.12",
-    "now": "2026-11-28 19:12:20",
+    "now": "2026-12-01 00:21:35",
     "info": [],
     "repertoire": [
       {
@@ -48,7 +48,7 @@
             "id": "tt0091495",
             "url": "https://www.imdb.com/title/tt0091495/",
             "rating": 6.9,
-            "votes": 14382
+            "votes": 14385
           },
           "filmweb": {
             "id": "7596",
@@ -58,7 +58,7 @@
               "Psychologiczny"
             ],
             "rating": 7.1,
-            "votes": 7125
+            "votes": 7128
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/matador",

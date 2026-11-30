@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "updatedAt": "2026-11-28T18:13:01.430Z",
+  "updatedAt": "2026-11-30T23:22:12.587Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "08",
+    "id": "05",
     "date": "06.12",
-    "now": "2026-11-28 19:12:20",
+    "now": "2026-12-01 00:21:32",
     "info": [],
     "repertoire": [
       {
@@ -41,31 +41,31 @@
         "description": "Troje bezdomnych przemierza współczesne Tokio, poszukując matki porzuconego dziecka. Kolejny film Satoshiego Kona przeznaczony dla starszych widzów.",
         "shortDescription": "Troje bezdomnych przemierza współczesne Tokio, poszukując matki porzuconego dziecka. Kolejny film Satoshiego Kona przeznaczony dla starszych widzów.",
         "genres": [
-          "Familijny",
-          "Dramat",
-          "Anime",
+          "Świąteczny",
           "Komedia",
-          "Świąteczny"
+          "Dramat",
+          "Familijny",
+          "Anime"
         ],
         "external": {
           "imdb": {
             "id": "tt0388473",
             "url": "https://www.imdb.com/title/tt0388473/",
             "rating": 7.8,
-            "votes": 56383
+            "votes": 56402
           },
           "filmweb": {
             "id": "107897",
             "url": "https://www.filmweb.pl/film/Rodzice+chrzestni+z+Tokio-2003-107897",
             "genres": [
-              "Familijny",
-              "Dramat",
-              "Anime",
+              "Świąteczny",
               "Komedia",
-              "Świąteczny"
+              "Dramat",
+              "Familijny",
+              "Anime"
             ],
             "rating": 7.6,
-            "votes": 6006
+            "votes": 6008
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/tokyo_godfathers",

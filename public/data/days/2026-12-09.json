@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-09",
-  "updatedAt": "2026-11-28T18:13:01.430Z",
+  "updatedAt": "2026-11-30T23:22:12.587Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "11",
+    "id": "08",
     "date": "09.12",
-    "now": "2026-11-28 19:12:20",
+    "now": "2026-12-01 00:21:35",
     "info": [],
     "repertoire": [
       {
@@ -40,25 +40,25 @@
         "description": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "shortDescription": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "genres": [
-          "Dramat obyczajowy",
-          "Biograficzny"
+          "Biograficzny",
+          "Dramat obyczajowy"
         ],
         "external": {
           "imdb": {
             "id": "tt35571123",
             "url": "https://www.imdb.com/title/tt35571123/",
-            "rating": 6.7,
-            "votes": 80
+            "rating": 6.6,
+            "votes": 82
           },
           "filmweb": {
             "id": "10065018",
             "url": "https://www.filmweb.pl/film/Nasza+rewolucja-2026-10065018",
             "genres": [
-              "Dramat obyczajowy",
-              "Biograficzny"
+              "Biograficzny",
+              "Dramat obyczajowy"
             ],
             "rating": 6.4,
-            "votes": 2126
+            "votes": 2212
           },
           "rottenTomatoes": null
         },

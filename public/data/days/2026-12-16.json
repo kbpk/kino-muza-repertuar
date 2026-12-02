@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-16",
-  "updatedAt": "2026-11-30T23:22:12.587Z",
+  "updatedAt": "2026-12-02T07:56:02.903Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "15",
+    "id": "14",
     "date": "16.12",
-    "now": "2026-12-01 00:21:44",
+    "now": "2026-12-02 08:55:14",
     "info": [],
     "repertoire": [
       {
@@ -48,7 +48,7 @@
             "id": "tt36932751",
             "url": "https://www.imdb.com/title/tt36932751/",
             "rating": 6.2,
-            "votes": 364
+            "votes": 365
           },
           "filmweb": {
             "id": "10111691",
@@ -58,7 +58,7 @@
               "Dramat"
             ],
             "rating": 6.4,
-            "votes": 7
+            "votes": 8
           },
           "rottenTomatoes": null
         },

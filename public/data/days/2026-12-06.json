@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "updatedAt": "2026-12-02T11:44:13.266Z",
+  "updatedAt": "2026-12-03T12:34:30.755Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "04",
+    "id": "03",
     "date": "06.12",
-    "now": "2026-12-02 12:43:59",
+    "now": "2026-12-03 13:32:46",
     "info": [],
     "repertoire": [
       {
@@ -42,28 +42,28 @@
         "shortDescription": "Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata.",
         "genres": [
           "Animacja",
-          "Przygodowy",
           "Komedia",
+          "Przygodowy",
           "Familijny"
         ],
         "external": {
           "imdb": {
             "id": "tt32243339",
             "url": "https://www.imdb.com/title/tt32243339/",
-            "rating": 6.8,
-            "votes": 47
+            "rating": 6.9,
+            "votes": 53
           },
           "filmweb": {
             "id": "10053410",
             "url": "https://www.filmweb.pl/film/Asteriks+i+Obeliks%3A+Kr%C3%B3lestwo+Nubii-2026-10053410",
             "genres": [
               "Animacja",
-              "Przygodowy",
               "Komedia",
+              "Przygodowy",
               "Familijny"
             ],
-            "rating": 5,
-            "votes": 3
+            "rating": 6.3,
+            "votes": 23
           },
           "rottenTomatoes": null
         },
@@ -103,23 +103,23 @@
         "shortDescription": "Kiedy Boże Narodzenie zostaje odwołane, rezolutny ptaszek Pikkuli wyrusza z przyjaciółmi na zimową przygodę, aby odnaleźć Świątecznego Renifera i przywrócić magię świąt.",
         "genres": [
           "Animacja",
-          "Świąteczny",
-          "Familijny"
+          "Familijny",
+          "Świąteczny"
         ],
         "external": {
           "imdb": {
             "id": "tt48314447",
             "url": "https://www.imdb.com/title/tt48314447/",
             "rating": 6.6,
-            "votes": 16
+            "votes": 17
           },
           "filmweb": {
             "id": "10133435",
             "url": "https://www.filmweb.pl/film/Pikkuli+i+%C5%9Awi%C4%85teczny+Renifer-2026-10133435",
             "genres": [
               "Animacja",
-              "Świąteczny",
-              "Familijny"
+              "Familijny",
+              "Świąteczny"
             ],
             "rating": 6.9,
             "votes": 20
@@ -229,7 +229,7 @@
             "id": "tt0388473",
             "url": "https://www.imdb.com/title/tt0388473/",
             "rating": 7.8,
-            "votes": 56416
+            "votes": 56437
           },
           "filmweb": {
             "id": "107897",
@@ -242,7 +242,7 @@
               "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 6010
+            "votes": 6011
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/tokyo_godfathers",
@@ -298,7 +298,7 @@
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
             "rating": 6.3,
-            "votes": 43
+            "votes": 54
           },
           "filmweb": {
             "id": "10015384",
@@ -308,7 +308,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 1690
+            "votes": 1888
           },
           "rottenTomatoes": null
         },
@@ -353,7 +353,7 @@
             "id": "tt13609648",
             "url": "https://www.imdb.com/title/tt13609648/",
             "rating": 7.1,
-            "votes": 14119
+            "votes": 14267
           },
           "filmweb": {
             "id": "10087170",
@@ -363,7 +363,7 @@
               "Melodramat"
             ],
             "rating": 7.1,
-            "votes": 4018
+            "votes": 4031
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/sense_and_sensibility_2026",
@@ -424,7 +424,7 @@
               "Muzyczny"
             ],
             "rating": 6.8,
-            "votes": 98
+            "votes": 99
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -434,7 +434,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 90,
+            "criticsVotes": 103,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -479,7 +479,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 899
+            "votes": 909
           },
           "filmweb": {
             "id": "10110275",
@@ -488,7 +488,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 1515
+            "votes": 1643
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -596,7 +596,7 @@
             "id": "tt45368240",
             "url": "https://www.imdb.com/title/tt45368240/",
             "rating": 8.8,
-            "votes": 63572
+            "votes": 67901
           },
           "filmweb": {
             "id": "10133825",
@@ -605,7 +605,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 30027
+            "votes": 30320
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -662,7 +662,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 30978
+            "votes": 31810
           },
           "filmweb": {
             "id": "10075493",
@@ -672,7 +672,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 7157
+            "votes": 7311
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -696,7 +696,7 @@
         "title": "Odwilż",
         "originalTitle": "The Meltdown",
         "director": "Manuela Martelli",
-        "year": "2006",
+        "year": "2026",
         "premiereDate": "2026-12-04",
         "duration": "108",
         "countries": "Hiszpania, Meksyk, USA, Chile",
@@ -704,7 +704,7 @@
         "lang": "",
         "subtitlesLang": "pl",
         "age": "16",
-        "credits": "reż. Manuela Martelli <br>Hiszpania, Meksyk, USA, Chile <br>2006,108’",
+        "credits": "reż. Manuela Martelli <br>Hiszpania, Meksyk, USA, Chile <br>2026,108’",
         "desc": "<p class=\"has-text-align-left wp-block-paragraph\">Oficjalny kandydat Chile do Oscara. Chile, 1992. Dziewięcioletnia Inés spędza ferie w prowadzonym przez dziadków hotelu u stóp andyjskiego kurortu narciarskiego.</p>\n",
         "hall": "3",
         "movieLink": "https://www.kinomuza.pl/movie/odwilz/",
@@ -724,10 +724,10 @@
         ],
         "external": {
           "imdb": {
-            "id": "tt0438097",
-            "url": "https://www.imdb.com/title/tt0438097/",
-            "rating": 6.8,
-            "votes": 324584
+            "id": "tt39571626",
+            "url": "https://www.imdb.com/title/tt39571626/",
+            "rating": 6.5,
+            "votes": 523
           },
           "filmweb": {
             "id": "10120908",
@@ -736,7 +736,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 327
+            "votes": 332
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",
@@ -797,7 +797,7 @@
               "Muzyczny"
             ],
             "rating": 6.8,
-            "votes": 98
+            "votes": 99
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -807,7 +807,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 90,
+            "criticsVotes": 103,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -853,7 +853,7 @@
             "id": "tt36932751",
             "url": "https://www.imdb.com/title/tt36932751/",
             "rating": 6.2,
-            "votes": 365
+            "votes": 366
           },
           "filmweb": {
             "id": "10111691",
@@ -908,7 +908,7 @@
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
             "rating": 7,
-            "votes": 3800
+            "votes": 4288
           },
           "filmweb": {
             "id": "10113103",
@@ -918,7 +918,7 @@
               "Kryminał"
             ],
             "rating": 5.7,
-            "votes": 929
+            "votes": 975
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -928,7 +928,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 171,
+            "criticsVotes": 174,
             "audienceRating": null,
             "audienceVotes": null
           }

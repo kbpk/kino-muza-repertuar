@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-09",
-  "updatedAt": "2026-12-02T11:44:13.266Z",
+  "updatedAt": "2026-12-03T12:34:30.755Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "07",
+    "id": "06",
     "date": "09.12",
-    "now": "2026-12-02 12:44:04",
+    "now": "2026-12-03 13:32:52",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
             "rating": 6.3,
-            "votes": 43
+            "votes": 54
           },
           "filmweb": {
             "id": "10015384",
@@ -57,7 +57,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 1690
+            "votes": 1888
           },
           "rottenTomatoes": null
         },
@@ -103,7 +103,7 @@
             "id": "tt35571123",
             "url": "https://www.imdb.com/title/tt35571123/",
             "rating": 6.6,
-            "votes": 86
+            "votes": 87
           },
           "filmweb": {
             "id": "10065018",
@@ -113,7 +113,7 @@
               "Dramat obyczajowy"
             ],
             "rating": 6.4,
-            "votes": 2255
+            "votes": 2280
           },
           "rottenTomatoes": null
         },
@@ -157,7 +157,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 899
+            "votes": 909
           },
           "filmweb": {
             "id": "10110275",
@@ -166,7 +166,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 1515
+            "votes": 1643
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -227,7 +227,7 @@
               "Muzyczny"
             ],
             "rating": 6.8,
-            "votes": 98
+            "votes": 99
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -237,7 +237,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 90,
+            "criticsVotes": 103,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -283,7 +283,7 @@
             "id": "tt36932751",
             "url": "https://www.imdb.com/title/tt36932751/",
             "rating": 6.2,
-            "votes": 365
+            "votes": 366
           },
           "filmweb": {
             "id": "10111691",
@@ -337,7 +337,7 @@
             "id": "tt45368240",
             "url": "https://www.imdb.com/title/tt45368240/",
             "rating": 8.8,
-            "votes": 63572
+            "votes": 67901
           },
           "filmweb": {
             "id": "10133825",
@@ -346,7 +346,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 30027
+            "votes": 30320
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -403,7 +403,7 @@
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
             "rating": 7,
-            "votes": 3800
+            "votes": 4288
           },
           "filmweb": {
             "id": "10113103",
@@ -413,7 +413,7 @@
               "Kryminał"
             ],
             "rating": 5.7,
-            "votes": 929
+            "votes": 975
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -423,7 +423,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 171,
+            "criticsVotes": 174,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -522,7 +522,7 @@
             "id": "tt13609648",
             "url": "https://www.imdb.com/title/tt13609648/",
             "rating": 7.1,
-            "votes": 14119
+            "votes": 14267
           },
           "filmweb": {
             "id": "10087170",
@@ -532,7 +532,7 @@
               "Melodramat"
             ],
             "rating": 7.1,
-            "votes": 4018
+            "votes": 4031
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/sense_and_sensibility_2026",
@@ -593,7 +593,7 @@
               "Muzyczny"
             ],
             "rating": 6.8,
-            "votes": 98
+            "votes": 99
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -603,7 +603,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 90,
+            "criticsVotes": 103,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -649,7 +649,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 30978
+            "votes": 31810
           },
           "filmweb": {
             "id": "10075493",
@@ -659,7 +659,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 7157
+            "votes": 7311
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",

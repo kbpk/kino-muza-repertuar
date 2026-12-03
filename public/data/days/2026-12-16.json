@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-16",
-  "updatedAt": "2026-12-02T11:44:13.266Z",
+  "updatedAt": "2026-12-03T12:34:30.755Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "14",
+    "id": "13",
     "date": "16.12",
-    "now": "2026-12-02 12:44:11",
+    "now": "2026-12-03 13:33:23",
     "info": [],
     "repertoire": [
       {
@@ -48,7 +48,7 @@
             "id": "tt36932751",
             "url": "https://www.imdb.com/title/tt36932751/",
             "rating": 6.2,
-            "votes": 365
+            "votes": 366
           },
           "filmweb": {
             "id": "10111691",

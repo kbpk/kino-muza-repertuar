@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-04",
-  "updatedAt": "2026-12-02T11:44:13.266Z",
+  "updatedAt": "2026-12-03T12:34:30.755Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "02",
+    "id": "01",
     "date": "04.12",
-    "now": "2026-12-02 12:44:01",
+    "now": "2026-12-03 13:32:45",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt35571123",
             "url": "https://www.imdb.com/title/tt35571123/",
             "rating": 6.6,
-            "votes": 86
+            "votes": 87
           },
           "filmweb": {
             "id": "10065018",
@@ -57,7 +57,7 @@
               "Dramat obyczajowy"
             ],
             "rating": 6.4,
-            "votes": 2255
+            "votes": 2280
           },
           "rottenTomatoes": null
         },
@@ -70,7 +70,7 @@
         "title": "Odwilż",
         "originalTitle": "The Meltdown",
         "director": "Manuela Martelli",
-        "year": "2006",
+        "year": "2026",
         "premiereDate": "2026-12-04",
         "duration": "108",
         "countries": "Hiszpania, Meksyk, USA, Chile",
@@ -78,7 +78,7 @@
         "lang": "",
         "subtitlesLang": "pl",
         "age": "16",
-        "credits": "reż. Manuela Martelli <br>Hiszpania, Meksyk, USA, Chile <br>2006,108’",
+        "credits": "reż. Manuela Martelli <br>Hiszpania, Meksyk, USA, Chile <br>2026,108’",
         "desc": "<p class=\"has-text-align-left wp-block-paragraph\">Oficjalny kandydat Chile do Oscara. Chile, 1992. Dziewięcioletnia Inés spędza ferie w prowadzonym przez dziadków hotelu u stóp andyjskiego kurortu narciarskiego.</p>\n",
         "hall": "3",
         "movieLink": "https://www.kinomuza.pl/movie/odwilz/",
@@ -98,10 +98,10 @@
         ],
         "external": {
           "imdb": {
-            "id": "tt0438097",
-            "url": "https://www.imdb.com/title/tt0438097/",
-            "rating": 6.8,
-            "votes": 324584
+            "id": "tt39571626",
+            "url": "https://www.imdb.com/title/tt39571626/",
+            "rating": 6.5,
+            "votes": 523
           },
           "filmweb": {
             "id": "10120908",
@@ -110,7 +110,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 327
+            "votes": 332
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",
@@ -166,7 +166,7 @@
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
             "rating": 6.3,
-            "votes": 43
+            "votes": 54
           },
           "filmweb": {
             "id": "10015384",
@@ -176,7 +176,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 1690
+            "votes": 1888
           },
           "rottenTomatoes": null
         },
@@ -226,7 +226,7 @@
               "Muzyczny"
             ],
             "rating": 6.8,
-            "votes": 98
+            "votes": 99
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -236,7 +236,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 90,
+            "criticsVotes": 103,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -334,7 +334,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 899
+            "votes": 909
           },
           "filmweb": {
             "id": "10110275",
@@ -343,7 +343,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 1515
+            "votes": 1643
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -404,7 +404,7 @@
               "Muzyczny"
             ],
             "rating": 6.8,
-            "votes": 98
+            "votes": 99
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -414,7 +414,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 90,
+            "criticsVotes": 103,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -460,7 +460,7 @@
             "id": "tt13609648",
             "url": "https://www.imdb.com/title/tt13609648/",
             "rating": 7.1,
-            "votes": 14119
+            "votes": 14267
           },
           "filmweb": {
             "id": "10087170",
@@ -470,7 +470,7 @@
               "Melodramat"
             ],
             "rating": 7.1,
-            "votes": 4018
+            "votes": 4031
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/sense_and_sensibility_2026",
@@ -526,7 +526,7 @@
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
             "rating": 7,
-            "votes": 3800
+            "votes": 4288
           },
           "filmweb": {
             "id": "10113103",
@@ -536,7 +536,7 @@
               "Kryminał"
             ],
             "rating": 5.7,
-            "votes": 929
+            "votes": 975
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -546,7 +546,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 171,
+            "criticsVotes": 174,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -592,7 +592,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 30978
+            "votes": 31810
           },
           "filmweb": {
             "id": "10075493",
@@ -602,7 +602,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 7157
+            "votes": 7311
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -626,7 +626,7 @@
         "title": "Odwilż",
         "originalTitle": "The Meltdown",
         "director": "Manuela Martelli",
-        "year": "2006",
+        "year": "2026",
         "premiereDate": "2026-12-04",
         "duration": "108",
         "countries": "Hiszpania, Meksyk, USA, Chile",
@@ -634,7 +634,7 @@
         "lang": "",
         "subtitlesLang": "pl",
         "age": "16",
-        "credits": "reż. Manuela Martelli <br>Hiszpania, Meksyk, USA, Chile <br>2006,108’",
+        "credits": "reż. Manuela Martelli <br>Hiszpania, Meksyk, USA, Chile <br>2026,108’",
         "desc": "<p class=\"has-text-align-left wp-block-paragraph\">Oficjalny kandydat Chile do Oscara. Chile, 1992. Dziewięcioletnia Inés spędza ferie w prowadzonym przez dziadków hotelu u stóp andyjskiego kurortu narciarskiego.</p>\n",
         "hall": "2",
         "movieLink": "https://www.kinomuza.pl/movie/odwilz/",
@@ -654,10 +654,10 @@
         ],
         "external": {
           "imdb": {
-            "id": "tt0438097",
-            "url": "https://www.imdb.com/title/tt0438097/",
-            "rating": 6.8,
-            "votes": 324584
+            "id": "tt39571626",
+            "url": "https://www.imdb.com/title/tt39571626/",
+            "rating": 6.5,
+            "votes": 523
           },
           "filmweb": {
             "id": "10120908",
@@ -666,7 +666,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 327
+            "votes": 332
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",
@@ -722,7 +722,7 @@
             "id": "tt36932751",
             "url": "https://www.imdb.com/title/tt36932751/",
             "rating": 6.2,
-            "votes": 365
+            "votes": 366
           },
           "filmweb": {
             "id": "10111691",

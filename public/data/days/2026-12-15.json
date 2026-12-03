@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-15",
-  "updatedAt": "2026-12-02T11:44:13.266Z",
+  "updatedAt": "2026-12-03T12:34:30.755Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "13",
+    "id": "12",
     "date": "15.12",
-    "now": "2026-12-02 12:44:08",
+    "now": "2026-12-03 13:33:21",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt14371256",
             "url": "https://www.imdb.com/title/tt14371256/",
             "rating": 6.4,
-            "votes": 3039
+            "votes": 3049
           },
           "filmweb": {
             "id": "10035554",
@@ -57,7 +57,7 @@
               "Sci-Fi"
             ],
             "rating": 6.3,
-            "votes": 1579
+            "votes": 1582
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/klara_and_the_sun",
@@ -114,7 +114,7 @@
             "id": "tt0093412",
             "url": "https://www.imdb.com/title/tt0093412/",
             "rating": 7.1,
-            "votes": 15725
+            "votes": 15728
           },
           "filmweb": {
             "id": "7061",
@@ -124,7 +124,7 @@
               "Romans"
             ],
             "rating": 7.1,
-            "votes": 6089
+            "votes": 6091
           },
           "rottenTomatoes": null
         },

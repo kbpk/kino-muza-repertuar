@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-15",
-  "updatedAt": "2026-12-04T08:10:11.294Z",
+  "updatedAt": "2026-12-04T19:01:28.742Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
     "id": "11",
     "date": "15.12",
-    "now": "2026-12-04 09:09:33",
+    "now": "2026-12-04 20:00:19",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt14371256",
             "url": "https://www.imdb.com/title/tt14371256/",
             "rating": 6.4,
-            "votes": 3049
+            "votes": 3059
           },
           "filmweb": {
             "id": "10035554",
@@ -114,7 +114,7 @@
             "id": "tt0093412",
             "url": "https://www.imdb.com/title/tt0093412/",
             "rating": 7.1,
-            "votes": 15728
+            "votes": 15730
           },
           "filmweb": {
             "id": "7061",

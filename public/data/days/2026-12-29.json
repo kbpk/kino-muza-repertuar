@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "updatedAt": "2026-12-04T08:10:11.294Z",
+  "updatedAt": "2026-12-04T19:01:28.742Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
     "id": "25",
     "date": "29.12",
-    "now": "2026-12-04 09:09:53",
+    "now": "2026-12-04 20:01:11",
     "info": [],
     "repertoire": [
       {
@@ -48,7 +48,7 @@
             "id": "tt0095675",
             "url": "https://www.imdb.com/title/tt0095675/",
             "rating": 7.5,
-            "votes": 51689
+            "votes": 51693
           },
           "filmweb": {
             "id": "6796",

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-14",
-  "updatedAt": "2026-12-04T08:10:11.294Z",
+  "updatedAt": "2026-12-04T19:01:28.742Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
     "id": "10",
     "date": "14.12",
-    "now": "2026-12-04 09:09:32",
+    "now": "2026-12-04 19:59:55",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt0117550",
             "url": "https://www.imdb.com/title/tt0117550/",
             "rating": 2.7,
-            "votes": 10000
+            "votes": 10001
           },
           "filmweb": {
             "id": "152578",

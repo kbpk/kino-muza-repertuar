@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-10",
-  "updatedAt": "2026-12-04T08:10:11.294Z",
+  "updatedAt": "2026-12-04T19:01:28.742Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
     "id": "06",
     "date": "10.12",
-    "now": "2026-12-04 09:08:49",
+    "now": "2026-12-04 19:59:54",
     "info": [],
     "repertoire": [
       {
@@ -47,8 +47,8 @@
           "imdb": {
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
-            "rating": 6.3,
-            "votes": 54
+            "rating": 6.2,
+            "votes": 60
           },
           "filmweb": {
             "id": "10015384",
@@ -160,7 +160,7 @@
             "id": "tt35571123",
             "url": "https://www.imdb.com/title/tt35571123/",
             "rating": 6.6,
-            "votes": 87
+            "votes": 89
           },
           "filmweb": {
             "id": "10065018",
@@ -216,7 +216,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 31810
+            "votes": 32237
           },
           "filmweb": {
             "id": "10075493",
@@ -336,7 +336,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 909
+            "votes": 916
           },
           "filmweb": {
             "id": "10110275",
@@ -402,7 +402,7 @@
             "id": "tt13609648",
             "url": "https://www.imdb.com/title/tt13609648/",
             "rating": 7.1,
-            "votes": 14267
+            "votes": 14325
           },
           "filmweb": {
             "id": "10087170",
@@ -648,7 +648,7 @@
             "id": "tt39571626",
             "url": "https://www.imdb.com/title/tt39571626/",
             "rating": 6.5,
-            "votes": 523
+            "votes": 529
           },
           "filmweb": {
             "id": "10120908",
@@ -714,7 +714,7 @@
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
             "rating": 7,
-            "votes": 4288
+            "votes": 4606
           },
           "filmweb": {
             "id": "10113103",

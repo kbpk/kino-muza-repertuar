@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-08",
-  "updatedAt": "2026-12-03T12:34:30.755Z",
+  "updatedAt": "2026-12-04T08:10:11.294Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "05",
+    "id": "04",
     "date": "08.12",
-    "now": "2026-12-03 13:32:51",
+    "now": "2026-12-04 09:08:48",
     "info": [],
     "repertoire": [
       {
@@ -55,7 +55,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 332
+            "votes": 338
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",
@@ -118,8 +118,8 @@
             "genres": [
               "Dramat"
             ],
-            "rating": 0,
-            "votes": 0
+            "rating": 6.3,
+            "votes": 3
           },
           "rottenTomatoes": null
         },
@@ -174,7 +174,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 1888
+            "votes": 2002
           },
           "rottenTomatoes": null
         },
@@ -229,7 +229,7 @@
               "Melodramat"
             ],
             "rating": 7.1,
-            "votes": 4031
+            "votes": 4043
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/sense_and_sensibility_2026",
@@ -293,7 +293,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 1643
+            "votes": 1743
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -341,8 +341,8 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Dramat",
-          "Muzyczny"
+          "Muzyczny",
+          "Dramat"
         ],
         "external": {
           "imdb": null,
@@ -350,11 +350,11 @@
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Dramat",
-              "Muzyczny"
+              "Muzyczny",
+              "Dramat"
             ],
             "rating": 6.8,
-            "votes": 99
+            "votes": 100
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -364,7 +364,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 103,
+            "criticsVotes": 133,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -418,7 +418,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 30320
+            "votes": 30581
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -429,7 +429,7 @@
               "Lance Oppenheim"
             ],
             "criticsRating": null,
-            "criticsVotes": 275,
+            "criticsVotes": 276,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -485,7 +485,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 7311
+            "votes": 7502
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -600,8 +600,8 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Dramat",
-          "Muzyczny"
+          "Muzyczny",
+          "Dramat"
         ],
         "external": {
           "imdb": null,
@@ -609,11 +609,11 @@
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Dramat",
-              "Muzyczny"
+              "Muzyczny",
+              "Dramat"
             ],
             "rating": 6.8,
-            "votes": 99
+            "votes": 100
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -623,7 +623,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 103,
+            "criticsVotes": 133,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -679,7 +679,7 @@
               "Kryminał"
             ],
             "rating": 5.7,
-            "votes": 975
+            "votes": 1022
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -689,7 +689,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 174,
+            "criticsVotes": 177,
             "audienceRating": null,
             "audienceVotes": null
           }

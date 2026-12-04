@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-15",
-  "updatedAt": "2026-12-03T12:34:30.755Z",
+  "updatedAt": "2026-12-04T08:10:11.294Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "12",
+    "id": "11",
     "date": "15.12",
-    "now": "2026-12-03 13:33:21",
+    "now": "2026-12-04 09:09:33",
     "info": [],
     "repertoire": [
       {
@@ -57,7 +57,7 @@
               "Sci-Fi"
             ],
             "rating": 6.3,
-            "votes": 1582
+            "votes": 1586
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/klara_and_the_sun",
@@ -124,7 +124,7 @@
               "Romans"
             ],
             "rating": 7.1,
-            "votes": 6091
+            "votes": 6093
           },
           "rottenTomatoes": null
         },

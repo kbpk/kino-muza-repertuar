@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-09",
-  "updatedAt": "2026-12-04T19:01:28.742Z",
+  "updatedAt": "2026-12-05T18:45:59.321Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "05",
+    "id": "04",
     "date": "09.12",
-    "now": "2026-12-04 19:59:54",
+    "now": "2026-12-05 19:45:27",
     "info": [],
     "repertoire": [
       {
@@ -57,7 +57,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 2002
+            "votes": 2115
           },
           "rottenTomatoes": null
         },
@@ -95,8 +95,8 @@
         "description": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "shortDescription": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "genres": [
-          "Biograficzny",
-          "Dramat obyczajowy"
+          "Dramat obyczajowy",
+          "Biograficzny"
         ],
         "external": {
           "imdb": {
@@ -109,11 +109,11 @@
             "id": "10065018",
             "url": "https://www.filmweb.pl/film/Nasza+rewolucja-2026-10065018",
             "genres": [
-              "Biograficzny",
-              "Dramat obyczajowy"
+              "Dramat obyczajowy",
+              "Biograficzny"
             ],
             "rating": 6.4,
-            "votes": 2298
+            "votes": 2308
           },
           "rottenTomatoes": null
         },
@@ -166,7 +166,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 1743
+            "votes": 1823
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -214,8 +214,8 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Muzyczny",
-          "Dramat"
+          "Dramat",
+          "Muzyczny"
         ],
         "external": {
           "imdb": null,
@@ -223,11 +223,11 @@
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Muzyczny",
-              "Dramat"
+              "Dramat",
+              "Muzyczny"
             ],
-            "rating": 6.8,
-            "votes": 100
+            "rating": 6.6,
+            "votes": 330
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -237,7 +237,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 133,
+            "criticsVotes": 161,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -275,8 +275,8 @@
         "description": "Magia rodzinnych świąt, dwie siostry, niewygodna prawda, zero filtrów… i ta jedna noc, która zmieni wszystko! Absolutnie wszystko!",
         "shortDescription": "Magia rodzinnych świąt, dwie siostry, niewygodna prawda, zero filtrów… i ta jedna noc, która zmieni wszystko! Absolutnie wszystko!",
         "genres": [
-          "Komedia",
-          "Dramat"
+          "Dramat",
+          "Komedia"
         ],
         "external": {
           "imdb": {
@@ -289,11 +289,11 @@
             "id": "10111691",
             "url": "https://www.filmweb.pl/film/Witajcie+w+Laponii-2026-10111691",
             "genres": [
-              "Komedia",
-              "Dramat"
+              "Dramat",
+              "Komedia"
             ],
-            "rating": 6.4,
-            "votes": 8
+            "rating": 6.2,
+            "votes": 19
           },
           "rottenTomatoes": null
         },
@@ -346,7 +346,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 30581
+            "votes": 30825
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -357,7 +357,7 @@
               "Lance Oppenheim"
             ],
             "criticsRating": null,
-            "criticsVotes": 276,
+            "criticsVotes": 277,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -395,8 +395,8 @@
         "description": "Dwaj bracia prowadzący biznes w Nowym Jorku muszą ocalić rodzinę przed zemstą rosyjskiej mafii.",
         "shortDescription": "Dwaj bracia prowadzący biznes w Nowym Jorku muszą ocalić rodzinę przed zemstą rosyjskiej mafii.",
         "genres": [
-          "Dramat",
-          "Kryminał"
+          "Kryminał",
+          "Dramat"
         ],
         "external": {
           "imdb": {
@@ -409,11 +409,11 @@
             "id": "10113103",
             "url": "https://www.filmweb.pl/film/Papierowy+tygrys-2026-10113103",
             "genres": [
-              "Dramat",
-              "Kryminał"
+              "Kryminał",
+              "Dramat"
             ],
-            "rating": 5.7,
-            "votes": 1022
+            "rating": 5.8,
+            "votes": 1048
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -423,7 +423,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 177,
+            "criticsVotes": 181,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -476,8 +476,8 @@
             "genres": [
               "Dramat"
             ],
-            "rating": 6.3,
-            "votes": 3
+            "rating": 6.1,
+            "votes": 19
           },
           "rottenTomatoes": null
         },
@@ -532,7 +532,7 @@
               "Melodramat"
             ],
             "rating": 7.1,
-            "votes": 4043
+            "votes": 4055
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/sense_and_sensibility_2026",
@@ -580,8 +580,8 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Muzyczny",
-          "Dramat"
+          "Dramat",
+          "Muzyczny"
         ],
         "external": {
           "imdb": null,
@@ -589,11 +589,11 @@
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Muzyczny",
-              "Dramat"
+              "Dramat",
+              "Muzyczny"
             ],
-            "rating": 6.8,
-            "votes": 100
+            "rating": 6.6,
+            "votes": 330
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -603,7 +603,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 133,
+            "criticsVotes": 161,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -641,8 +641,8 @@
         "description": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "shortDescription": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "genres": [
-          "Czarna komedia",
-          "Szpiegowski"
+          "Szpiegowski",
+          "Czarna komedia"
         ],
         "external": {
           "imdb": {
@@ -655,11 +655,11 @@
             "id": "10075493",
             "url": "https://www.filmweb.pl/film/Dziki+Ko%C5%84+Dziewi%C4%99%C4%87-2026-10075493",
             "genres": [
-              "Czarna komedia",
-              "Szpiegowski"
+              "Szpiegowski",
+              "Czarna komedia"
             ],
             "rating": 8,
-            "votes": 7502
+            "votes": 7647
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -669,7 +669,7 @@
               "Martin McDonagh"
             ],
             "criticsRating": null,
-            "criticsVotes": 279,
+            "criticsVotes": 280,
             "audienceRating": null,
             "audienceVotes": null
           }

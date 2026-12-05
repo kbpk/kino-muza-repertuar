@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-05",
-  "updatedAt": "2026-12-04T19:01:28.742Z",
+  "updatedAt": "2026-12-05T18:45:59.321Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "01",
+    "id": "00",
     "date": "05.12",
-    "now": "2026-12-04 19:59:33",
+    "now": "2026-12-05 19:45:04",
     "info": [],
     "repertoire": [
       {
@@ -897,7 +897,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 30581
+            "votes": 30825
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -908,7 +908,7 @@
               "Lance Oppenheim"
             ],
             "criticsRating": null,
-            "criticsVotes": 276,
+            "criticsVotes": 277,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -946,8 +946,8 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Muzyczny",
-          "Dramat"
+          "Dramat",
+          "Muzyczny"
         ],
         "external": {
           "imdb": null,
@@ -955,11 +955,11 @@
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Muzyczny",
-              "Dramat"
+              "Dramat",
+              "Muzyczny"
             ],
-            "rating": 6.8,
-            "votes": 100
+            "rating": 6.6,
+            "votes": 330
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -969,7 +969,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 133,
+            "criticsVotes": 161,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -1023,7 +1023,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 338
+            "votes": 349
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",

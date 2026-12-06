@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "updatedAt": "2026-12-04T19:01:28.742Z",
+  "updatedAt": "2026-12-06T18:43:13.362Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "02",
+    "id": "00",
     "date": "06.12",
-    "now": "2026-12-04 19:59:12",
+    "now": "2026-12-06 19:42:20",
     "info": [],
     "repertoire": [
       {
@@ -784,8 +784,8 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Muzyczny",
-          "Dramat"
+          "Dramat",
+          "Muzyczny"
         ],
         "external": {
           "imdb": null,
@@ -793,11 +793,11 @@
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Muzyczny",
-              "Dramat"
+              "Dramat",
+              "Muzyczny"
             ],
-            "rating": 6.8,
-            "votes": 100
+            "rating": 6.5,
+            "votes": 530
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -807,7 +807,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 133,
+            "criticsVotes": 166,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -845,25 +845,25 @@
         "description": "Magia rodzinnych świąt, dwie siostry, niewygodna prawda, zero filtrów… i ta jedna noc, która zmieni wszystko! Absolutnie wszystko!",
         "shortDescription": "Magia rodzinnych świąt, dwie siostry, niewygodna prawda, zero filtrów… i ta jedna noc, która zmieni wszystko! Absolutnie wszystko!",
         "genres": [
-          "Komedia",
-          "Dramat"
+          "Dramat",
+          "Komedia"
         ],
         "external": {
           "imdb": {
             "id": "tt36932751",
             "url": "https://www.imdb.com/title/tt36932751/",
             "rating": 6.2,
-            "votes": 366
+            "votes": 369
           },
           "filmweb": {
             "id": "10111691",
             "url": "https://www.filmweb.pl/film/Witajcie+w+Laponii-2026-10111691",
             "genres": [
-              "Komedia",
-              "Dramat"
+              "Dramat",
+              "Komedia"
             ],
-            "rating": 6.4,
-            "votes": 8
+            "rating": 6.3,
+            "votes": 35
           },
           "rottenTomatoes": null
         },
@@ -908,7 +908,7 @@
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
             "rating": 7,
-            "votes": 4606
+            "votes": 4945
           },
           "filmweb": {
             "id": "10113103",
@@ -917,8 +917,8 @@
               "Dramat",
               "Kryminał"
             ],
-            "rating": 5.7,
-            "votes": 1022
+            "rating": 5.8,
+            "votes": 1082
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -928,7 +928,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 177,
+            "criticsVotes": 182,
             "audienceRating": null,
             "audienceVotes": null
           }

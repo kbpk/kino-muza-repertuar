@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-07",
-  "updatedAt": "2026-12-04T19:01:28.742Z",
+  "updatedAt": "2026-12-06T18:43:13.362Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "03",
+    "id": "01",
     "date": "07.12",
-    "now": "2026-12-04 19:59:33",
+    "now": "2026-12-06 19:42:26",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
             "rating": 6.2,
-            "votes": 60
+            "votes": 69
           },
           "filmweb": {
             "id": "10015384",
@@ -57,7 +57,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 2002
+            "votes": 2292
           },
           "rottenTomatoes": null
         },
@@ -94,25 +94,25 @@
         "description": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "shortDescription": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat.",
         "genres": [
-          "Biograficzny",
-          "Dramat obyczajowy"
+          "Dramat obyczajowy",
+          "Biograficzny"
         ],
         "external": {
           "imdb": {
             "id": "tt35571123",
             "url": "https://www.imdb.com/title/tt35571123/",
             "rating": 6.6,
-            "votes": 89
+            "votes": 93
           },
           "filmweb": {
             "id": "10065018",
             "url": "https://www.filmweb.pl/film/Nasza+rewolucja-2026-10065018",
             "genres": [
-              "Biograficzny",
-              "Dramat obyczajowy"
+              "Dramat obyczajowy",
+              "Biograficzny"
             ],
             "rating": 6.4,
-            "votes": 2298
+            "votes": 2323
           },
           "rottenTomatoes": null
         },
@@ -156,7 +156,7 @@
             "id": "tt45368240",
             "url": "https://www.imdb.com/title/tt45368240/",
             "rating": 8.7,
-            "votes": 69706
+            "votes": 73962
           },
           "filmweb": {
             "id": "10133825",
@@ -165,7 +165,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 30581
+            "votes": 31158
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -176,7 +176,7 @@
               "Lance Oppenheim"
             ],
             "criticsRating": null,
-            "criticsVotes": 276,
+            "criticsVotes": 277,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -221,7 +221,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 916
+            "votes": 927
           },
           "filmweb": {
             "id": "10110275",
@@ -230,7 +230,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 1743
+            "votes": 1916
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -286,7 +286,7 @@
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
             "rating": 6.2,
-            "votes": 60
+            "votes": 69
           },
           "filmweb": {
             "id": "10015384",
@@ -296,7 +296,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 2002
+            "votes": 2292
           },
           "rottenTomatoes": null
         },
@@ -348,8 +348,8 @@
             "genres": [
               "Dramat"
             ],
-            "rating": 6.3,
-            "votes": 3
+            "rating": 5.6,
+            "votes": 29
           },
           "rottenTomatoes": null
         },
@@ -394,7 +394,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 32237
+            "votes": 32989
           },
           "filmweb": {
             "id": "10075493",
@@ -404,7 +404,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 7502
+            "votes": 7860
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -414,7 +414,7 @@
               "Martin McDonagh"
             ],
             "criticsRating": null,
-            "criticsVotes": 279,
+            "criticsVotes": 281,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -460,7 +460,7 @@
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
             "rating": 7,
-            "votes": 4606
+            "votes": 4945
           },
           "filmweb": {
             "id": "10113103",
@@ -469,8 +469,8 @@
               "Dramat",
               "Kryminał"
             ],
-            "rating": 5.7,
-            "votes": 1022
+            "rating": 5.8,
+            "votes": 1082
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -480,7 +480,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 177,
+            "criticsVotes": 182,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -518,25 +518,25 @@
         "description": "Magia rodzinnych świąt, dwie siostry, niewygodna prawda, zero filtrów… i ta jedna noc, która zmieni wszystko! Absolutnie wszystko!",
         "shortDescription": "Magia rodzinnych świąt, dwie siostry, niewygodna prawda, zero filtrów… i ta jedna noc, która zmieni wszystko! Absolutnie wszystko!",
         "genres": [
-          "Komedia",
-          "Dramat"
+          "Dramat",
+          "Komedia"
         ],
         "external": {
           "imdb": {
             "id": "tt36932751",
             "url": "https://www.imdb.com/title/tt36932751/",
             "rating": 6.2,
-            "votes": 366
+            "votes": 369
           },
           "filmweb": {
             "id": "10111691",
             "url": "https://www.filmweb.pl/film/Witajcie+w+Laponii-2026-10111691",
             "genres": [
-              "Komedia",
-              "Dramat"
+              "Dramat",
+              "Komedia"
             ],
-            "rating": 6.4,
-            "votes": 8
+            "rating": 6.3,
+            "votes": 35
           },
           "rottenTomatoes": null
         },
@@ -580,7 +580,7 @@
             "id": "tt45368240",
             "url": "https://www.imdb.com/title/tt45368240/",
             "rating": 8.7,
-            "votes": 69706
+            "votes": 73962
           },
           "filmweb": {
             "id": "10133825",
@@ -589,7 +589,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 30581
+            "votes": 31158
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -600,7 +600,7 @@
               "Lance Oppenheim"
             ],
             "criticsRating": null,
-            "criticsVotes": 276,
+            "criticsVotes": 277,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -638,8 +638,8 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Muzyczny",
-          "Dramat"
+          "Dramat",
+          "Muzyczny"
         ],
         "external": {
           "imdb": null,
@@ -647,11 +647,11 @@
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Muzyczny",
-              "Dramat"
+              "Dramat",
+              "Muzyczny"
             ],
-            "rating": 6.8,
-            "votes": 100
+            "rating": 6.5,
+            "votes": 530
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -661,7 +661,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 133,
+            "criticsVotes": 166,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -707,7 +707,7 @@
             "id": "tt39571626",
             "url": "https://www.imdb.com/title/tt39571626/",
             "rating": 6.5,
-            "votes": 529
+            "votes": 544
           },
           "filmweb": {
             "id": "10120908",
@@ -716,7 +716,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 338
+            "votes": 365
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",

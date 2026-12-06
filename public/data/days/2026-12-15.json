@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-15",
-  "updatedAt": "2026-12-04T19:01:28.742Z",
+  "updatedAt": "2026-12-06T18:43:13.362Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "11",
+    "id": "09",
     "date": "15.12",
-    "now": "2026-12-04 20:00:19",
+    "now": "2026-12-06 19:42:42",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt14371256",
             "url": "https://www.imdb.com/title/tt14371256/",
             "rating": 6.4,
-            "votes": 3059
+            "votes": 3084
           },
           "filmweb": {
             "id": "10035554",
@@ -57,7 +57,7 @@
               "Sci-Fi"
             ],
             "rating": 6.3,
-            "votes": 1586
+            "votes": 1588
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/klara_and_the_sun",
@@ -106,22 +106,22 @@
         "description": "Tina jest siostrą Pabla. Ich rodzice rozstali się, kiedy Tina miała na imię Tino i była chłopcem, a gdy zamieszkała z ojcem, od pewnego czasu już z nim sypiała.",
         "shortDescription": "Tina jest siostrą Pabla. Ich rodzice rozstali się, kiedy Tina miała na imię Tino i była chłopcem, a gdy zamieszkała z ojcem, od pewnego czasu już z nim sypiała.",
         "genres": [
-          "Dramat",
-          "Romans"
+          "Romans",
+          "Dramat"
         ],
         "external": {
           "imdb": {
             "id": "tt0093412",
             "url": "https://www.imdb.com/title/tt0093412/",
             "rating": 7.1,
-            "votes": 15730
+            "votes": 15731
           },
           "filmweb": {
             "id": "7061",
             "url": "https://www.filmweb.pl/film/Prawo+po%C5%BC%C4%85dania-1987-7061",
             "genres": [
-              "Dramat",
-              "Romans"
+              "Romans",
+              "Dramat"
             ],
             "rating": 7.1,
             "votes": 6093

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "updatedAt": "2026-12-06T18:43:13.362Z",
+  "updatedAt": "2026-12-07T23:47:40.137Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "24",
+    "id": "22",
     "date": "30.12",
-    "now": "2026-12-06 19:42:49",
+    "now": "2026-12-08 00:47:17",
     "info": [],
     "repertoire": [
       {
@@ -49,7 +49,7 @@
             "id": "tt14849194",
             "url": "https://www.imdb.com/title/tt14849194/",
             "rating": 7.9,
-            "votes": 277700
+            "votes": 277842
           },
           "filmweb": {
             "id": "10032689",
@@ -60,7 +60,7 @@
               "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 69308
+            "votes": 69347
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",

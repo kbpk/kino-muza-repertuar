@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-08",
-  "updatedAt": "2026-12-06T18:43:13.362Z",
+  "updatedAt": "2026-12-07T23:47:40.137Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "02",
+    "id": "00",
     "date": "08.12",
-    "now": "2026-12-06 19:42:29",
+    "now": "2026-12-08 00:46:57",
     "info": [],
     "repertoire": [
       {
@@ -46,7 +46,7 @@
             "id": "tt39571626",
             "url": "https://www.imdb.com/title/tt39571626/",
             "rating": 6.5,
-            "votes": 544
+            "votes": 554
           },
           "filmweb": {
             "id": "10120908",
@@ -55,7 +55,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 365
+            "votes": 385
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",
@@ -118,8 +118,8 @@
             "genres": [
               "Dramat"
             ],
-            "rating": 5.6,
-            "votes": 29
+            "rating": 5.7,
+            "votes": 38
           },
           "rottenTomatoes": null
         },
@@ -164,7 +164,7 @@
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
             "rating": 6.2,
-            "votes": 69
+            "votes": 78
           },
           "filmweb": {
             "id": "10015384",
@@ -174,7 +174,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 2292
+            "votes": 2476
           },
           "rottenTomatoes": null
         },
@@ -211,25 +211,25 @@
         "description": "Akcja, osadzona w Anglii epoki georgiańskiej, podąża za losami zamożnego pana Dashwooda, który umiera, pozostawiając swoją drugą żonę oraz trzy córki w trudnej sytuacji finansowej.",
         "shortDescription": "Akcja, osadzona w Anglii epoki georgiańskiej, podąża za losami zamożnego pana Dashwooda, który umiera, pozostawiając swoją drugą żonę oraz trzy córki w trudnej sytuacji finansowej.",
         "genres": [
-          "Melodramat",
-          "Kostiumowy"
+          "Kostiumowy",
+          "Melodramat"
         ],
         "external": {
           "imdb": {
             "id": "tt13609648",
             "url": "https://www.imdb.com/title/tt13609648/",
             "rating": 7.1,
-            "votes": 14557
+            "votes": 14756
           },
           "filmweb": {
             "id": "10087170",
             "url": "https://www.filmweb.pl/film/Rozwa%C5%BCna+i+romantyczna-2026-10087170",
             "genres": [
-              "Melodramat",
-              "Kostiumowy"
+              "Kostiumowy",
+              "Melodramat"
             ],
             "rating": 7.1,
-            "votes": 4066
+            "votes": 4086
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/sense_and_sensibility_2026",
@@ -239,7 +239,7 @@
               "Georgia Oakley"
             ],
             "criticsRating": null,
-            "criticsVotes": 146,
+            "criticsVotes": 148,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -284,7 +284,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 927
+            "votes": 930
           },
           "filmweb": {
             "id": "10110275",
@@ -293,7 +293,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 1916
+            "votes": 2001
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -341,8 +341,8 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Dramat",
-          "Muzyczny"
+          "Muzyczny",
+          "Dramat"
         ],
         "external": {
           "imdb": null,
@@ -350,11 +350,11 @@
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Dramat",
-              "Muzyczny"
+              "Muzyczny",
+              "Dramat"
             ],
             "rating": 6.5,
-            "votes": 530
+            "votes": 698
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -364,7 +364,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 166,
+            "criticsVotes": 181,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -409,7 +409,7 @@
             "id": "tt45368240",
             "url": "https://www.imdb.com/title/tt45368240/",
             "rating": 8.7,
-            "votes": 73962
+            "votes": 76777
           },
           "filmweb": {
             "id": "10133825",
@@ -418,7 +418,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 31158
+            "votes": 31554
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -429,7 +429,7 @@
               "Lance Oppenheim"
             ],
             "criticsRating": null,
-            "criticsVotes": 277,
+            "criticsVotes": 280,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -475,7 +475,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 32989
+            "votes": 33462
           },
           "filmweb": {
             "id": "10075493",
@@ -485,7 +485,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 7860
+            "votes": 8089
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -542,7 +542,7 @@
             "id": "tt0091495",
             "url": "https://www.imdb.com/title/tt0091495/",
             "rating": 6.9,
-            "votes": 14396
+            "votes": 14401
           },
           "filmweb": {
             "id": "7596",
@@ -552,7 +552,7 @@
               "Psychologiczny"
             ],
             "rating": 7.1,
-            "votes": 7138
+            "votes": 7139
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/matador",
@@ -600,8 +600,8 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Dramat",
-          "Muzyczny"
+          "Muzyczny",
+          "Dramat"
         ],
         "external": {
           "imdb": null,
@@ -609,11 +609,11 @@
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Dramat",
-              "Muzyczny"
+              "Muzyczny",
+              "Dramat"
             ],
             "rating": 6.5,
-            "votes": 530
+            "votes": 698
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -623,7 +623,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 166,
+            "criticsVotes": 181,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -669,7 +669,7 @@
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
             "rating": 7,
-            "votes": 4945
+            "votes": 5095
           },
           "filmweb": {
             "id": "10113103",
@@ -679,7 +679,7 @@
               "Kryminał"
             ],
             "rating": 5.8,
-            "votes": 1082
+            "votes": 1115
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -689,7 +689,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 182,
+            "criticsVotes": 183,
             "audienceRating": null,
             "audienceVotes": null
           }

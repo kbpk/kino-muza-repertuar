@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-08T21:58:56.223Z",
+  "source": "https://www.kinomuza.pl/repertoire/day/",
+  "day": {
+    "id": "09",
+    "date": "17.12",
+    "now": "2026-12-08 22:57:19",
+    "info": [],
+    "repertoire": [
+      {
+        "hour": "14:30",
+        "datetime": "2026-12-17 14:30:00",
+        "title": "Dziki Koń Dziewięć",
+        "originalTitle": "Wild Horse Nine",
+        "director": "Martin McDonagh",
+        "year": "2026",
+        "premiereDate": "2026-11-17",
+        "duration": "118",
+        "countries": "Wielka Brytania, USA, Chile",
+        "shortDesc": "<p>To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Martin McDonagh <br>Wielka Brytania, USA, Chile <br>2026,118’",
+        "desc": "<p>To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/dziki-kon-dziewiec/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1034683#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Dziki Koń Dziewięć",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/dziki-kon-2-800x450.jpg",
+        "cycle": "przyzwoicie tanie czwartki",
+        "description": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
+        "shortDescription": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
+        "genres": [
+          "Szpiegowski",
+          "Czarna komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt15799564",
+            "url": "https://www.imdb.com/title/tt15799564/",
+            "rating": 8.1,
+            "votes": 33462
+          },
+          "filmweb": {
+            "id": "10075493",
+            "url": "https://www.filmweb.pl/film/Dziki+Ko%C5%84+Dziewi%C4%99%C4%87-2026-10075493",
+            "genres": [
+              "Szpiegowski",
+              "Czarna komedia"
+            ],
+            "rating": 8,
+            "votes": 8203
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
+            "title": "Wild Horse Nine",
+            "year": "2026",
+            "directors": [
+              "Martin McDonagh"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 281,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Film Martina McDonagha Dziki Koń Dziewięć  otrzymał aż 13 minut owacji na stojąco podczas swojej światowej premiery na Festiwalu Filmowym w Wenecji! Odtwórca głównej roli, 72-letni John Malkovich, ocierał łzy wzruszenia, gdy publiczność nie przestawała bić braw. Krytycy natychmiast okrzyknęli jego występ „rolą życia” i wróżą mu Oscara\n\nTo polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA (w tych rolach Malkovich i Sam Rockwell). Na krótko przed zamachem stanu w Chile w 1973 roku agenci CIA Chris i Lee zostają wysłani z Santiago na Wyspę Wielkanocną przez swoją szefową, MJ. W cieniu słynnych posągów wyspy wieloletni partnerzy muszą zmierzyć się z mroczną przeszłością i spiskami, które zaczynają wychodzić na jaw. Tymczasem nowa więź Chrisa z dwojgiem zbuntowanych studentów grozi tym, że pobyt wszystkich w tym odległym raju wymknie się spod kontroli.",
+        "poster": "media/posters/26ce6bd92d921ecc89ad.webp"
+      },
+      {
+        "hour": "14:45",
+        "datetime": "2026-12-17 14:45:00",
+        "title": "Violetta Villas",
+        "originalTitle": "",
+        "director": "Karolina Bielawska",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "126",
+        "countries": "Polska",
+        "shortDesc": "<p>Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.</p>\n",
+        "lang": "pl",
+        "subtitlesLang": "",
+        "age": "16",
+        "credits": "reż. Karolina Bielawska <br>Polska <br>2026,126’",
+        "desc": "<p>Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/violetta-villas/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1034637#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Violetta Villas",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/violeta-2-800x450.jpg",
+        "cycle": "przyzwoicie tanie czwartki",
+        "description": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.",
+        "shortDescription": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.",
+        "genres": [
+          "Biograficzny",
+          "Dramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt21151342",
+            "url": "https://www.imdb.com/title/tt21151342/",
+            "rating": 6.2,
+            "votes": 78
+          },
+          "filmweb": {
+            "id": "10015384",
+            "url": "https://www.filmweb.pl/film/Violetta+Villas-2026-10015384",
+            "genres": [
+              "Biograficzny",
+              "Dramat"
+            ],
+            "rating": 6,
+            "votes": 2603
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy. Za reżyserię odpowiada Karolina Bielawska – autorka nagradzanego dokumentu „Mów mi Marianna”, uhonorowanego m.in. Złotym Rogiem na Krakowskim Festiwalu Filmowym oraz wyróżnieniami w Locarno, Lizbonie i Sankt Petersburgu. Reżyserka została również nominowana również do Paszportu „Polityki”. Jest ona też współautorką scenariusza, który stworzyła wspólnie z Małgorzatą Gospodarek. Za charakteryzację Sandry Drzymalskiej odpowiada zespół nominowany do tegorocznych Oscarów za Najlepszą Charakteryzację w filmie „Brzydka siostra” – Anne Cathrine Sauerberg i Thomas Foldberg.",
+        "poster": "media/posters/82f380ac9eac61607781.webp"
+      },
+      {
+        "hour": "14:45",
+        "datetime": "2026-12-17 14:45:00",
+        "title": "Tierra viva",
+        "originalTitle": "",
+        "director": "Blaise Grisson",
+        "year": "2026",
+        "premiereDate": "2026-12-04",
+        "duration": "97",
+        "countries": "Polska, Gwatemala",
+        "shortDesc": "<p>Intymna opowieść o żałobie, pamięci i bliskości, która przychodzi z nieoczekiwanej strony. Film balansuje na granicy fabuły i dokumentu.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl+en",
+        "age": "16",
+        "credits": "reż. Blaise Grisson <br>Polska, Gwatemala <br>2026,97’",
+        "desc": "<p>Intymna opowieść o żałobie, pamięci i bliskości, która przychodzi z nieoczekiwanej strony. Film balansuje na granicy fabuły i dokumentu.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/tierra-viva/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1034964#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Tierra viva",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/tera-2-800x450.jpg",
+        "cycle": "przyzwoicie tanie czwartki",
+        "description": "Intymna opowieść o żałobie, pamięci i bliskości, która przychodzi z nieoczekiwanej strony. Film balansuje na granicy fabuły i dokumentu.",
+        "shortDescription": "Intymna opowieść o żałobie, pamięci i bliskości, która przychodzi z nieoczekiwanej strony. Film balansuje na granicy fabuły i dokumentu.",
+        "genres": [
+          "Dramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt49567413",
+            "url": "https://www.imdb.com/title/tt49567413/",
+            "rating": null,
+            "votes": null
+          },
+          "filmweb": {
+            "id": "10094244",
+            "url": "https://www.filmweb.pl/film/Tierra+viva-2026-10094244",
+            "genres": [
+              "Dramat"
+            ],
+            "rating": 6,
+            "votes": 48
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "Marta, niegdyś sławna polska piosenkarka, przyjeżdża do Gwatemali po nagłej śmierci swojego syna, Daniela. Na lotnisku czeka na nią Marco, partner Daniela — mężczyzna, o którego istnieniu nigdy wcześniej nie słyszała. Wyruszają razem w podróż przez kraj, aby pochować Daniela, jednak między nimi narasta napięcie, kształtowane przez różnice kulturowe, przemilczane prawdy i nierozliczoną przeszłość. To, co początkowo jest walką o kontrolę, stopniowo przeradza się w nieoczekiwaną konfrontację z tym, kim byli — i kim nie potrafili być — dla Daniela.\n\nFilm opowiedziany jest w intymnym, niemal dokumentalnym stylu, pozostając blisko bohaterów przemierzających prawdziwe miejsca i spotykających realnych ludzi. Ważną rolę gra w nim muzyka – od przeszłości Marty jako piosenkarki po bardziej surowe i osobiste formy ekspresji, które pojawiają się podczas podróży.\n\nFilm dostępny z audiodeskrypcją lub lektorem. Skorzystaj bezpłatnie z aplikacji Kino Dostępne 2.0 w Twoim telefonie –  http://kinodostepne.pl",
+        "poster": "media/posters/850cdaa56a73fad26fe4.webp"
+      },
+      {
+        "hour": "16:45",
+        "datetime": "2026-12-17 16:45:00",
+        "title": "Behemot!",
+        "originalTitle": "",
+        "director": "Tony Gilroy",
+        "year": "2026",
+        "premiereDate": "2026-12-04",
+        "duration": "124",
+        "countries": "USA",
+        "shortDesc": "<p>Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Tony Gilroy <br>USA <br>2026,124’",
+        "desc": "<p>Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/behemot/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1034965#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Behemot!",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/2behemot-800x450.jpg",
+        "cycle": "przyzwoicie tanie czwartki",
+        "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
+        "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
+        "genres": [
+          "Muzyczny",
+          "Dramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt36415529",
+            "url": "https://www.imdb.com/title/tt36415529/",
+            "rating": 7.2,
+            "votes": 2352
+          },
+          "filmweb": {
+            "id": "10091549",
+            "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
+            "genres": [
+              "Muzyczny",
+              "Dramat"
+            ],
+            "rating": 6.5,
+            "votes": 844
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/behemoth_2026",
+            "title": "Behemoth! (2026)",
+            "year": "2026",
+            "directors": [
+              "Tony Gilroy"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 194,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Utalentowany wiolonczelista Alex Serian (Pedro Pascal) wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie. Muzyka, która od lat wyznacza rytm jego życia, tym razem zabierze go w podróż, która na zawsze wszystko zmieni.\n\nFilm ponownie połączył Gilroya z czołowymi twórcami, z którymi współpracował przy wcześniejszych swoich produkcjach. W skład zespołu weszli m.in.: producentka Sanne Wohlenberg ( Andor, Czarnobyl ), producent i montażysta John Gilroy ( Łotr 1. Gwiezdne wojny – historie, Wolny strzelec ), operator Damián García ( Andor, Ashes ), scenografka Jade Healy ( Zabicie świętego jelenia, Zaproszenie ), kostiumografka Mary Zophres ( La La Land, Co jest grane, Davis? ) oraz reżyserka castingu Carmen Cuba ( Stranger Things, Wybraniec ).\n\nW filmie Behemot! po raz pierwszy w historii kina nad oprawą muzyczną pracowało aż dziewięciu uznanych kompozytorów, tworzących wspólnie The BEHEMOTH! Collective . Michael Abels ( To my, Uciekaj! ), Emily Bear ( Vaiana 2 ), Lukas Frank ( Na wschód od Wall ), Michael Giacchino ( Odlot, Iniemamocni ), James Newton Howard ( Michael Clayton, Opór ), Henry Jackman ( Kapitan Phillips ), Nami Melumad ( Thor: Miłośc i grom ), Brandon Roberts ( Andor, Free Solo ) oraz Alan Silvestri ( Forrest Gump, Ekspres polarny ) skomponowali całą oryginalną muzykę do filmu.",
+        "poster": "media/posters/dcdbeed0998c43a0cac8.webp"
+      },
+      {
+        "hour": "17:00",
+        "datetime": "2026-12-17 17:00:00",
+        "title": "Wiklinowy mąż",
+        "originalTitle": "Wicker",
+        "director": "Alex Huston Fischer, Eleanor Wilson",
+        "year": "2026",
+        "premiereDate": "2026-12-11",
+        "duration": "105",
+        "countries": "Australia, USA, Wielka Brytania",
+        "shortDesc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Alex Huston Fischer, Eleanor Wilson <br>Australia, USA, Wielka Brytania <br>2026,105’",
+        "desc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/wiklinowy-maz/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1034684#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Wiklinowy mąż",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/maz-2-800x450.jpg",
+        "cycle": "przyzwoicie tanie czwartki",
+        "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "genres": [
+          "Fantasy",
+          "Komedia rom."
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt29611136",
+            "url": "https://www.imdb.com/title/tt29611136/",
+            "rating": 7.2,
+            "votes": 16230
+          },
+          "filmweb": {
+            "id": "10108008",
+            "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
+            "genres": [
+              "Fantasy",
+              "Komedia rom."
+            ],
+            "rating": 6.6,
+            "votes": 635
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/wicker",
+            "title": "Wicker",
+            "year": "2026",
+            "directors": [
+              "Alex Huston Fischer",
+              "Eleanor Wilson"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 217,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "poster": "media/posters/5952d45dfdddb0d1c992.webp"
+      },
+      {
+        "hour": "17:15",
+        "datetime": "2026-12-17 17:15:00",
+        "title": "Diuna: Część Trzecia",
+        "originalTitle": "Dune: Part Three",
+        "director": "Denis Villeneuve",
+        "year": "2026",
+        "premiereDate": "2026-12-16",
+        "duration": "150",
+        "countries": "USA",
+        "shortDesc": "<p>Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Denis Villeneuve <br>USA <br>2026,150’",
+        "desc": "<p>Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/diuna-czesc-trzecia/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1034638#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Diuna: Część Trzecia",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/diuna3-3-800x450.jpg",
+        "cycle": "przyzwoicie tanie czwartki",
+        "description": "Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.",
+        "shortDescription": "Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.",
+        "genres": [
+          "Sci-Fi"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt31378509",
+            "url": "https://www.imdb.com/title/tt31378509/",
+            "rating": null,
+            "votes": null
+          },
+          "filmweb": {
+            "id": "10068059",
+            "url": "https://www.filmweb.pl/film/Diuna%3A+Cz%C4%99%C5%9B%C4%87+trzecia-2026-10068059",
+            "genres": [
+              "Sci-Fi"
+            ],
+            "rating": 0,
+            "votes": 0
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/dune_part_three",
+            "title": "Dune: Part Three",
+            "year": "2026",
+            "directors": [
+              "Denis Villeneuve"
+            ],
+            "criticsRating": null,
+            "criticsVotes": null,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji. Wracają dawni sojusznicy, pojawiają się nowe, potworne zagrożenia, a za każdym rogiem czai się zdrada. Paul, nawiedzany wizjami upadku Imperium i powrotu dawnej ukochanej, zostaje wciągnięty we wszechogarniający spisek z Chani w roli głównej. Kiedy bunt się nasila, a wrogowie nadciągają, Paul musi zmierzyć się z prawdziwą ceną władzy i losu tych, których kocha najbardziej.",
+        "poster": "media/posters/a988a2376c690ba4e2c2.webp"
+      }
+    ]
+  }
+}

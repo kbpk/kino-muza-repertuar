@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-14",
-  "updatedAt": "2026-12-08T21:58:56.223Z",
+  "updatedAt": "2026-12-10T00:51:31.574Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "06",
+    "id": "04",
     "date": "14.12",
-    "now": "2026-12-08 22:55:33",
+    "now": "2026-12-10 01:50:45",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
             "rating": 6.2,
-            "votes": 78
+            "votes": 83
           },
           "filmweb": {
             "id": "10015384",
@@ -57,7 +57,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 2603
+            "votes": 2710
           },
           "rottenTomatoes": null
         },
@@ -102,7 +102,7 @@
             "id": "tt36415529",
             "url": "https://www.imdb.com/title/tt36415529/",
             "rating": 7.2,
-            "votes": 2352
+            "votes": 3141
           },
           "filmweb": {
             "id": "10091549",
@@ -111,8 +111,8 @@
               "Muzyczny",
               "Dramat"
             ],
-            "rating": 6.5,
-            "votes": 844
+            "rating": 6.6,
+            "votes": 1041
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -122,7 +122,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 194,
+            "criticsVotes": 201,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -160,25 +160,25 @@
         "description": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "shortDescription": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "genres": [
-          "Szpiegowski",
-          "Czarna komedia"
+          "Czarna komedia",
+          "Szpiegowski"
         ],
         "external": {
           "imdb": {
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 33462
+            "votes": 34121
           },
           "filmweb": {
             "id": "10075493",
             "url": "https://www.filmweb.pl/film/Dziki+Ko%C5%84+Dziewi%C4%99%C4%87-2026-10075493",
             "genres": [
-              "Szpiegowski",
-              "Czarna komedia"
+              "Czarna komedia",
+              "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 8203
+            "votes": 8330
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -188,7 +188,7 @@
               "Martin McDonagh"
             ],
             "criticsRating": null,
-            "criticsVotes": 281,
+            "criticsVotes": 284,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -234,7 +234,7 @@
             "id": "tt36415529",
             "url": "https://www.imdb.com/title/tt36415529/",
             "rating": 7.2,
-            "votes": 2352
+            "votes": 3141
           },
           "filmweb": {
             "id": "10091549",
@@ -243,8 +243,8 @@
               "Muzyczny",
               "Dramat"
             ],
-            "rating": 6.5,
-            "votes": 844
+            "rating": 6.6,
+            "votes": 1041
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -254,7 +254,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 194,
+            "criticsVotes": 201,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -300,7 +300,7 @@
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
             "rating": 7,
-            "votes": 5095
+            "votes": 5329
           },
           "filmweb": {
             "id": "10113103",
@@ -310,7 +310,7 @@
               "Kryminał"
             ],
             "rating": 5.8,
-            "votes": 1139
+            "votes": 1159
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -320,7 +320,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 183,
+            "criticsVotes": 184,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -366,7 +366,7 @@
             "id": "tt36932751",
             "url": "https://www.imdb.com/title/tt36932751/",
             "rating": 6.2,
-            "votes": 373
+            "votes": 377
           },
           "filmweb": {
             "id": "10111691",
@@ -376,7 +376,7 @@
               "Dramat"
             ],
             "rating": 6.4,
-            "votes": 70
+            "votes": 87
           },
           "rottenTomatoes": null
         },
@@ -421,7 +421,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 16230
+            "votes": 16822
           },
           "filmweb": {
             "id": "10108008",
@@ -431,7 +431,7 @@
               "Komedia rom."
             ],
             "rating": 6.6,
-            "votes": 635
+            "votes": 657
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -442,7 +442,7 @@
               "Eleanor Wilson"
             ],
             "criticsRating": null,
-            "criticsVotes": 217,
+            "criticsVotes": 219,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -488,7 +488,7 @@
             "id": "tt0117550",
             "url": "https://www.imdb.com/title/tt0117550/",
             "rating": 2.7,
-            "votes": 10004
+            "votes": 10005
           },
           "filmweb": {
             "id": "152578",
@@ -552,7 +552,7 @@
             "id": "tt39571626",
             "url": "https://www.imdb.com/title/tt39571626/",
             "rating": 6.5,
-            "votes": 554
+            "votes": 565
           },
           "filmweb": {
             "id": "10120908",
@@ -561,7 +561,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 394
+            "votes": 414
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",
@@ -609,25 +609,25 @@
         "description": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "shortDescription": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "genres": [
-          "Szpiegowski",
-          "Czarna komedia"
+          "Czarna komedia",
+          "Szpiegowski"
         ],
         "external": {
           "imdb": {
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 33462
+            "votes": 34121
           },
           "filmweb": {
             "id": "10075493",
             "url": "https://www.filmweb.pl/film/Dziki+Ko%C5%84+Dziewi%C4%99%C4%87-2026-10075493",
             "genres": [
-              "Szpiegowski",
-              "Czarna komedia"
+              "Czarna komedia",
+              "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 8203
+            "votes": 8330
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -637,7 +637,7 @@
               "Martin McDonagh"
             ],
             "criticsRating": null,
-            "criticsVotes": 281,
+            "criticsVotes": 284,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -683,7 +683,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 16230
+            "votes": 16822
           },
           "filmweb": {
             "id": "10108008",
@@ -693,7 +693,7 @@
               "Komedia rom."
             ],
             "rating": 6.6,
-            "votes": 635
+            "votes": 657
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -704,7 +704,7 @@
               "Eleanor Wilson"
             ],
             "criticsRating": null,
-            "criticsVotes": 217,
+            "criticsVotes": 219,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -758,8 +758,8 @@
             "genres": [
               "Dramat"
             ],
-            "rating": 6,
-            "votes": 48
+            "rating": 5.8,
+            "votes": 55
           },
           "rottenTomatoes": null
         },

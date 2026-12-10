@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-17",
-  "updatedAt": "2026-12-08T21:58:56.223Z",
+  "updatedAt": "2026-12-10T00:51:31.574Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "09",
+    "id": "07",
     "date": "17.12",
-    "now": "2026-12-08 22:57:19",
+    "now": "2026-12-10 01:50:50",
     "info": [],
     "repertoire": [
       {
@@ -40,25 +40,25 @@
         "description": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "shortDescription": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "genres": [
-          "Szpiegowski",
-          "Czarna komedia"
+          "Czarna komedia",
+          "Szpiegowski"
         ],
         "external": {
           "imdb": {
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 33462
+            "votes": 34121
           },
           "filmweb": {
             "id": "10075493",
             "url": "https://www.filmweb.pl/film/Dziki+Ko%C5%84+Dziewi%C4%99%C4%87-2026-10075493",
             "genres": [
-              "Szpiegowski",
-              "Czarna komedia"
+              "Czarna komedia",
+              "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 8203
+            "votes": 8330
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -68,7 +68,7 @@
               "Martin McDonagh"
             ],
             "criticsRating": null,
-            "criticsVotes": 281,
+            "criticsVotes": 284,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -115,7 +115,7 @@
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
             "rating": 6.2,
-            "votes": 78
+            "votes": 83
           },
           "filmweb": {
             "id": "10015384",
@@ -125,7 +125,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 2603
+            "votes": 2710
           },
           "rottenTomatoes": null
         },
@@ -178,8 +178,8 @@
             "genres": [
               "Dramat"
             ],
-            "rating": 6,
-            "votes": 48
+            "rating": 5.8,
+            "votes": 55
           },
           "rottenTomatoes": null
         },
@@ -225,7 +225,7 @@
             "id": "tt36415529",
             "url": "https://www.imdb.com/title/tt36415529/",
             "rating": 7.2,
-            "votes": 2352
+            "votes": 3141
           },
           "filmweb": {
             "id": "10091549",
@@ -234,8 +234,8 @@
               "Muzyczny",
               "Dramat"
             ],
-            "rating": 6.5,
-            "votes": 844
+            "rating": 6.6,
+            "votes": 1041
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -245,7 +245,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 194,
+            "criticsVotes": 201,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -292,7 +292,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 16230
+            "votes": 16822
           },
           "filmweb": {
             "id": "10108008",
@@ -302,7 +302,7 @@
               "Komedia rom."
             ],
             "rating": 6.6,
-            "votes": 635
+            "votes": 657
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -313,7 +313,7 @@
               "Eleanor Wilson"
             ],
             "criticsRating": null,
-            "criticsVotes": 217,
+            "criticsVotes": 219,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -378,7 +378,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": null,
+            "criticsVotes": 108,
             "audienceRating": null,
             "audienceVotes": null
           }

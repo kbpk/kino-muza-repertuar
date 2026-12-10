@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-12",
-  "updatedAt": "2026-12-08T21:58:56.223Z",
+  "updatedAt": "2026-12-10T00:51:31.574Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "04",
+    "id": "02",
     "date": "12.12",
-    "now": "2026-12-08 22:56:25",
+    "now": "2026-12-10 01:50:41",
     "info": [],
     "repertoire": [
       {
@@ -82,28 +82,28 @@
         "shortDescription": "Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata.",
         "genres": [
           "Animacja",
-          "Komedia",
           "Familijny",
+          "Komedia",
           "Przygodowy"
         ],
         "external": {
           "imdb": {
             "id": "tt32243339",
             "url": "https://www.imdb.com/title/tt32243339/",
-            "rating": 6.5,
-            "votes": 161
+            "rating": 6.4,
+            "votes": 208
           },
           "filmweb": {
             "id": "10053410",
             "url": "https://www.filmweb.pl/film/Asteriks+i+Obeliks%3A+Kr%C3%B3lestwo+Nubii-2026-10053410",
             "genres": [
               "Animacja",
-              "Komedia",
               "Familijny",
+              "Komedia",
               "Przygodowy"
             ],
             "rating": 6.7,
-            "votes": 290
+            "votes": 326
           },
           "rottenTomatoes": null
         },
@@ -148,7 +148,7 @@
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
             "rating": 6.2,
-            "votes": 78
+            "votes": 83
           },
           "filmweb": {
             "id": "10015384",
@@ -158,7 +158,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 2603
+            "votes": 2710
           },
           "rottenTomatoes": null
         },
@@ -195,25 +195,25 @@
         "description": "Dzieło Prusa od blisko 140 lat rozpala emocje i wyobraźnię kolejnych pokoleń. Teraz ta ponadczasowa historia trafia na wielki ekran w nowej, spektakularnej, filmowej odsłonie.",
         "shortDescription": "Dzieło Prusa od blisko 140 lat rozpala emocje i wyobraźnię kolejnych pokoleń. Teraz ta ponadczasowa historia trafia na wielki ekran w nowej, spektakularnej, filmowej odsłonie.",
         "genres": [
-          "Kostiumowy",
-          "Dramat obyczajowy"
+          "Dramat obyczajowy",
+          "Kostiumowy"
         ],
         "external": {
           "imdb": {
             "id": "tt37082105",
             "url": "https://www.imdb.com/title/tt37082105/",
             "rating": 7.7,
-            "votes": 1828
+            "votes": 1835
           },
           "filmweb": {
             "id": "10057628",
             "url": "https://www.filmweb.pl/film/Lalka-2026-10057628",
             "genres": [
-              "Kostiumowy",
-              "Dramat obyczajowy"
+              "Dramat obyczajowy",
+              "Kostiumowy"
             ],
             "rating": 7.7,
-            "votes": 44863
+            "votes": 44918
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/lalka",
@@ -276,8 +276,8 @@
             "genres": [
               "Dramat"
             ],
-            "rating": 6,
-            "votes": 48
+            "rating": 5.8,
+            "votes": 55
           },
           "rottenTomatoes": null
         },
@@ -321,7 +321,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 930
+            "votes": 938
           },
           "filmweb": {
             "id": "10110275",
@@ -330,7 +330,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 2079
+            "votes": 2134
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -386,7 +386,7 @@
             "id": "tt36932751",
             "url": "https://www.imdb.com/title/tt36932751/",
             "rating": 6.2,
-            "votes": 373
+            "votes": 377
           },
           "filmweb": {
             "id": "10111691",
@@ -396,7 +396,7 @@
               "Dramat"
             ],
             "rating": 6.4,
-            "votes": 70
+            "votes": 87
           },
           "rottenTomatoes": null
         },
@@ -446,7 +446,7 @@
               "Świąteczny"
             ],
             "rating": 7.2,
-            "votes": 214651
+            "votes": 214692
           },
           "rottenTomatoes": null
         },
@@ -483,25 +483,25 @@
         "description": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "shortDescription": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "genres": [
-          "Szpiegowski",
-          "Czarna komedia"
+          "Czarna komedia",
+          "Szpiegowski"
         ],
         "external": {
           "imdb": {
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 33462
+            "votes": 34121
           },
           "filmweb": {
             "id": "10075493",
             "url": "https://www.filmweb.pl/film/Dziki+Ko%C5%84+Dziewi%C4%99%C4%87-2026-10075493",
             "genres": [
-              "Szpiegowski",
-              "Czarna komedia"
+              "Czarna komedia",
+              "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 8203
+            "votes": 8330
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -511,7 +511,7 @@
               "Martin McDonagh"
             ],
             "criticsRating": null,
-            "criticsVotes": 281,
+            "criticsVotes": 284,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -557,7 +557,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 16230
+            "votes": 16822
           },
           "filmweb": {
             "id": "10108008",
@@ -567,7 +567,7 @@
               "Komedia rom."
             ],
             "rating": 6.6,
-            "votes": 635
+            "votes": 657
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -578,7 +578,7 @@
               "Eleanor Wilson"
             ],
             "criticsRating": null,
-            "criticsVotes": 217,
+            "criticsVotes": 219,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -663,7 +663,7 @@
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
             "rating": 7,
-            "votes": 5095
+            "votes": 5329
           },
           "filmweb": {
             "id": "10113103",
@@ -673,7 +673,7 @@
               "Kryminał"
             ],
             "rating": 5.8,
-            "votes": 1139
+            "votes": 1159
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -683,7 +683,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 183,
+            "criticsVotes": 184,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -729,7 +729,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 16230
+            "votes": 16822
           },
           "filmweb": {
             "id": "10108008",
@@ -739,7 +739,7 @@
               "Komedia rom."
             ],
             "rating": 6.6,
-            "votes": 635
+            "votes": 657
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -750,7 +750,7 @@
               "Eleanor Wilson"
             ],
             "criticsRating": null,
-            "criticsVotes": 217,
+            "criticsVotes": 219,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -796,7 +796,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 16230
+            "votes": 16822
           },
           "filmweb": {
             "id": "10108008",
@@ -806,7 +806,7 @@
               "Komedia rom."
             ],
             "rating": 6.6,
-            "votes": 635
+            "votes": 657
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -817,7 +817,7 @@
               "Eleanor Wilson"
             ],
             "criticsRating": null,
-            "criticsVotes": 217,
+            "criticsVotes": 219,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -863,7 +863,7 @@
             "id": "tt36415529",
             "url": "https://www.imdb.com/title/tt36415529/",
             "rating": 7.2,
-            "votes": 2352
+            "votes": 3141
           },
           "filmweb": {
             "id": "10091549",
@@ -872,8 +872,8 @@
               "Muzyczny",
               "Dramat"
             ],
-            "rating": 6.5,
-            "votes": 844
+            "rating": 6.6,
+            "votes": 1041
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -883,7 +883,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 194,
+            "criticsVotes": 201,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -928,7 +928,7 @@
             "id": "tt39571626",
             "url": "https://www.imdb.com/title/tt39571626/",
             "rating": 6.5,
-            "votes": 554
+            "votes": 565
           },
           "filmweb": {
             "id": "10120908",
@@ -937,7 +937,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 394
+            "votes": 414
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",

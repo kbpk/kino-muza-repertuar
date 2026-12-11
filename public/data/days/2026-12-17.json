@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-17",
-  "updatedAt": "2026-12-10T00:51:31.574Z",
+  "updatedAt": "2026-12-11T03:21:12.393Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "07",
+    "id": "06",
     "date": "17.12",
-    "now": "2026-12-10 01:50:50",
+    "now": "2026-12-11 04:20:42",
     "info": [],
     "repertoire": [
       {
@@ -48,7 +48,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 34121
+            "votes": 34591
           },
           "filmweb": {
             "id": "10075493",
@@ -58,7 +58,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 8330
+            "votes": 8511
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -68,7 +68,7 @@
               "Martin McDonagh"
             ],
             "criticsRating": null,
-            "criticsVotes": 284,
+            "criticsVotes": 285,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -114,8 +114,8 @@
           "imdb": {
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
-            "rating": 6.2,
-            "votes": 83
+            "rating": 6.1,
+            "votes": 88
           },
           "filmweb": {
             "id": "10015384",
@@ -125,7 +125,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 2710
+            "votes": 2877
           },
           "rottenTomatoes": null
         },
@@ -178,8 +178,8 @@
             "genres": [
               "Dramat"
             ],
-            "rating": 5.8,
-            "votes": 55
+            "rating": 5.7,
+            "votes": 82
           },
           "rottenTomatoes": null
         },
@@ -217,25 +217,25 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Muzyczny",
-          "Dramat"
+          "Dramat",
+          "Muzyczny"
         ],
         "external": {
           "imdb": {
             "id": "tt36415529",
             "url": "https://www.imdb.com/title/tt36415529/",
             "rating": 7.2,
-            "votes": 3141
+            "votes": 3704
           },
           "filmweb": {
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Muzyczny",
-              "Dramat"
+              "Dramat",
+              "Muzyczny"
             ],
             "rating": 6.6,
-            "votes": 1041
+            "votes": 1215
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -245,7 +245,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 201,
+            "criticsVotes": 212,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -292,7 +292,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 16822
+            "votes": 17270
           },
           "filmweb": {
             "id": "10108008",
@@ -302,7 +302,7 @@
               "Komedia rom."
             ],
             "rating": 6.6,
-            "votes": 657
+            "votes": 687
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -313,7 +313,7 @@
               "Eleanor Wilson"
             ],
             "criticsRating": null,
-            "criticsVotes": 219,
+            "criticsVotes": 221,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -367,8 +367,8 @@
             "genres": [
               "Sci-Fi"
             ],
-            "rating": 0,
-            "votes": 0
+            "rating": 7,
+            "votes": 1
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -378,7 +378,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 108,
+            "criticsVotes": 143,
             "audienceRating": null,
             "audienceVotes": null
           }

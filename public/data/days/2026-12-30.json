@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "updatedAt": "2026-12-10T00:51:31.574Z",
+  "updatedAt": "2026-12-11T03:21:12.393Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "20",
+    "id": "19",
     "date": "30.12",
-    "now": "2026-12-10 01:50:58",
+    "now": "2026-12-11 04:20:52",
     "info": [],
     "repertoire": [
       {
@@ -40,27 +40,27 @@
         "description": "Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.",
         "shortDescription": "Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.",
         "genres": [
-          "Dramat",
           "Komedia",
-          "Świąteczny"
+          "Świąteczny",
+          "Dramat"
         ],
         "external": {
           "imdb": {
             "id": "tt14849194",
             "url": "https://www.imdb.com/title/tt14849194/",
             "rating": 7.9,
-            "votes": 278068
+            "votes": 278172
           },
           "filmweb": {
             "id": "10032689",
             "url": "https://www.filmweb.pl/film/Przesilenie+zimowe-2023-10032689",
             "genres": [
-              "Dramat",
               "Komedia",
-              "Świąteczny"
+              "Świąteczny",
+              "Dramat"
             ],
             "rating": 7.6,
-            "votes": 69386
+            "votes": 69418
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",

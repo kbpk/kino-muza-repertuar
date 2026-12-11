@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-15",
-  "updatedAt": "2026-12-10T00:51:31.574Z",
+  "updatedAt": "2026-12-11T03:21:12.393Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "05",
+    "id": "04",
     "date": "15.12",
-    "now": "2026-12-10 01:50:46",
+    "now": "2026-12-11 04:20:42",
     "info": [],
     "repertoire": [
       {
@@ -46,8 +46,8 @@
           "imdb": {
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
-            "rating": 6.2,
-            "votes": 83
+            "rating": 6.1,
+            "votes": 88
           },
           "filmweb": {
             "id": "10015384",
@@ -57,7 +57,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 2710
+            "votes": 2877
           },
           "rottenTomatoes": null
         },
@@ -101,7 +101,7 @@
             "id": "tt45368240",
             "url": "https://www.imdb.com/title/tt45368240/",
             "rating": 8.7,
-            "votes": 80257
+            "votes": 82464
           },
           "filmweb": {
             "id": "10133825",
@@ -110,7 +110,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 31984
+            "votes": 32281
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -166,7 +166,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 938
+            "votes": 945
           },
           "filmweb": {
             "id": "10110275",
@@ -175,7 +175,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 2134
+            "votes": 2215
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -230,7 +230,7 @@
             "id": "tt39571626",
             "url": "https://www.imdb.com/title/tt39571626/",
             "rating": 6.5,
-            "votes": 565
+            "votes": 578
           },
           "filmweb": {
             "id": "10120908",
@@ -239,7 +239,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 414
+            "votes": 436
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",
@@ -287,25 +287,25 @@
         "description": "Magia rodzinnych świąt, dwie siostry, niewygodna prawda, zero filtrów… i ta jedna noc, która zmieni wszystko! Absolutnie wszystko!",
         "shortDescription": "Magia rodzinnych świąt, dwie siostry, niewygodna prawda, zero filtrów… i ta jedna noc, która zmieni wszystko! Absolutnie wszystko!",
         "genres": [
-          "Komedia",
-          "Dramat"
+          "Dramat",
+          "Komedia"
         ],
         "external": {
           "imdb": {
             "id": "tt36932751",
             "url": "https://www.imdb.com/title/tt36932751/",
             "rating": 6.2,
-            "votes": 377
+            "votes": 379
           },
           "filmweb": {
             "id": "10111691",
             "url": "https://www.filmweb.pl/film/Witajcie+w+Laponii-2026-10111691",
             "genres": [
-              "Komedia",
-              "Dramat"
+              "Dramat",
+              "Komedia"
             ],
-            "rating": 6.4,
-            "votes": 87
+            "rating": 6.3,
+            "votes": 104
           },
           "rottenTomatoes": null
         },
@@ -357,8 +357,8 @@
             "genres": [
               "Dramat"
             ],
-            "rating": 5.8,
-            "votes": 55
+            "rating": 5.7,
+            "votes": 82
           },
           "rottenTomatoes": null
         },
@@ -402,8 +402,8 @@
           "imdb": {
             "id": "tt14371256",
             "url": "https://www.imdb.com/title/tt14371256/",
-            "rating": 6.4,
-            "votes": 3262
+            "rating": 6.3,
+            "votes": 3724
           },
           "filmweb": {
             "id": "10035554",
@@ -413,7 +413,7 @@
               "Sci-Fi"
             ],
             "rating": 6.3,
-            "votes": 1636
+            "votes": 1682
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/klara_and_the_sun",
@@ -469,7 +469,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 16822
+            "votes": 17270
           },
           "filmweb": {
             "id": "10108008",
@@ -479,7 +479,7 @@
               "Komedia rom."
             ],
             "rating": 6.6,
-            "votes": 657
+            "votes": 687
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -490,7 +490,7 @@
               "Eleanor Wilson"
             ],
             "criticsRating": null,
-            "criticsVotes": 219,
+            "criticsVotes": 221,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -528,25 +528,25 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Muzyczny",
-          "Dramat"
+          "Dramat",
+          "Muzyczny"
         ],
         "external": {
           "imdb": {
             "id": "tt36415529",
             "url": "https://www.imdb.com/title/tt36415529/",
             "rating": 7.2,
-            "votes": 3141
+            "votes": 3704
           },
           "filmweb": {
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Muzyczny",
-              "Dramat"
+              "Dramat",
+              "Muzyczny"
             ],
             "rating": 6.6,
-            "votes": 1041
+            "votes": 1215
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -556,7 +556,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 201,
+            "criticsVotes": 212,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -595,25 +595,25 @@
         "description": "Tina jest siostrą Pabla. Ich rodzice rozstali się, kiedy Tina miała na imię Tino i była chłopcem, a gdy zamieszkała z ojcem, od pewnego czasu już z nim sypiała.",
         "shortDescription": "Tina jest siostrą Pabla. Ich rodzice rozstali się, kiedy Tina miała na imię Tino i była chłopcem, a gdy zamieszkała z ojcem, od pewnego czasu już z nim sypiała.",
         "genres": [
-          "Dramat",
-          "Romans"
+          "Romans",
+          "Dramat"
         ],
         "external": {
           "imdb": {
             "id": "tt0093412",
             "url": "https://www.imdb.com/title/tt0093412/",
             "rating": 7.1,
-            "votes": 15733
+            "votes": 15735
           },
           "filmweb": {
             "id": "7061",
             "url": "https://www.filmweb.pl/film/Prawo+po%C5%BC%C4%85dania-1987-7061",
             "genres": [
-              "Dramat",
-              "Romans"
+              "Romans",
+              "Dramat"
             ],
             "rating": 7.1,
-            "votes": 6095
+            "votes": 6097
           },
           "rottenTomatoes": null
         },
@@ -658,7 +658,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 16822
+            "votes": 17270
           },
           "filmweb": {
             "id": "10108008",
@@ -668,7 +668,7 @@
               "Komedia rom."
             ],
             "rating": 6.6,
-            "votes": 657
+            "votes": 687
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -679,7 +679,7 @@
               "Eleanor Wilson"
             ],
             "criticsRating": null,
-            "criticsVotes": 219,
+            "criticsVotes": 221,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -725,7 +725,7 @@
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
             "rating": 7,
-            "votes": 5329
+            "votes": 5451
           },
           "filmweb": {
             "id": "10113103",
@@ -735,7 +735,7 @@
               "Kryminał"
             ],
             "rating": 5.8,
-            "votes": 1159
+            "votes": 1204
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",

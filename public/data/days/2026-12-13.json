@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-13",
-  "updatedAt": "2026-12-10T00:51:31.574Z",
+  "updatedAt": "2026-12-11T03:21:12.393Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "03",
+    "id": "02",
     "date": "13.12",
-    "now": "2026-12-10 01:50:41",
+    "now": "2026-12-11 04:20:37",
     "info": [],
     "repertoire": [
       {
@@ -50,8 +50,8 @@
           "imdb": {
             "id": "tt32243339",
             "url": "https://www.imdb.com/title/tt32243339/",
-            "rating": 6.4,
-            "votes": 208
+            "rating": 6.5,
+            "votes": 238
           },
           "filmweb": {
             "id": "10053410",
@@ -63,7 +63,7 @@
               "Przygodowy"
             ],
             "rating": 6.7,
-            "votes": 326
+            "votes": 356
           },
           "rottenTomatoes": null
         },
@@ -122,7 +122,7 @@
               "Świąteczny"
             ],
             "rating": 6.3,
-            "votes": 39
+            "votes": 41
           },
           "rottenTomatoes": null
         },
@@ -166,7 +166,7 @@
             "id": "tt45368240",
             "url": "https://www.imdb.com/title/tt45368240/",
             "rating": 8.7,
-            "votes": 80257
+            "votes": 82464
           },
           "filmweb": {
             "id": "10133825",
@@ -175,7 +175,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 31984
+            "votes": 32281
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -232,7 +232,7 @@
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
             "rating": 7,
-            "votes": 5329
+            "votes": 5451
           },
           "filmweb": {
             "id": "10113103",
@@ -242,7 +242,7 @@
               "Kryminał"
             ],
             "rating": 5.8,
-            "votes": 1159
+            "votes": 1204
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -298,7 +298,7 @@
             "id": "tt37082105",
             "url": "https://www.imdb.com/title/tt37082105/",
             "rating": 7.7,
-            "votes": 1835
+            "votes": 1839
           },
           "filmweb": {
             "id": "10057628",
@@ -308,7 +308,7 @@
               "Kostiumowy"
             ],
             "rating": 7.7,
-            "votes": 44918
+            "votes": 45042
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/lalka",
@@ -371,8 +371,8 @@
             "genres": [
               "Dramat"
             ],
-            "rating": 5.8,
-            "votes": 55
+            "rating": 5.7,
+            "votes": 82
           },
           "rottenTomatoes": null
         },
@@ -417,7 +417,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 34121
+            "votes": 34591
           },
           "filmweb": {
             "id": "10075493",
@@ -427,7 +427,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 8330
+            "votes": 8511
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -437,7 +437,7 @@
               "Martin McDonagh"
             ],
             "criticsRating": null,
-            "criticsVotes": 284,
+            "criticsVotes": 285,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -483,7 +483,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 16822
+            "votes": 17270
           },
           "filmweb": {
             "id": "10108008",
@@ -493,7 +493,7 @@
               "Komedia rom."
             ],
             "rating": 6.6,
-            "votes": 657
+            "votes": 687
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -504,7 +504,7 @@
               "Eleanor Wilson"
             ],
             "criticsRating": null,
-            "criticsVotes": 219,
+            "criticsVotes": 221,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -542,25 +542,25 @@
         "description": "Magia rodzinnych świąt, dwie siostry, niewygodna prawda, zero filtrów… i ta jedna noc, która zmieni wszystko! Absolutnie wszystko!",
         "shortDescription": "Magia rodzinnych świąt, dwie siostry, niewygodna prawda, zero filtrów… i ta jedna noc, która zmieni wszystko! Absolutnie wszystko!",
         "genres": [
-          "Komedia",
-          "Dramat"
+          "Dramat",
+          "Komedia"
         ],
         "external": {
           "imdb": {
             "id": "tt36932751",
             "url": "https://www.imdb.com/title/tt36932751/",
             "rating": 6.2,
-            "votes": 377
+            "votes": 379
           },
           "filmweb": {
             "id": "10111691",
             "url": "https://www.filmweb.pl/film/Witajcie+w+Laponii-2026-10111691",
             "genres": [
-              "Komedia",
-              "Dramat"
+              "Dramat",
+              "Komedia"
             ],
-            "rating": 6.4,
-            "votes": 87
+            "rating": 6.3,
+            "votes": 104
           },
           "rottenTomatoes": null
         },
@@ -610,7 +610,7 @@
               "Świąteczny"
             ],
             "rating": 7.2,
-            "votes": 214692
+            "votes": 214780
           },
           "rottenTomatoes": null
         },
@@ -698,7 +698,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 938
+            "votes": 945
           },
           "filmweb": {
             "id": "10110275",
@@ -707,7 +707,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 2134
+            "votes": 2215
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -755,25 +755,25 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Muzyczny",
-          "Dramat"
+          "Dramat",
+          "Muzyczny"
         ],
         "external": {
           "imdb": {
             "id": "tt36415529",
             "url": "https://www.imdb.com/title/tt36415529/",
             "rating": 7.2,
-            "votes": 3141
+            "votes": 3704
           },
           "filmweb": {
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Muzyczny",
-              "Dramat"
+              "Dramat",
+              "Muzyczny"
             ],
             "rating": 6.6,
-            "votes": 1041
+            "votes": 1215
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -783,7 +783,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 201,
+            "criticsVotes": 212,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -829,7 +829,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 16822
+            "votes": 17270
           },
           "filmweb": {
             "id": "10108008",
@@ -839,7 +839,7 @@
               "Komedia rom."
             ],
             "rating": 6.6,
-            "votes": 657
+            "votes": 687
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -850,7 +850,7 @@
               "Eleanor Wilson"
             ],
             "criticsRating": null,
-            "criticsVotes": 219,
+            "criticsVotes": 221,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -895,7 +895,7 @@
             "id": "tt39571626",
             "url": "https://www.imdb.com/title/tt39571626/",
             "rating": 6.5,
-            "votes": 565
+            "votes": 578
           },
           "filmweb": {
             "id": "10120908",
@@ -904,7 +904,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 414
+            "votes": 436
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",

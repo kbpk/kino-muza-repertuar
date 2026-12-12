@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-13",
-  "updatedAt": "2026-12-11T03:21:12.393Z",
+  "updatedAt": "2026-12-12T03:17:52.969Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "02",
+    "id": "01",
     "date": "13.12",
-    "now": "2026-12-11 04:20:37",
+    "now": "2026-12-12 04:17:16",
     "info": [],
     "repertoire": [
       {
@@ -41,10 +41,10 @@
         "description": "Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata.",
         "shortDescription": "Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata.",
         "genres": [
-          "Animacja",
           "Familijny",
+          "Przygodowy",
           "Komedia",
-          "Przygodowy"
+          "Animacja"
         ],
         "external": {
           "imdb": {
@@ -57,13 +57,13 @@
             "id": "10053410",
             "url": "https://www.filmweb.pl/film/Asteriks+i+Obeliks%3A+Kr%C3%B3lestwo+Nubii-2026-10053410",
             "genres": [
-              "Animacja",
               "Familijny",
+              "Przygodowy",
               "Komedia",
-              "Przygodowy"
+              "Animacja"
             ],
             "rating": 6.7,
-            "votes": 356
+            "votes": 368
           },
           "rottenTomatoes": null
         },
@@ -175,7 +175,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 32281
+            "votes": 32419
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -186,7 +186,7 @@
               "Lance Oppenheim"
             ],
             "criticsRating": null,
-            "criticsVotes": 284,
+            "criticsVotes": 286,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -224,8 +224,8 @@
         "description": "Dwaj bracia prowadzący biznes w Nowym Jorku muszą ocalić rodzinę przed zemstą rosyjskiej mafii.",
         "shortDescription": "Dwaj bracia prowadzący biznes w Nowym Jorku muszą ocalić rodzinę przed zemstą rosyjskiej mafii.",
         "genres": [
-          "Dramat",
-          "Kryminał"
+          "Kryminał",
+          "Dramat"
         ],
         "external": {
           "imdb": {
@@ -238,11 +238,11 @@
             "id": "10113103",
             "url": "https://www.filmweb.pl/film/Papierowy+tygrys-2026-10113103",
             "genres": [
-              "Dramat",
-              "Kryminał"
+              "Kryminał",
+              "Dramat"
             ],
             "rating": 5.8,
-            "votes": 1204
+            "votes": 1213
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -252,7 +252,7 @@
               "James Gray"
             ],
             "criticsRating": null,
-            "criticsVotes": 184,
+            "criticsVotes": 186,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -308,7 +308,7 @@
               "Kostiumowy"
             ],
             "rating": 7.7,
-            "votes": 45042
+            "votes": 45098
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/lalka",
@@ -372,7 +372,7 @@
               "Dramat"
             ],
             "rating": 5.7,
-            "votes": 82
+            "votes": 85
           },
           "rottenTomatoes": null
         },
@@ -409,8 +409,8 @@
         "description": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "shortDescription": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "genres": [
-          "Czarna komedia",
-          "Szpiegowski"
+          "Szpiegowski",
+          "Czarna komedia"
         ],
         "external": {
           "imdb": {
@@ -423,11 +423,11 @@
             "id": "10075493",
             "url": "https://www.filmweb.pl/film/Dziki+Ko%C5%84+Dziewi%C4%99%C4%87-2026-10075493",
             "genres": [
-              "Czarna komedia",
-              "Szpiegowski"
+              "Szpiegowski",
+              "Czarna komedia"
             ],
             "rating": 8,
-            "votes": 8511
+            "votes": 8622
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -437,7 +437,7 @@
               "Martin McDonagh"
             ],
             "criticsRating": null,
-            "criticsVotes": 285,
+            "criticsVotes": 286,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -475,8 +475,8 @@
         "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "genres": [
-          "Fantasy",
-          "Komedia rom."
+          "Komedia rom.",
+          "Fantasy"
         ],
         "external": {
           "imdb": {
@@ -489,11 +489,11 @@
             "id": "10108008",
             "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
             "genres": [
-              "Fantasy",
-              "Komedia rom."
+              "Komedia rom.",
+              "Fantasy"
             ],
             "rating": 6.6,
-            "votes": 687
+            "votes": 801
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -560,7 +560,7 @@
               "Komedia"
             ],
             "rating": 6.3,
-            "votes": 104
+            "votes": 112
           },
           "rottenTomatoes": null
         },
@@ -610,7 +610,7 @@
               "Świąteczny"
             ],
             "rating": 7.2,
-            "votes": 214780
+            "votes": 214840
           },
           "rottenTomatoes": null
         },
@@ -707,7 +707,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 2215
+            "votes": 2253
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -773,7 +773,7 @@
               "Muzyczny"
             ],
             "rating": 6.6,
-            "votes": 1215
+            "votes": 1318
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -783,7 +783,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 212,
+            "criticsVotes": 216,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -821,8 +821,8 @@
         "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "genres": [
-          "Fantasy",
-          "Komedia rom."
+          "Komedia rom.",
+          "Fantasy"
         ],
         "external": {
           "imdb": {
@@ -835,11 +835,11 @@
             "id": "10108008",
             "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
             "genres": [
-              "Fantasy",
-              "Komedia rom."
+              "Komedia rom.",
+              "Fantasy"
             ],
             "rating": 6.6,
-            "votes": 687
+            "votes": 801
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -904,7 +904,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 436
+            "votes": 454
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",

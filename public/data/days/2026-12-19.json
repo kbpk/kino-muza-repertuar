@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-19",
-  "updatedAt": "2026-12-12T03:17:52.969Z",
+  "updatedAt": "2026-12-13T01:59:29.111Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "07",
+    "id": "06",
     "date": "19.12",
-    "now": "2026-12-12 04:17:29",
+    "now": "2026-12-13 02:58:40",
     "info": [],
     "repertoire": [
       {
@@ -41,8 +41,8 @@
         "description": "Kino Muza w Poznaniu i Wydawnictwo Zakamarki zapraszają na wyjątkowe spotkanie z filmem i książką.",
         "shortDescription": "Kino Muza w Poznaniu i Wydawnictwo Zakamarki zapraszają na wyjątkowe spotkanie z filmem i książką.",
         "genres": [
-          "Świąteczny",
-          "Animacja"
+          "Animacja",
+          "Świąteczny"
         ],
         "external": {
           "imdb": null,
@@ -50,11 +50,11 @@
             "id": "10057049",
             "url": "https://www.filmweb.pl/film/%C5%9Awi%C4%99ta+z+Astrid+Lindgren-2023-10057049",
             "genres": [
-              "Świąteczny",
-              "Animacja"
+              "Animacja",
+              "Świąteczny"
             ],
             "rating": 6.5,
-            "votes": 156
+            "votes": 157
           },
           "rottenTomatoes": null
         },

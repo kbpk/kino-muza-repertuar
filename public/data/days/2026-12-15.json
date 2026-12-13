@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-15",
-  "updatedAt": "2026-12-12T03:17:52.969Z",
+  "updatedAt": "2026-12-13T01:59:29.111Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "03",
+    "id": "02",
     "date": "15.12",
-    "now": "2026-12-12 04:17:16",
+    "now": "2026-12-13 02:58:29",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
             "rating": 6.1,
-            "votes": 88
+            "votes": 93
           },
           "filmweb": {
             "id": "10015384",
@@ -57,7 +57,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 2944
+            "votes": 3005
           },
           "rottenTomatoes": null
         },
@@ -101,7 +101,7 @@
             "id": "tt45368240",
             "url": "https://www.imdb.com/title/tt45368240/",
             "rating": 8.7,
-            "votes": 82464
+            "votes": 85233
           },
           "filmweb": {
             "id": "10133825",
@@ -110,7 +110,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 32419
+            "votes": 32616
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -166,7 +166,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 945
+            "votes": 958
           },
           "filmweb": {
             "id": "10110275",
@@ -175,7 +175,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 2253
+            "votes": 2295
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -230,7 +230,7 @@
             "id": "tt39571626",
             "url": "https://www.imdb.com/title/tt39571626/",
             "rating": 6.5,
-            "votes": 578
+            "votes": 588
           },
           "filmweb": {
             "id": "10120908",
@@ -238,8 +238,8 @@
             "genres": [
               "Thriller"
             ],
-            "rating": 6.7,
-            "votes": 454
+            "rating": 6.6,
+            "votes": 467
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",
@@ -295,7 +295,7 @@
             "id": "tt36932751",
             "url": "https://www.imdb.com/title/tt36932751/",
             "rating": 6.2,
-            "votes": 379
+            "votes": 380
           },
           "filmweb": {
             "id": "10111691",
@@ -305,7 +305,7 @@
               "Komedia"
             ],
             "rating": 6.3,
-            "votes": 112
+            "votes": 121
           },
           "rottenTomatoes": null
         },
@@ -348,8 +348,8 @@
           "imdb": {
             "id": "tt49567413",
             "url": "https://www.imdb.com/title/tt49567413/",
-            "rating": null,
-            "votes": null
+            "rating": 5.8,
+            "votes": 6
           },
           "filmweb": {
             "id": "10094244",
@@ -357,8 +357,8 @@
             "genres": [
               "Dramat"
             ],
-            "rating": 5.7,
-            "votes": 85
+            "rating": 5.6,
+            "votes": 90
           },
           "rottenTomatoes": null
         },
@@ -403,7 +403,7 @@
             "id": "tt14371256",
             "url": "https://www.imdb.com/title/tt14371256/",
             "rating": 6.3,
-            "votes": 3724
+            "votes": 4482
           },
           "filmweb": {
             "id": "10035554",
@@ -413,7 +413,7 @@
               "Sci-Fi"
             ],
             "rating": 6.3,
-            "votes": 1712
+            "votes": 1741
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/klara_and_the_sun",
@@ -461,25 +461,25 @@
         "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "genres": [
-          "Komedia rom.",
-          "Fantasy"
+          "Fantasy",
+          "Komedia rom."
         ],
         "external": {
           "imdb": {
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 17270
+            "votes": 17735
           },
           "filmweb": {
             "id": "10108008",
             "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
             "genres": [
-              "Komedia rom.",
-              "Fantasy"
+              "Fantasy",
+              "Komedia rom."
             ],
-            "rating": 6.6,
-            "votes": 801
+            "rating": 6.7,
+            "votes": 1005
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -536,7 +536,7 @@
             "id": "tt36415529",
             "url": "https://www.imdb.com/title/tt36415529/",
             "rating": 7.2,
-            "votes": 3704
+            "votes": 4350
           },
           "filmweb": {
             "id": "10091549",
@@ -546,7 +546,7 @@
               "Muzyczny"
             ],
             "rating": 6.6,
-            "votes": 1318
+            "votes": 1407
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -556,7 +556,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 216,
+            "criticsVotes": 218,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -603,7 +603,7 @@
             "id": "tt0093412",
             "url": "https://www.imdb.com/title/tt0093412/",
             "rating": 7.1,
-            "votes": 15735
+            "votes": 15740
           },
           "filmweb": {
             "id": "7061",
@@ -650,25 +650,25 @@
         "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "genres": [
-          "Komedia rom.",
-          "Fantasy"
+          "Fantasy",
+          "Komedia rom."
         ],
         "external": {
           "imdb": {
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 17270
+            "votes": 17735
           },
           "filmweb": {
             "id": "10108008",
             "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
             "genres": [
-              "Komedia rom.",
-              "Fantasy"
+              "Fantasy",
+              "Komedia rom."
             ],
-            "rating": 6.6,
-            "votes": 801
+            "rating": 6.7,
+            "votes": 1005
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -717,25 +717,25 @@
         "description": "Dwaj bracia prowadzący biznes w Nowym Jorku muszą ocalić rodzinę przed zemstą rosyjskiej mafii.",
         "shortDescription": "Dwaj bracia prowadzący biznes w Nowym Jorku muszą ocalić rodzinę przed zemstą rosyjskiej mafii.",
         "genres": [
-          "Kryminał",
-          "Dramat"
+          "Dramat",
+          "Kryminał"
         ],
         "external": {
           "imdb": {
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
             "rating": 7,
-            "votes": 5451
+            "votes": 5628
           },
           "filmweb": {
             "id": "10113103",
             "url": "https://www.filmweb.pl/film/Papierowy+tygrys-2026-10113103",
             "genres": [
-              "Kryminał",
-              "Dramat"
+              "Dramat",
+              "Kryminał"
             ],
             "rating": 5.8,
-            "votes": 1213
+            "votes": 1215
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",

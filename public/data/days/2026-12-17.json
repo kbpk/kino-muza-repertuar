@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-17",
-  "updatedAt": "2026-12-12T03:17:52.969Z",
+  "updatedAt": "2026-12-13T01:59:29.111Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "05",
+    "id": "04",
     "date": "17.12",
-    "now": "2026-12-12 04:17:23",
+    "now": "2026-12-13 02:58:39",
     "info": [],
     "repertoire": [
       {
@@ -40,25 +40,25 @@
         "description": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "shortDescription": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "genres": [
-          "Szpiegowski",
-          "Czarna komedia"
+          "Czarna komedia",
+          "Szpiegowski"
         ],
         "external": {
           "imdb": {
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 34591
+            "votes": 35118
           },
           "filmweb": {
             "id": "10075493",
             "url": "https://www.filmweb.pl/film/Dziki+Ko%C5%84+Dziewi%C4%99%C4%87-2026-10075493",
             "genres": [
-              "Szpiegowski",
-              "Czarna komedia"
+              "Czarna komedia",
+              "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 8622
+            "votes": 8718
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -115,7 +115,7 @@
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
             "rating": 6.1,
-            "votes": 88
+            "votes": 93
           },
           "filmweb": {
             "id": "10015384",
@@ -125,7 +125,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 2944
+            "votes": 3005
           },
           "rottenTomatoes": null
         },
@@ -169,8 +169,8 @@
           "imdb": {
             "id": "tt49567413",
             "url": "https://www.imdb.com/title/tt49567413/",
-            "rating": null,
-            "votes": null
+            "rating": 5.8,
+            "votes": 6
           },
           "filmweb": {
             "id": "10094244",
@@ -178,8 +178,8 @@
             "genres": [
               "Dramat"
             ],
-            "rating": 5.7,
-            "votes": 85
+            "rating": 5.6,
+            "votes": 90
           },
           "rottenTomatoes": null
         },
@@ -225,7 +225,7 @@
             "id": "tt36415529",
             "url": "https://www.imdb.com/title/tt36415529/",
             "rating": 7.2,
-            "votes": 3704
+            "votes": 4350
           },
           "filmweb": {
             "id": "10091549",
@@ -235,7 +235,7 @@
               "Muzyczny"
             ],
             "rating": 6.6,
-            "votes": 1318
+            "votes": 1407
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -245,7 +245,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 216,
+            "criticsVotes": 218,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -284,25 +284,25 @@
         "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "genres": [
-          "Komedia rom.",
-          "Fantasy"
+          "Fantasy",
+          "Komedia rom."
         ],
         "external": {
           "imdb": {
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 17270
+            "votes": 17735
           },
           "filmweb": {
             "id": "10108008",
             "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
             "genres": [
-              "Komedia rom.",
-              "Fantasy"
+              "Fantasy",
+              "Komedia rom."
             ],
-            "rating": 6.6,
-            "votes": 801
+            "rating": 6.7,
+            "votes": 1005
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -378,7 +378,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 160,
+            "criticsVotes": 163,
             "audienceRating": null,
             "audienceVotes": null
           }

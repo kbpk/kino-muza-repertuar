@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-15",
-  "updatedAt": "2026-12-13T01:59:29.111Z",
+  "updatedAt": "2026-12-14T01:50:47.925Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "02",
+    "id": "01",
     "date": "15.12",
-    "now": "2026-12-13 02:58:29",
+    "now": "2026-12-14 02:50:13",
     "info": [],
     "repertoire": [
       {
@@ -57,7 +57,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 3005
+            "votes": 3098
           },
           "rottenTomatoes": null
         },
@@ -110,7 +110,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 32616
+            "votes": 32868
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -121,7 +121,7 @@
               "Lance Oppenheim"
             ],
             "criticsRating": null,
-            "criticsVotes": 286,
+            "criticsVotes": 289,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -175,7 +175,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 2295
+            "votes": 2345
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -238,8 +238,8 @@
             "genres": [
               "Thriller"
             ],
-            "rating": 6.6,
-            "votes": 467
+            "rating": 6.7,
+            "votes": 477
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",
@@ -304,8 +304,8 @@
               "Dramat",
               "Komedia"
             ],
-            "rating": 6.3,
-            "votes": 121
+            "rating": 6.2,
+            "votes": 129
           },
           "rottenTomatoes": null
         },
@@ -358,7 +358,7 @@
               "Dramat"
             ],
             "rating": 5.6,
-            "votes": 90
+            "votes": 95
           },
           "rottenTomatoes": null
         },
@@ -413,7 +413,7 @@
               "Sci-Fi"
             ],
             "rating": 6.3,
-            "votes": 1741
+            "votes": 1786
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/klara_and_the_sun",
@@ -479,7 +479,7 @@
               "Komedia rom."
             ],
             "rating": 6.7,
-            "votes": 1005
+            "votes": 1239
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -528,8 +528,8 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Dramat",
-          "Muzyczny"
+          "Muzyczny",
+          "Dramat"
         ],
         "external": {
           "imdb": {
@@ -542,11 +542,11 @@
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Dramat",
-              "Muzyczny"
+              "Muzyczny",
+              "Dramat"
             ],
-            "rating": 6.6,
-            "votes": 1407
+            "rating": 6.5,
+            "votes": 1518
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -556,7 +556,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 218,
+            "criticsVotes": 219,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -613,7 +613,7 @@
               "Dramat"
             ],
             "rating": 7.1,
-            "votes": 6100
+            "votes": 6103
           },
           "rottenTomatoes": null
         },
@@ -668,7 +668,7 @@
               "Komedia rom."
             ],
             "rating": 6.7,
-            "votes": 1005
+            "votes": 1239
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -735,7 +735,7 @@
               "Kryminał"
             ],
             "rating": 5.8,
-            "votes": 1215
+            "votes": 1224
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",

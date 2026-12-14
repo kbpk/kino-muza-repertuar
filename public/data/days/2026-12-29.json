@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "updatedAt": "2026-12-13T01:59:29.111Z",
+  "updatedAt": "2026-12-14T01:50:47.925Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "16",
+    "id": "15",
     "date": "29.12",
-    "now": "2026-12-13 02:59:08",
+    "now": "2026-12-14 02:50:37",
     "info": [],
     "repertoire": [
       {
@@ -58,7 +58,7 @@
               "Dramat"
             ],
             "rating": 7.5,
-            "votes": 18100
+            "votes": 18104
           },
           "rottenTomatoes": null
         },

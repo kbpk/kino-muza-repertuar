@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-16",
-  "updatedAt": "2026-12-13T01:59:29.111Z",
+  "updatedAt": "2026-12-14T01:50:47.925Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "03",
+    "id": "02",
     "date": "16.12",
-    "now": "2026-12-13 02:58:29",
+    "now": "2026-12-14 02:50:13",
     "info": [],
     "repertoire": [
       {
@@ -57,7 +57,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 3005
+            "votes": 3098
           },
           "rottenTomatoes": null
         },
@@ -109,8 +109,8 @@
             "genres": [
               "Thriller"
             ],
-            "rating": 6.6,
-            "votes": 467
+            "rating": 6.7,
+            "votes": 477
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",
@@ -176,8 +176,8 @@
               "Dramat",
               "Komedia"
             ],
-            "rating": 6.3,
-            "votes": 121
+            "rating": 6.2,
+            "votes": 129
           },
           "rottenTomatoes": null
         },
@@ -214,8 +214,8 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Dramat",
-          "Muzyczny"
+          "Muzyczny",
+          "Dramat"
         ],
         "external": {
           "imdb": {
@@ -228,11 +228,11 @@
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Dramat",
-              "Muzyczny"
+              "Muzyczny",
+              "Dramat"
             ],
-            "rating": 6.6,
-            "votes": 1407
+            "rating": 6.5,
+            "votes": 1518
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -242,7 +242,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 218,
+            "criticsVotes": 219,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -296,7 +296,7 @@
               "Dramat"
             ],
             "rating": 5.6,
-            "votes": 90
+            "votes": 95
           },
           "rottenTomatoes": null
         },
@@ -351,7 +351,7 @@
               "Komedia rom."
             ],
             "rating": 6.7,
-            "votes": 1005
+            "votes": 1239
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -418,7 +418,7 @@
               "Kryminał"
             ],
             "rating": 5.8,
-            "votes": 1215
+            "votes": 1224
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",
@@ -466,8 +466,8 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Dramat",
-          "Muzyczny"
+          "Muzyczny",
+          "Dramat"
         ],
         "external": {
           "imdb": {
@@ -480,11 +480,11 @@
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Dramat",
-              "Muzyczny"
+              "Muzyczny",
+              "Dramat"
             ],
-            "rating": 6.6,
-            "votes": 1407
+            "rating": 6.5,
+            "votes": 1518
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -494,7 +494,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 218,
+            "criticsVotes": 219,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -558,7 +558,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 163,
+            "criticsVotes": 167,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -614,7 +614,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 8718
+            "votes": 8860
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -680,7 +680,7 @@
               "Komedia rom."
             ],
             "rating": 6.7,
-            "votes": 1005
+            "votes": 1239
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",

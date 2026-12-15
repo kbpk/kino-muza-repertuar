@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "updatedAt": "2026-12-14T01:50:47.925Z",
+  "updatedAt": "2026-12-15T07:35:05.643Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "15",
+    "id": "14",
     "date": "29.12",
-    "now": "2026-12-14 02:50:37",
+    "now": "2026-12-15 08:34:45",
     "info": [],
     "repertoire": [
       {
@@ -40,25 +40,25 @@
         "description": "Pepa próbuje skontaktować się Ivanem, który z nią zerwał po latach związku, ale natyka się na jego byłą żonę, Lucíę i nową kochankę, Paulinę.",
         "shortDescription": "Pepa próbuje skontaktować się Ivanem, który z nią zerwał po latach związku, ale natyka się na jego byłą żonę, Lucíę i nową kochankę, Paulinę.",
         "genres": [
-          "Komedia",
-          "Dramat"
+          "Dramat",
+          "Komedia"
         ],
         "external": {
           "imdb": {
             "id": "tt0095675",
             "url": "https://www.imdb.com/title/tt0095675/",
             "rating": 7.5,
-            "votes": 51732
+            "votes": 51742
           },
           "filmweb": {
             "id": "6796",
             "url": "https://www.filmweb.pl/film/Kobiety+na+skraju+za%C5%82amania+nerwowego-1988-6796",
             "genres": [
-              "Komedia",
-              "Dramat"
+              "Dramat",
+              "Komedia"
             ],
             "rating": 7.5,
-            "votes": 18104
+            "votes": 18113
           },
           "rottenTomatoes": null
         },

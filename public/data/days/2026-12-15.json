@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-15",
-  "updatedAt": "2026-12-14T01:50:47.925Z",
+  "updatedAt": "2026-12-15T07:35:05.643Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "01",
+    "id": "00",
     "date": "15.12",
-    "now": "2026-12-14 02:50:13",
+    "now": "2026-12-15 08:34:32",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
             "rating": 6.1,
-            "votes": 93
+            "votes": 103
           },
           "filmweb": {
             "id": "10015384",
@@ -57,7 +57,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 3098
+            "votes": 3205
           },
           "rottenTomatoes": null
         },
@@ -100,8 +100,8 @@
           "imdb": {
             "id": "tt45368240",
             "url": "https://www.imdb.com/title/tt45368240/",
-            "rating": 8.7,
-            "votes": 85233
+            "rating": 8.6,
+            "votes": 90388
           },
           "filmweb": {
             "id": "10133825",
@@ -110,7 +110,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 32868
+            "votes": 33330
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -121,7 +121,7 @@
               "Lance Oppenheim"
             ],
             "criticsRating": null,
-            "criticsVotes": 289,
+            "criticsVotes": 290,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -166,7 +166,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 958
+            "votes": 968
           },
           "filmweb": {
             "id": "10110275",
@@ -175,7 +175,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 2345
+            "votes": 2407
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -230,7 +230,7 @@
             "id": "tt39571626",
             "url": "https://www.imdb.com/title/tt39571626/",
             "rating": 6.5,
-            "votes": 588
+            "votes": 609
           },
           "filmweb": {
             "id": "10120908",
@@ -239,7 +239,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 477
+            "votes": 490
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",
@@ -295,7 +295,7 @@
             "id": "tt36932751",
             "url": "https://www.imdb.com/title/tt36932751/",
             "rating": 6.2,
-            "votes": 380
+            "votes": 385
           },
           "filmweb": {
             "id": "10111691",
@@ -304,8 +304,8 @@
               "Dramat",
               "Komedia"
             ],
-            "rating": 6.2,
-            "votes": 129
+            "rating": 6.3,
+            "votes": 136
           },
           "rottenTomatoes": null
         },
@@ -348,8 +348,8 @@
           "imdb": {
             "id": "tt49567413",
             "url": "https://www.imdb.com/title/tt49567413/",
-            "rating": 5.8,
-            "votes": 6
+            "rating": 6.1,
+            "votes": 8
           },
           "filmweb": {
             "id": "10094244",
@@ -357,8 +357,8 @@
             "genres": [
               "Dramat"
             ],
-            "rating": 5.6,
-            "votes": 95
+            "rating": 5.7,
+            "votes": 106
           },
           "rottenTomatoes": null
         },
@@ -402,8 +402,8 @@
           "imdb": {
             "id": "tt14371256",
             "url": "https://www.imdb.com/title/tt14371256/",
-            "rating": 6.3,
-            "votes": 4482
+            "rating": 6.2,
+            "votes": 5394
           },
           "filmweb": {
             "id": "10035554",
@@ -413,7 +413,7 @@
               "Sci-Fi"
             ],
             "rating": 6.3,
-            "votes": 1786
+            "votes": 1838
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/klara_and_the_sun",
@@ -423,7 +423,7 @@
               "Taika Waititi"
             ],
             "criticsRating": null,
-            "criticsVotes": 103,
+            "criticsVotes": 104,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -469,7 +469,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 17735
+            "votes": 18819
           },
           "filmweb": {
             "id": "10108008",
@@ -478,8 +478,8 @@
               "Fantasy",
               "Komedia rom."
             ],
-            "rating": 6.7,
-            "votes": 1239
+            "rating": 6.8,
+            "votes": 1567
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -528,25 +528,25 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Muzyczny",
-          "Dramat"
+          "Dramat",
+          "Muzyczny"
         ],
         "external": {
           "imdb": {
             "id": "tt36415529",
             "url": "https://www.imdb.com/title/tt36415529/",
             "rating": 7.2,
-            "votes": 4350
+            "votes": 5174
           },
           "filmweb": {
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Muzyczny",
-              "Dramat"
+              "Dramat",
+              "Muzyczny"
             ],
             "rating": 6.5,
-            "votes": 1518
+            "votes": 1607
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -556,7 +556,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 219,
+            "criticsVotes": 222,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -603,7 +603,7 @@
             "id": "tt0093412",
             "url": "https://www.imdb.com/title/tt0093412/",
             "rating": 7.1,
-            "votes": 15740
+            "votes": 15741
           },
           "filmweb": {
             "id": "7061",
@@ -613,7 +613,7 @@
               "Dramat"
             ],
             "rating": 7.1,
-            "votes": 6103
+            "votes": 6104
           },
           "rottenTomatoes": null
         },
@@ -658,7 +658,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 17735
+            "votes": 18819
           },
           "filmweb": {
             "id": "10108008",
@@ -667,8 +667,8 @@
               "Fantasy",
               "Komedia rom."
             ],
-            "rating": 6.7,
-            "votes": 1239
+            "rating": 6.8,
+            "votes": 1567
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -725,7 +725,7 @@
             "id": "tt34385689",
             "url": "https://www.imdb.com/title/tt34385689/",
             "rating": 7,
-            "votes": 5628
+            "votes": 5868
           },
           "filmweb": {
             "id": "10113103",
@@ -735,7 +735,7 @@
               "Kryminał"
             ],
             "rating": 5.8,
-            "votes": 1224
+            "votes": 1237
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/paper_tiger",

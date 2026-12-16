@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-18",
+  "updatedAt": "2026-12-16T04:45:29.420Z",
+  "source": "https://www.kinomuza.pl/repertoire/day/",
+  "day": {
+    "id": "33",
+    "date": "18.01",
+    "now": "2026-12-16 05:44:52",
+    "info": [],
+    "repertoire": [
+      {
+        "hour": "18:30",
+        "datetime": "2027-01-18 18:30:00",
+        "title": "O, jakże straszna jest pustka",
+        "originalTitle": "Ach, diese Lücke, diese entsetzliche Lücke",
+        "director": "Simon Verhoeven",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "137",
+        "countries": "Niemcy",
+        "shortDesc": "<p><span style=\"font-weight: 400;\">Oparty na bestsellerowej powieści Joachima Meyerhoffa pod tym samym tytułem film opowiada historię dwudziestoletniego Joachima.</span></p>\n",
+        "lang": "de",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Simon Verhoeven <br>Niemcy <br>2026,137’",
+        "desc": "<p><span style=\"font-weight: 400;\">Oparty na bestsellerowej powieści Joachima Meyerhoffa pod tym samym tytułem film opowiada historię dwudziestoletniego Joachima.</span></p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/o-jakze-straszna-jest-pustka/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1036947#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "O, jakże straszna jest pustka",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/Oh-This-Unspeakable-Void_2_©-2025-KOMPLIZEN-FILM_DOLL-FILMPRODUKTION_WARNER-BROS-ENT-800x450.jpg",
+        "description": "Oparty na bestsellerowej powieści Joachima Meyerhoffa pod tym samym tytułem film opowiada historię dwudziestoletniego Joachima.",
+        "shortDescription": "Oparty na bestsellerowej powieści Joachima Meyerhoffa pod tym samym tytułem film opowiada historię dwudziestoletniego Joachima.",
+        "genres": [
+          "Dramat",
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt33888334",
+            "url": "https://www.imdb.com/title/tt33888334/",
+            "rating": 7.5,
+            "votes": 1721
+          },
+          "filmweb": {
+            "id": "332273",
+            "url": "https://www.filmweb.pl/film/O%2C+jak%C5%BCe+straszna+jest+pustka-2026-332273",
+            "genres": [
+              "Dramat",
+              "Komedia"
+            ],
+            "rating": 7.3,
+            "votes": 24
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "Oparty na bestsellerowej powieści Joachima Meyerhoffa pod tym samym tytułem film opowiada historię dwudziestoletniego Joachima. Po tym, jak chłopak niespodziewanie zostaje przyjęty do renomowanej szkoły aktorskiej w Monachium, wprowadza się do swoich ekscentrycznych dziadków, Inge i Hermanna. Joachim próbuje odnaleźć swoje miejsce w życiu pomiędzy wymagającym szkoleniem aktorskim, dziwacznymi rodzinnymi rytuałami a poszukiwaniem własnej tożsamości i poradzić sobie z intensywnymi emocjami oraz oczekiwaniami związanymi z dorastaniem.",
+        "poster": "media/posters/0bd3ece4127952e37e71.webp"
+      }
+    ]
+  }
+}

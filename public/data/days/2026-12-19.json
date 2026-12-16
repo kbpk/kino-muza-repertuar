@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-19",
-  "updatedAt": "2026-12-15T07:35:05.643Z",
+  "updatedAt": "2026-12-16T04:45:29.420Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "04",
+    "id": "03",
     "date": "19.12",
-    "now": "2026-12-15 08:34:34",
+    "now": "2026-12-16 05:43:55",
     "info": [],
     "repertoire": [
       {
@@ -60,6 +60,593 @@
         },
         "longDescription": "PORANKI RODZINNE to kultowe spotkania dla najmłodszych Widzów i Widzek Kina Muza (3-6 lat). Szukacie idealnego miejsca na pierwszą w życiu wizytę w kinie Waszej pociechy? A może maluchy pokochały już magię dużego ekranu i chcą przychodzić co tydzień? W każdą sobotę prezentujemy dla Was ulubione animacje, które zawsze pełne są barwnych postaci i niezwykłego klimatu.\n\nRazem z Wydawnictwem Zakamarki niektóre kinowe spotkania poświęcamy wybranej książce dla najmłodszych. Przed projekcją poznajemy bohaterów i ich historie wspólnie czytając fragmenty. Po seansie odbywają się inspirowane książką warsztaty plastyczno-ruchowe, które bawią i rozwijają najmłodszych, a rodzicom podsuwają pomysły na kreatywne spędzanie czasu z dziećmi.\n\nPrzed seansem i po warsztatach zapraszamy na Zakamarkowe stoisko sprzedażowe!\n\n🧡Sobota | 19 grudnia\ngodz. 11:00 | „ŚWIĘTA Z ASTRID LINDGREN” | PORANEK RODZINNY Z ZAKAMARKAMI z książką „Sweterek”\n\n📖 KSIĄŻKA | „SWETEREK”\nPewnego mroźnego zimowego dnia sweterek kota Fransona zaczyna się pruć. Co za nieszczęście! W taki ziąb! Franson podąża za nitką, która ucieka i wije się przez całe miasteczko. Pościg kończy się w nieoczekiwanym miejscu, dzięki czemu w te święta Franson nie będzie sam!\nW tej pełnej uroku autorskiej książce obrazkowej Cecilia Heikkilä w subtelny sposób porusza temat samotności, przeplatając go ze świąteczną magią, życzliwością i nadzieją. Malownicze, nastrojowe ilustracje sprawiają, że to idealna lektura do wspólnego czytania i oglądania w zimowe wieczory.\n👉 https://www.zakamarki.pl/produkt/sweterek/\n\n🎥 FILM | „ŚWIĘTA Z ASTRID LINDGREN”\nCzas trwania: 53 min.\nGunilla i Gunnar, przeziębieni i znudzeni w domu, dostają niezwykły prezent – zegar z kukułką, w którym mieszka wesoły ptaszek-opowiadacz. To właśnie on zabiera dzieci (i nas wszystkich!) w podróż do magicznego świata Astrid Lindgren. Spotkamy tam psotnego Emila, maleńkiego przyjaciela z mysiej dziury, dzielną Kajsę i wiele innych postaci, które pokażą, że święta to czas radości, przyjaźni i wzajemnej troski. Wejdźcie do bajkowego świata i poczujcie prawdziwą magię świąt na wielkim ekranie!\nAdaptacja świątecznych opowiadań autorki „Dzieci z Bullerbyn” i „Pippi Pończoszanki” to pełen humoru, ciepła i wzruszeń film dla całej rodziny.\n\n🎨 Po seansie zapraszamy na WARSZTATY RODZINNE Z ZAKAMARKAMI wokół książki „Sweterek”.\nNa warsztaty inspirowane książką po seansie zapraszamy dzieci w wieku 3-6 lat wraz z bliskimi im osobami dorosłymi. Warsztaty odbywają się w sali nr 3 (I piętro) po seansie filmowym, czyli ok. godz. 12:15. Czekają twórcze zabawy i mnóstwo rodzinnej bliskości. Bawimy się i tworzymy razem. Zajęcia odbywają się w ruchu i na podłodze – weźcie wygodne ubrania!\nCzas trwania warsztatów: ok. 60-90 min.\n\n👉 Bilety na seans: 12 zł / 10 zł z KDR i OK Poznań\nBilety na seans z warsztatami dla każdego uczestnika (uczestnikiem jest zarówno dziecko, jak i opiekun): 27 zł / 25 zł z KDR i OK Poznań.\n\n👉 Kolejne Poranki Rodzinne z Zakamarkami w Muzie:\n16 stycznia 2027 r. | informacje wkrótce",
         "poster": "media/posters/dc0e5c75eab9da1bfa20.webp"
+      },
+      {
+        "hour": "12:30",
+        "datetime": "2026-12-19 12:30:00",
+        "title": "Zobaczysz wszystko",
+        "originalTitle": "You Can See Everything",
+        "director": "Nathan Fielder, Lance Oppenheim",
+        "year": "2026",
+        "premiereDate": "2026-11-06",
+        "duration": "174",
+        "countries": "USA",
+        "shortDesc": "<p>Kinowe wydarzenie roku i zdecydowany kandydat do Oscarów, film bezczelnie zaciera granicę między fikcją a rzeczywistością.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Nathan Fielder, Lance Oppenheim <br>USA <br>2026,174’",
+        "desc": "<p>Kinowe wydarzenie roku i zdecydowany kandydat do Oscarów, film bezczelnie zaciera granicę między fikcją a rzeczywistością.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/zobaczysz-wszystko/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038104#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Zobaczysz wszystko",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/zobacz-wszystko-800x450.jpg",
+        "description": "Kinowe wydarzenie roku i zdecydowany kandydat do Oscarów, film bezczelnie zaciera granicę między fikcją a rzeczywistością.",
+        "shortDescription": "Kinowe wydarzenie roku i zdecydowany kandydat do Oscarów, film bezczelnie zaciera granicę między fikcją a rzeczywistością.",
+        "genres": [
+          "Dokumentalny"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt45368240",
+            "url": "https://www.imdb.com/title/tt45368240/",
+            "rating": 8.6,
+            "votes": 90388
+          },
+          "filmweb": {
+            "id": "10133825",
+            "url": "https://www.filmweb.pl/film/Zobaczysz+wszystko-2026-10133825",
+            "genres": [
+              "Dokumentalny"
+            ],
+            "rating": 8.1,
+            "votes": 33330
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
+            "title": "You Can See Everything",
+            "year": "2026",
+            "directors": [
+              "Nathan Fielder",
+              "Lance Oppenheim"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 291,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Kinowe wydarzenie roku i zdecydowany kandydat do Oscarów. Wyreżyserowany przez Nathana Fieldera (twórcy „Próby generalnej” i „Klątwy”) oraz Lance’a Oppenheima („Primetime” z Robertem Pattinsonem), film bezczelnie zaciera granicę między fikcją a rzeczywistością.\n\nElizabeth Holmes, założycielka firmy Theranos i okrzyknięta „kobiecym Steve’em Jobsem” wizjonerka, została skazana na 11 lat więzienia za jedno z największych oszustw Doliny Krzemowej. Na 34 dni przed odbyciem kary w jej życie wkracza Nathan Fielder – bezkompromisowy komik i prowokator. Wprowadza się do jej domu, by obserwować ostatnie chwile wolności kobiety. Holmes twierdzi, że jest niewinna, i obiecuje, że kamera Fieldera ujawni prawdę, która wstrząśnie światem. Wypowiada tylko dwa słowa: „Zobaczysz wszystko”.\n\nTak zaczyna się epicka opowieść filmowa wymykająca się gatunkowym ramom. Co w tej grze jest szczerą spowiedzią, a co kolejnym, mistrzowskim oszustwem? Czegoś takiego jeszcze nie widzieliście.",
+        "poster": "media/posters/01c4a2744f0e4c297557.webp"
+      },
+      {
+        "hour": "15:30",
+        "datetime": "2026-12-19 15:30:00",
+        "title": "Wiklinowy mąż",
+        "originalTitle": "Wicker",
+        "director": "Alex Huston Fischer, Eleanor Wilson",
+        "year": "2026",
+        "premiereDate": "2026-12-11",
+        "duration": "105",
+        "countries": "Australia, USA, Wielka Brytania",
+        "shortDesc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Alex Huston Fischer, Eleanor Wilson <br>Australia, USA, Wielka Brytania <br>2026,105’",
+        "desc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/wiklinowy-maz/",
+        "ticketLink": "",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Wiklinowy mąż",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/maz-2-800x450.jpg",
+        "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "genres": [
+          "Fantasy",
+          "Komedia rom."
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt29611136",
+            "url": "https://www.imdb.com/title/tt29611136/",
+            "rating": 7.2,
+            "votes": 18819
+          },
+          "filmweb": {
+            "id": "10108008",
+            "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
+            "genres": [
+              "Fantasy",
+              "Komedia rom."
+            ],
+            "rating": 6.8,
+            "votes": 1750
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/wicker",
+            "title": "Wicker",
+            "year": "2026",
+            "directors": [
+              "Alex Huston Fischer",
+              "Eleanor Wilson"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 221,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "poster": "media/posters/5952d45dfdddb0d1c992.webp"
+      },
+      {
+        "hour": "16:30",
+        "datetime": "2026-12-19 16:30:00",
+        "title": "Drakula",
+        "originalTitle": "Dracula",
+        "director": "Radu Jude",
+        "year": "2025",
+        "premiereDate": "2026-12-18",
+        "duration": "170",
+        "countries": "Rumunia, Austria, Luksemburg, Brazylia",
+        "shortDesc": "<p>Czarna komedia z elementami horroru i społecznym komentarzem. Reżyser po raz kolejny daje dowód swojej niezwykłej kreatywności i ukazuje historię Drakuli z całkiem nowej perspektywy.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Radu Jude <br>Rumunia, Austria, Luksemburg, Brazylia <br>2025,170’",
+        "desc": "<p>Czarna komedia z elementami horroru i społecznym komentarzem. Reżyser po raz kolejny daje dowód swojej niezwykłej kreatywności i ukazuje historię Drakuli z całkiem nowej perspektywy.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/drakula/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038125#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Drakula",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/drakula-1-800x450.jpg",
+        "description": "Czarna komedia z elementami horroru i społecznym komentarzem. Reżyser po raz kolejny daje dowód swojej niezwykłej kreatywności i ukazuje historię Drakuli z całkiem nowej perspektywy.",
+        "shortDescription": "Czarna komedia z elementami horroru i społecznym komentarzem. Reżyser po raz kolejny daje dowód swojej niezwykłej kreatywności i ukazuje historię Drakuli z całkiem nowej perspektywy.",
+        "genres": [
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt31434030",
+            "url": "https://www.imdb.com/title/tt31434030/",
+            "rating": 6.2,
+            "votes": 50176
+          },
+          "filmweb": {
+            "id": "10069663",
+            "url": "https://www.filmweb.pl/film/Drakula-2025-10069663",
+            "genres": [
+              "Komedia"
+            ],
+            "rating": 5.7,
+            "votes": 269
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/dracula_2025",
+            "title": "Dracula (2025)",
+            "year": "2025",
+            "directors": [
+              "Radu Jude"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 45,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "„ Drakula ” Radu Jude łączy w sobie czarną komedię z elementami horroru i społecznym komentarzem. Reżyser po raz kolejny daje dowód swojej niezwykłej kreatywności i ukazuje historię Drakuli z całkiem nowej perspektywy.\n\nFilm stanowi hołd rumuńskiego reżysera dla amerykańskich twórców, takich jak Ed Wood, Andy Warhol czy filmowcy z grupy Fluxus.\n\nW swoim nowym filmie czołowy rumuński reżyser Radu Jude bierze na warsztat klasyczny mit o Drakuli, wielokrotnie przekładany już na język kina. Odchodzi przy tym od tradycyjnych interpretacji, nadając mu nowatorską i oryginalną formę. W tej rozgrywającej się we współczesnej Transylwanii wielowątkowej opowieści obok wampirów zobaczymy też zombie, pościgi samochodowe, nagość, dużo krwi oraz ob­razy generowane przez sztuczną inteligencję.",
+        "poster": "media/posters/b0ccd425128c322a61e1.webp"
+      },
+      {
+        "hour": "16:45",
+        "datetime": "2026-12-19 16:45:00",
+        "title": "Dziki Koń Dziewięć",
+        "originalTitle": "Wild Horse Nine",
+        "director": "Martin McDonagh",
+        "year": "2026",
+        "premiereDate": "2026-11-17",
+        "duration": "118",
+        "countries": "Wielka Brytania, USA, Chile",
+        "shortDesc": "<p>To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Martin McDonagh <br>Wielka Brytania, USA, Chile <br>2026,118’",
+        "desc": "<p>To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/dziki-kon-dziewiec/",
+        "ticketLink": "",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Dziki Koń Dziewięć",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/dziki-kon-2-800x450.jpg",
+        "description": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
+        "shortDescription": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
+        "genres": [
+          "Czarna komedia",
+          "Szpiegowski"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt15799564",
+            "url": "https://www.imdb.com/title/tt15799564/",
+            "rating": 8.1,
+            "votes": 36161
+          },
+          "filmweb": {
+            "id": "10075493",
+            "url": "https://www.filmweb.pl/film/Dziki+Ko%C5%84+Dziewi%C4%99%C4%87-2026-10075493",
+            "genres": [
+              "Czarna komedia",
+              "Szpiegowski"
+            ],
+            "rating": 8,
+            "votes": 9103
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
+            "title": "Wild Horse Nine",
+            "year": "2026",
+            "directors": [
+              "Martin McDonagh"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 286,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Film Martina McDonagha Dziki Koń Dziewięć  otrzymał aż 13 minut owacji na stojąco podczas swojej światowej premiery na Festiwalu Filmowym w Wenecji! Odtwórca głównej roli, 72-letni John Malkovich, ocierał łzy wzruszenia, gdy publiczność nie przestawała bić braw. Krytycy natychmiast okrzyknęli jego występ „rolą życia” i wróżą mu Oscara\n\nTo polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA (w tych rolach Malkovich i Sam Rockwell). Na krótko przed zamachem stanu w Chile w 1973 roku agenci CIA Chris i Lee zostają wysłani z Santiago na Wyspę Wielkanocną przez swoją szefową, MJ. W cieniu słynnych posągów wyspy wieloletni partnerzy muszą zmierzyć się z mroczną przeszłością i spiskami, które zaczynają wychodzić na jaw. Tymczasem nowa więź Chrisa z dwojgiem zbuntowanych studentów grozi tym, że pobyt wszystkich w tym odległym raju wymknie się spod kontroli.",
+        "poster": "media/posters/26ce6bd92d921ecc89ad.webp"
+      },
+      {
+        "hour": "17:30",
+        "datetime": "2026-12-19 17:30:00",
+        "title": "Diuna: Część Trzecia",
+        "originalTitle": "Dune: Part Three",
+        "director": "Denis Villeneuve",
+        "year": "2026",
+        "premiereDate": "2026-12-16",
+        "duration": "150",
+        "countries": "USA",
+        "shortDesc": "<p>Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Denis Villeneuve <br>USA <br>2026,150’",
+        "desc": "<p>Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/diuna-czesc-trzecia/",
+        "ticketLink": "",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Diuna: Część Trzecia",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/diuna3-3-800x450.jpg",
+        "description": "Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.",
+        "shortDescription": "Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.",
+        "genres": [
+          "Sci-Fi"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt31378509",
+            "url": "https://www.imdb.com/title/tt31378509/",
+            "rating": null,
+            "votes": null
+          },
+          "filmweb": {
+            "id": "10068059",
+            "url": "https://www.filmweb.pl/film/Diuna%3A+Cz%C4%99%C5%9B%C4%87+trzecia-2026-10068059",
+            "genres": [
+              "Sci-Fi"
+            ],
+            "rating": 7.4,
+            "votes": 472
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/dune_part_three",
+            "title": "Dune: Part Three",
+            "year": "2026",
+            "directors": [
+              "Denis Villeneuve"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 199,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji. Wracają dawni sojusznicy, pojawiają się nowe, potworne zagrożenia, a za każdym rogiem czai się zdrada. Paul, nawiedzany wizjami upadku Imperium i powrotu dawnej ukochanej, zostaje wciągnięty we wszechogarniający spisek z Chani w roli głównej. Kiedy bunt się nasila, a wrogowie nadciągają, Paul musi zmierzyć się z prawdziwą ceną władzy i losu tych, których kocha najbardziej.",
+        "poster": "media/posters/a988a2376c690ba4e2c2.webp"
+      },
+      {
+        "hour": "19:00",
+        "datetime": "2026-12-19 19:00:00",
+        "title": "Wiklinowy mąż",
+        "originalTitle": "Wicker",
+        "director": "Alex Huston Fischer, Eleanor Wilson",
+        "year": "2026",
+        "premiereDate": "2026-12-11",
+        "duration": "105",
+        "countries": "Australia, USA, Wielka Brytania",
+        "shortDesc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Alex Huston Fischer, Eleanor Wilson <br>Australia, USA, Wielka Brytania <br>2026,105’",
+        "desc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/wiklinowy-maz/",
+        "ticketLink": "",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Wiklinowy mąż",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/maz-2-800x450.jpg",
+        "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "genres": [
+          "Fantasy",
+          "Komedia rom."
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt29611136",
+            "url": "https://www.imdb.com/title/tt29611136/",
+            "rating": 7.2,
+            "votes": 18819
+          },
+          "filmweb": {
+            "id": "10108008",
+            "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
+            "genres": [
+              "Fantasy",
+              "Komedia rom."
+            ],
+            "rating": 6.8,
+            "votes": 1750
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/wicker",
+            "title": "Wicker",
+            "year": "2026",
+            "directors": [
+              "Alex Huston Fischer",
+              "Eleanor Wilson"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 221,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "poster": "media/posters/5952d45dfdddb0d1c992.webp"
+      },
+      {
+        "hour": "19:30",
+        "datetime": "2026-12-19 19:30:00",
+        "title": "Najlepsza owsianka na świecie",
+        "originalTitle": "The Golden Spurtle",
+        "director": "Constantine Costi",
+        "year": "2025",
+        "premiereDate": "2026-11-27",
+        "duration": "75",
+        "countries": "Wielka Brytania, Australia",
+        "shortDesc": "<p>Raz w roku do malowniczej wioski na północy Szkocji zjeżdżają się pasjonaci z całego świata, by rywalizować o tytuł mistrza świata w… przyrządzaniu owsianki!</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Constantine Costi <br>Wielka Brytania, Australia <br>2025,75’",
+        "desc": "<p>Raz w roku do malowniczej wioski na północy Szkocji zjeżdżają się pasjonaci z całego świata, by rywalizować o tytuł mistrza świata w… przyrządzaniu owsianki!</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/najlepsza-owsianka-na-swiecie/",
+        "ticketLink": "",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Najlepsza owsianka na świecie",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/09/najlepsza-owsianka-2-800x450.jpg",
+        "description": "Raz w roku do malowniczej wioski na północy Szkocji zjeżdżają się pasjonaci z całego świata, by rywalizować o tytuł mistrza świata w… przyrządzaniu owsianki!",
+        "shortDescription": "Raz w roku do malowniczej wioski na północy Szkocji zjeżdżają się pasjonaci z całego świata, by rywalizować o tytuł mistrza świata w… przyrządzaniu owsianki!",
+        "genres": [
+          "Dokumentalny"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt35932869",
+            "url": "https://www.imdb.com/title/tt35932869/",
+            "rating": 7.5,
+            "votes": 968
+          },
+          "filmweb": {
+            "id": "10110275",
+            "url": "https://www.filmweb.pl/film/Najlepsza+owsianka+na+%C5%9Bwiecie-2025-10110275",
+            "genres": [
+              "Dokumentalny"
+            ],
+            "rating": 7.4,
+            "votes": 2446
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
+            "title": "The Golden Spurtle",
+            "year": "2025",
+            "directors": [
+              "Constantine Costi"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 15,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Raz w roku do malowniczej wioski na północy Szkocji zjeżdżają się pasjonaci z całego świata, by rywalizować o tytuł mistrza świata w… przyrządzaniu owsianki! W filmie dokumentalnym „Najlepsza owsianka na świecie” za zaciętą kulinarną rywalizacją kryje się ciepła i pełna humoru opowieść o ekscentrycznych mieszkańcach, żywej tradycji, lokalnym dziedzictwie i wspólnocie, której częścią chciałoby się zostać po seansie.\n\nKażdej jesieni senna górska wioska Carrbridge budzi się do życia, gdy miejscowi i zagraniczni zawodnicy podejmują kuchenną rękawicę i walczą o zaszczytną nagrodę Złotego Mieszadła w Mistrzostwach Świata w Gotowaniu Owsianki. Choć przepis wydaje się banalny – płatki owsiane, woda i sól – to sposobów na jej przyrządzanie jest multum. Co uczestnik, to inna metoda, filozofia i historia. Ale „Najlepsza owsianka na świecie” nie jest wyłącznie kroniką kulinarnych zmagań.\n\nDla lokalnej legendy, charyzmatycznego organizatora mistrzostw Charliego Millera, to wydarzenie znaczy o wiele więcej. Mężczyzna zbliża się do emerytury i zmaga się z problemami zdrowotnymi, jednak czuje odpowiedzialność wobec lokalnego komitetu owsiankowego i pragnie zabezpieczyć przyszłość zawodów – oraz własne dziedzictwo. O dobre imię walczy również Ian Bishop, który podejmuje ostatnią próbę zdobycia tytułu. Ale konkurencja nie śpi: niezrównana Lisa Williams, „królowa owsianki”, wraca, by odzyskać trofeum. Tymczasem nowa generacja uczestników – Toby Wilson, australijski szef kuchni znany z pomysłu na owsiankową tortillę, oraz Adam Kiani, uzbrojony w sekretną, odziedziczoną po babci technikę – zamierza zakwestionować owsiankowe status quo.\n\nUkazując życie niewielkiej szkockiej społeczności na tle zapierających dech w piersiach krajobrazów, film przywodzi na myśl dokumenty „Truflarze” czy „Kraina miodu” – tworzone z czułością i zrozumieniem dla swoich bohaterów. Urokliwa i pełna humoru „Najlepsza owsianka na świecie” to film, który wzrusza, otula i daje poczucie komfortu niczym miska gorącej owsianki w chłodny poranek.",
+        "poster": "media/posters/0489ff5b229b8e65b5c0.webp"
+      },
+      {
+        "hour": "20:15",
+        "datetime": "2026-12-19 20:15:00",
+        "title": "Diuna: Część Trzecia",
+        "originalTitle": "Dune: Part Three",
+        "director": "Denis Villeneuve",
+        "year": "2026",
+        "premiereDate": "2026-12-16",
+        "duration": "150",
+        "countries": "USA",
+        "shortDesc": "<p>Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Denis Villeneuve <br>USA <br>2026,150’",
+        "desc": "<p>Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/diuna-czesc-trzecia/",
+        "ticketLink": "",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Diuna: Część Trzecia",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/diuna3-3-800x450.jpg",
+        "description": "Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.",
+        "shortDescription": "Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.",
+        "genres": [
+          "Sci-Fi"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt31378509",
+            "url": "https://www.imdb.com/title/tt31378509/",
+            "rating": null,
+            "votes": null
+          },
+          "filmweb": {
+            "id": "10068059",
+            "url": "https://www.filmweb.pl/film/Diuna%3A+Cz%C4%99%C5%9B%C4%87+trzecia-2026-10068059",
+            "genres": [
+              "Sci-Fi"
+            ],
+            "rating": 7.4,
+            "votes": 472
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/dune_part_three",
+            "title": "Dune: Part Three",
+            "year": "2026",
+            "directors": [
+              "Denis Villeneuve"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 199,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji. Wracają dawni sojusznicy, pojawiają się nowe, potworne zagrożenia, a za każdym rogiem czai się zdrada. Paul, nawiedzany wizjami upadku Imperium i powrotu dawnej ukochanej, zostaje wciągnięty we wszechogarniający spisek z Chani w roli głównej. Kiedy bunt się nasila, a wrogowie nadciągają, Paul musi zmierzyć się z prawdziwą ceną władzy i losu tych, których kocha najbardziej.",
+        "poster": "media/posters/a988a2376c690ba4e2c2.webp"
+      },
+      {
+        "hour": "21:00",
+        "datetime": "2026-12-19 21:00:00",
+        "title": "Behemot!",
+        "originalTitle": "",
+        "director": "Tony Gilroy",
+        "year": "2026",
+        "premiereDate": "2026-12-04",
+        "duration": "124",
+        "countries": "USA",
+        "shortDesc": "<p>Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Tony Gilroy <br>USA <br>2026,124’",
+        "desc": "<p>Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/behemot/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038129#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Behemot!",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/2behemot-800x450.jpg",
+        "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
+        "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
+        "genres": [
+          "Dramat",
+          "Muzyczny"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt36415529",
+            "url": "https://www.imdb.com/title/tt36415529/",
+            "rating": 7.2,
+            "votes": 5174
+          },
+          "filmweb": {
+            "id": "10091549",
+            "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
+            "genres": [
+              "Dramat",
+              "Muzyczny"
+            ],
+            "rating": 6.6,
+            "votes": 1678
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/behemoth_2026",
+            "title": "Behemoth! (2026)",
+            "year": "2026",
+            "directors": [
+              "Tony Gilroy"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 222,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Utalentowany wiolonczelista Alex Serian (Pedro Pascal) wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie. Muzyka, która od lat wyznacza rytm jego życia, tym razem zabierze go w podróż, która na zawsze wszystko zmieni.\n\nFilm ponownie połączył Gilroya z czołowymi twórcami, z którymi współpracował przy wcześniejszych swoich produkcjach. W skład zespołu weszli m.in.: producentka Sanne Wohlenberg ( Andor, Czarnobyl ), producent i montażysta John Gilroy ( Łotr 1. Gwiezdne wojny – historie, Wolny strzelec ), operator Damián García ( Andor, Ashes ), scenografka Jade Healy ( Zabicie świętego jelenia, Zaproszenie ), kostiumografka Mary Zophres ( La La Land, Co jest grane, Davis? ) oraz reżyserka castingu Carmen Cuba ( Stranger Things, Wybraniec ).\n\nW filmie Behemot! po raz pierwszy w historii kina nad oprawą muzyczną pracowało aż dziewięciu uznanych kompozytorów, tworzących wspólnie The BEHEMOTH! Collective . Michael Abels ( To my, Uciekaj! ), Emily Bear ( Vaiana 2 ), Lukas Frank ( Na wschód od Wall ), Michael Giacchino ( Odlot, Iniemamocni ), James Newton Howard ( Michael Clayton, Opór ), Henry Jackman ( Kapitan Phillips ), Nami Melumad ( Thor: Miłośc i grom ), Brandon Roberts ( Andor, Free Solo ) oraz Alan Silvestri ( Forrest Gump, Ekspres polarny ) skomponowali całą oryginalną muzykę do filmu.",
+        "poster": "media/posters/dcdbeed0998c43a0cac8.webp"
       }
     ]
   }

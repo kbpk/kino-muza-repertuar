@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-20",
+  "updatedAt": "2026-12-16T04:45:29.420Z",
+  "source": "https://www.kinomuza.pl/repertoire/day/",
+  "day": {
+    "id": "35",
+    "date": "20.01",
+    "now": "2026-12-16 05:44:53",
+    "info": [],
+    "repertoire": [
+      {
+        "hour": "17:30",
+        "datetime": "2027-01-20 17:30:00",
+        "title": "22 długości",
+        "originalTitle": "22 Bahnen",
+        "director": "Mia Maariel Meyer",
+        "year": "2025",
+        "premiereDate": "",
+        "duration": "102",
+        "countries": "Niemcy",
+        "shortDesc": "<p><span style=\"font-weight: 400;\">Żyjąc w ciągłej niepewności, uzdolniona Tilda musi podjąć trudną decyzję: czy ubiegać się o miejsce na studiach doktoranckich w Berlinie? Decyzję tę podejmuje nie tylko jako młoda studentka, ale także jedyna osoba, na której może polegać jej młodsza siostra.</span></p>\n",
+        "lang": "de",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Mia Maariel Meyer <br>Niemcy <br>2025,102’",
+        "desc": "<p><span style=\"font-weight: 400;\">Żyjąc w ciągłej niepewności, uzdolniona Tilda musi podjąć trudną decyzję: czy ubiegać się o miejsce na studiach doktoranckich w Berlinie? Decyzję tę podejmuje nie tylko jako młoda studentka, ale także jedyna osoba, na której może polegać jej młodsza siostra.</span></p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/22-dlugosci/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1036949#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "22 długości",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/22-Lengths_4-c-Constantin-Film-Distribution-Gordon-Timpen-800x450.jpg",
+        "description": "Żyjąc w ciągłej niepewności, uzdolniona Tilda musi podjąć trudną decyzję: czy ubiegać się o miejsce na studiach doktoranckich w Berlinie? Decyzję tę podejmuje nie tylko jako młoda studentka, ale także jedyna osoba, na której może polegać jej młodsza siostra.",
+        "shortDescription": "Żyjąc w ciągłej niepewności, uzdolniona Tilda musi podjąć trudną decyzję: czy ubiegać się o miejsce na studiach doktoranckich w Berlinie? Decyzję tę podejmuje nie tylko jako młoda studentka, ale także jedyna osoba, na której może polegać jej młodsza siostra.",
+        "genres": [
+          "Komedia",
+          "Dramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt32433627",
+            "url": "https://www.imdb.com/title/tt32433627/",
+            "rating": 6.8,
+            "votes": 1766
+          },
+          "filmweb": {
+            "id": "10093251",
+            "url": "https://www.filmweb.pl/film/22+Bahnen-2025-10093251",
+            "genres": [
+              "Komedia",
+              "Dramat"
+            ],
+            "rating": 6.8,
+            "votes": 25
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "Każdy dzień studentki Tildy jest zaplanowany co do minuty. Śniadanie dla młodszej siostry Idy. Odprowadzenie jej do szkoły. Praca. Wykład. Basen – jedyne miejsce, w którym może uciszyć natrętne myśli. A potem? Potem nadchodzi jedyna nieprzewidywalna część jej dnia: jej matka. W jakim stanie będzie dziś uzależniona od alkoholu Andrea? Nieprzytomna na podłodze? Agresywna? A może znowu będzie udawać, że wszystko jest w porządku i że tworzą szczęśliwą rodzinę?\n\nŻyjąc w ciągłej niepewności, uzdolniona Tilda musi podjąć trudną decyzję: czy ubiegać się o miejsce na studiach doktoranckich w Berlinie? Decyzję tę podejmuje nie tylko jako młoda studentka, ale także jedyna osoba, na której może polegać jej młodsza siostra.",
+        "poster": "media/posters/40df135dc35138b050de.webp"
+      }
+    ]
+  }
+}

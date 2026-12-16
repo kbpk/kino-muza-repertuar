@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-21",
+  "updatedAt": "2026-12-16T04:45:29.420Z",
+  "source": "https://www.kinomuza.pl/repertoire/day/",
+  "day": {
+    "id": "36",
+    "date": "21.01",
+    "now": "2026-12-16 05:45:04",
+    "info": [],
+    "repertoire": [
+      {
+        "hour": "17:15",
+        "datetime": "2027-01-21 17:15:00",
+        "title": "Beznadziejna matka",
+        "originalTitle": "Die Miserable Mutter",
+        "director": "Susanne Heinrich",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "81",
+        "countries": "Niemcy",
+        "shortDesc": "<p><span style=\"font-weight: 400;\">Komedia muzyczna o byciu w błogosławionym stanie – z wróżkami, mówiącymi niemowlętami i niebiańskim chórem dziecięcym.</span></p>\n",
+        "lang": "de",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Susanne Heinrich <br>Niemcy <br>2026,81’",
+        "desc": "<p><span style=\"font-weight: 400;\">Komedia muzyczna o byciu w błogosławionym stanie – z wróżkami, mówiącymi niemowlętami i niebiańskim chórem dziecięcym.</span></p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/beznadziejna-matka/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1036950#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Beznadziejna matka",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/MISERABLE_MUTTER_DIE_Foto_08_-800x450.jpg",
+        "description": "Komedia muzyczna o byciu w błogosławionym stanie – z wróżkami, mówiącymi niemowlętami i niebiańskim chórem dziecięcym.",
+        "shortDescription": "Komedia muzyczna o byciu w błogosławionym stanie – z wróżkami, mówiącymi niemowlętami i niebiańskim chórem dziecięcym.",
+        "genres": [],
+        "external": {
+          "imdb": {
+            "id": "tt43258259",
+            "url": "https://www.imdb.com/title/tt43258259/",
+            "rating": 6,
+            "votes": 8
+          },
+          "filmweb": null,
+          "rottenTomatoes": null
+        },
+        "longDescription": "Komedia muzyczna o byciu w błogosławionym stanie – z wróżkami, mówiącymi niemowlętami i niebiańskim chórem dziecięcym.\n\nDla nieszczęśliwej matki, która siedzi w domu ze swoim noworodkiem i ojcem dziecka, Piotrusiem Panem, macierzyństwo staje się więzieniem. Podczas gdy jej świat ogranicza się do domowej kanapy, miejskiego parku i kawiarni dla mam z dziećmi, zacierają się granice między wnętrzem a zewnętrzem, społeczeństwem a jednostką, ciałem a dyskursem.",
+        "poster": "media/posters/cea48bf6bc714f040695.webp"
+      }
+    ]
+  }
+}

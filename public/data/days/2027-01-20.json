@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-20",
-  "updatedAt": "2026-12-16T04:45:29.420Z",
+  "updatedAt": "2026-12-16T20:00:40.989Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
     "id": "35",
     "date": "20.01",
-    "now": "2026-12-16 05:44:53",
+    "now": "2026-12-16 20:58:21",
     "info": [],
     "repertoire": [
       {
@@ -39,22 +39,22 @@
         "description": "Żyjąc w ciągłej niepewności, uzdolniona Tilda musi podjąć trudną decyzję: czy ubiegać się o miejsce na studiach doktoranckich w Berlinie? Decyzję tę podejmuje nie tylko jako młoda studentka, ale także jedyna osoba, na której może polegać jej młodsza siostra.",
         "shortDescription": "Żyjąc w ciągłej niepewności, uzdolniona Tilda musi podjąć trudną decyzję: czy ubiegać się o miejsce na studiach doktoranckich w Berlinie? Decyzję tę podejmuje nie tylko jako młoda studentka, ale także jedyna osoba, na której może polegać jej młodsza siostra.",
         "genres": [
-          "Komedia",
-          "Dramat"
+          "Dramat",
+          "Komedia"
         ],
         "external": {
           "imdb": {
             "id": "tt32433627",
             "url": "https://www.imdb.com/title/tt32433627/",
             "rating": 6.8,
-            "votes": 1766
+            "votes": 1769
           },
           "filmweb": {
             "id": "10093251",
             "url": "https://www.filmweb.pl/film/22+Bahnen-2025-10093251",
             "genres": [
-              "Komedia",
-              "Dramat"
+              "Dramat",
+              "Komedia"
             ],
             "rating": 6.8,
             "votes": 25

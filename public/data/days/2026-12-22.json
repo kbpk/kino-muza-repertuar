@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-22",
-  "updatedAt": "2026-12-16T04:45:29.420Z",
+  "updatedAt": "2026-12-16T20:00:40.989Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
     "id": "06",
     "date": "22.12",
-    "now": "2026-12-16 05:43:56",
+    "now": "2026-12-16 20:55:02",
     "info": [],
     "repertoire": [
       {
@@ -46,7 +46,7 @@
             "id": "tt39571626",
             "url": "https://www.imdb.com/title/tt39571626/",
             "rating": 6.5,
-            "votes": 609
+            "votes": 614
           },
           "filmweb": {
             "id": "10120908",
@@ -55,7 +55,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 501
+            "votes": 508
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",
@@ -91,7 +91,7 @@
         "desc": "<p>Raz w roku do malowniczej wioski na północy Szkocji zjeżdżają się pasjonaci z całego świata, by rywalizować o tytuł mistrza świata w… przyrządzaniu owsianki!</p>\n",
         "hall": "2",
         "movieLink": "https://www.kinomuza.pl/movie/najlepsza-owsianka-na-swiecie/",
-        "ticketLink": "",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038095#total",
         "prePremier": false,
         "tape35mm": false,
         "ad": false,
@@ -119,7 +119,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 2446
+            "votes": 2489
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -155,7 +155,7 @@
         "desc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
         "hall": "1",
         "movieLink": "https://www.kinomuza.pl/movie/wiklinowy-maz/",
-        "ticketLink": "",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038118#total",
         "prePremier": false,
         "tape35mm": false,
         "ad": false,
@@ -175,7 +175,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 18819
+            "votes": 19050
           },
           "filmweb": {
             "id": "10108008",
@@ -185,7 +185,7 @@
               "Komedia rom."
             ],
             "rating": 6.8,
-            "votes": 1750
+            "votes": 1811
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -201,8 +201,63 @@
             "audienceVotes": null
           }
         },
-        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór. W tej wyjątkowej romantycznej opowieści, w której humor spotyka się z magią, a nieoczekiwane uczucie staje się siłą zdolną zmienić cały świat, spotkali się zdobywczyni Oscara za film „Faworyta” Olivia Colman oraz gwiazdy hitowych seriali: Alexander Skarsgård – „Sukcesja”, Peter Dinklage – „Gra o tron” i Elizabeth Debicki – „The Crown”.  Film twórczego duetu Alex Huston Fischer i Eleanor Wilson, oparty na kultowym opowiadaniu Ursuli Wills-Jones, zachwycił publiczność festiwalu w Sundance i oczarował krytyków (94% pozytywnych recenzji w serwisie Rotten Tomatoes).\n\nW niewielkiej nadmorskiej osadzie żyje samotna kobieta (Olivia Coleman), od lat wyśmiewana przez mieszkańców z powodu braku męża. Zmęczona ciągłymi docinkami, pewnego dnia postanawia zrobić wszystkim na przekór i zamawia u lokalnego koszykarza (Peter Dinklage) męża wyplecionego z wikliny. Ku zdumieniu całej społeczności wiklinowy mężczyzna (Aleksander Skarsgård) ożywa i okazuje się kimś znacznie bardziej niezwykłym, niż ktokolwiek mógł przypuszczać. Jego niezwykły urok wywołują wśród mieszkańców falę zazdrości, fascynacji i zamieszania, która zaczyna zagrażać skostniałemu porządkowi. Wkrótce bohaterka odkrywa, że największe cuda zdarzają się wtedy, gdy przestajemy przejmować się tym, czego oczekują od nas inni.",
         "poster": "media/posters/5952d45dfdddb0d1c992.webp"
+      },
+      {
+        "hour": "15:30",
+        "datetime": "2026-12-22 15:30:00",
+        "title": "Violetta Villas",
+        "originalTitle": "",
+        "director": "Karolina Bielawska",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "126",
+        "countries": "Polska",
+        "shortDesc": "<p>Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.</p>\n",
+        "lang": "pl",
+        "subtitlesLang": "",
+        "age": "16",
+        "credits": "reż. Karolina Bielawska <br>Polska <br>2026,126’",
+        "desc": "<p>Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/violetta-villas/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038096#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Violetta Villas",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/violeta-2-800x450.jpg",
+        "description": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.",
+        "shortDescription": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.",
+        "genres": [
+          "Dramat",
+          "Biograficzny"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt21151342",
+            "url": "https://www.imdb.com/title/tt21151342/",
+            "rating": 6.2,
+            "votes": 106
+          },
+          "filmweb": {
+            "id": "10015384",
+            "url": "https://www.filmweb.pl/film/Violetta+Villas-2026-10015384",
+            "genres": [
+              "Dramat",
+              "Biograficzny"
+            ],
+            "rating": 6,
+            "votes": 3332
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy. Za reżyserię odpowiada Karolina Bielawska – autorka nagradzanego dokumentu „Mów mi Marianna”, uhonorowanego m.in. Złotym Rogiem na Krakowskim Festiwalu Filmowym oraz wyróżnieniami w Locarno, Lizbonie i Sankt Petersburgu. Reżyserka została również nominowana również do Paszportu „Polityki”. Jest ona też współautorką scenariusza, który stworzyła wspólnie z Małgorzatą Gospodarek. Za charakteryzację Sandry Drzymalskiej odpowiada zespół nominowany do tegorocznych Oscarów za Najlepszą Charakteryzację w filmie „Brzydka siostra” – Anne Cathrine Sauerberg i Thomas Foldberg.",
+        "poster": "media/posters/82f380ac9eac61607781.webp"
       },
       {
         "hour": "15:45",
@@ -222,7 +277,7 @@
         "desc": "<p>To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.</p>\n",
         "hall": "3",
         "movieLink": "https://www.kinomuza.pl/movie/dziki-kon-dziewiec/",
-        "ticketLink": "",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038139#total",
         "prePremier": false,
         "tape35mm": false,
         "ad": false,
@@ -242,7 +297,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 36161
+            "votes": 36425
           },
           "filmweb": {
             "id": "10075493",
@@ -252,7 +307,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 9103
+            "votes": 9180
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -288,7 +343,7 @@
         "desc": "<p>Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.</p>\n",
         "hall": "1",
         "movieLink": "https://www.kinomuza.pl/movie/diuna-czesc-trzecia/",
-        "ticketLink": "",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038120#total",
         "prePremier": false,
         "tape35mm": false,
         "ad": false,
@@ -315,8 +370,8 @@
             "genres": [
               "Sci-Fi"
             ],
-            "rating": 7.4,
-            "votes": 472
+            "rating": 7.3,
+            "votes": 1765
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -326,7 +381,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 199,
+            "criticsVotes": 222,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -371,7 +426,7 @@
             "id": "tt31434030",
             "url": "https://www.imdb.com/title/tt31434030/",
             "rating": 6.2,
-            "votes": 50176
+            "votes": 50205
           },
           "filmweb": {
             "id": "10069663",
@@ -380,7 +435,7 @@
               "Komedia"
             ],
             "rating": 5.7,
-            "votes": 269
+            "votes": 271
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dracula_2025",
@@ -397,6 +452,120 @@
         },
         "longDescription": "„ Drakula ” Radu Jude łączy w sobie czarną komedię z elementami horroru i społecznym komentarzem. Reżyser po raz kolejny daje dowód swojej niezwykłej kreatywności i ukazuje historię Drakuli z całkiem nowej perspektywy.\n\nFilm stanowi hołd rumuńskiego reżysera dla amerykańskich twórców, takich jak Ed Wood, Andy Warhol czy filmowcy z grupy Fluxus.\n\nW swoim nowym filmie czołowy rumuński reżyser Radu Jude bierze na warsztat klasyczny mit o Drakuli, wielokrotnie przekładany już na język kina. Odchodzi przy tym od tradycyjnych interpretacji, nadając mu nowatorską i oryginalną formę. W tej rozgrywającej się we współczesnej Transylwanii wielowątkowej opowieści obok wampirów zobaczymy też zombie, pościgi samochodowe, nagość, dużo krwi oraz ob­razy generowane przez sztuczną inteligencję.",
         "poster": "media/posters/b0ccd425128c322a61e1.webp"
+      },
+      {
+        "hour": "18:00",
+        "datetime": "2026-12-22 18:00:00",
+        "title": "Holiday",
+        "originalTitle": "Holiday",
+        "director": "Nancy Meyers",
+        "year": "2006",
+        "premiereDate": "",
+        "duration": "136",
+        "countries": "Polska",
+        "shortDesc": "<p>Dwie nieznające się kobiety, aby uciec od problemów, postanawiają na święta zamienić się domami. Iris przeprowadza się do słonecznego Los Angeles, a Amanda wyjeżdża na zaśnieżoną angielską wieś.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż.  Nancy Meyers <br>Polska <br>2006,136’",
+        "desc": "<p>Dwie nieznające się kobiety, aby uciec od problemów, postanawiają na święta zamienić się domami. Iris przeprowadza się do słonecznego Los Angeles, a Amanda wyjeżdża na zaśnieżoną angielską wieś.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/holiday/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038097#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Holiday",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/524b55ba-ffb9-4413-a96a-a763143815b3-800x450.jpg",
+        "description": "Dwie nieznające się kobiety, aby uciec od problemów, postanawiają na święta zamienić się domami. Iris przeprowadza się do słonecznego Los Angeles, a Amanda wyjeżdża na zaśnieżoną angielską wieś.",
+        "shortDescription": "Dwie nieznające się kobiety, aby uciec od problemów, postanawiają na święta zamienić się domami. Iris przeprowadza się do słonecznego Los Angeles, a Amanda wyjeżdża na zaśnieżoną angielską wieś.",
+        "genres": [
+          "Komedia rom.",
+          "Świąteczny"
+        ],
+        "external": {
+          "imdb": null,
+          "filmweb": {
+            "id": "261979",
+            "url": "https://www.filmweb.pl/film/Holiday-2006-261979",
+            "genres": [
+              "Komedia rom.",
+              "Świąteczny"
+            ],
+            "rating": 7.2,
+            "votes": 215241
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "Amanda Woods (Cameron Diaz), właścicielka dobrze prosperującej agencji reklamowej przygotowującej zwiastuny filmowe, mieszka w Południowej Kalifornii. Iris Simpkins (Kate Winslet) pisze do popularnej kolumny ślubnej dla londyńskiego Daily Telegraph i mieszka w uroczym domu na angielskiej wsi.\n\nChociaż Iris i Amanda mieszkają w odległości 4 000 kilometrów, znajdują się dokładnie w tym samym miejscu w życiu. Tuż przed Bożym Narodzeniem, Iris i Amanda decydują się na odpocząć od łamiących ich serca mężczyzn (w tych rolach Edward Burns i Rufus Sewell) — i żadna z nich nie ma nastroju na wysłuchiwanie nostalgicznych świątecznych melodii.\n\nAmanda, mając zamiar wyjechać z miasta na święta, loguje się na stronie internetowej, która specjalizuje się w zamianie domów i okazuje się, że angielski domek Iris może być idealnym antidotum na jej kłopoty. Powodowane impulsem, Amanda i Iris decydują się na wyprawę za ocean i spędzenie w swoich domach dwóch świątecznych tygodni.\n\nIris ląduje w Los Angeles wyjątkowo pięknego dnia i wkrótce po przyjeździe do domu Amandy w Brentwood, zaprzyjaźnia się z Arthurem (Eli Wallach), znanym scenarzystą Złotej Ery Hollywood oraz Milesem (Jack Black), kompozytorem muzyki filmowej pracującym z byłym narzeczonym Amandy.\n\nW Anglii, kiedy Amanda właśnie rozgaszcza się w przytulnej, pokrytej śniegiem Rose Hill Cottage, do drzwi domku puka przystojny brat Iris, Graham (Jude Law).\n\nPodczas niespodziewanego obrotu wydarzeń, obie kobiety odkrywają, że najlepsze podróże to te, podczas których zostawiamy za sobą swój życiowy bagaż.",
+        "poster": "media/posters/011d0d67fb93d224eaef.webp"
+      },
+      {
+        "hour": "18:45",
+        "datetime": "2026-12-22 18:45:00",
+        "title": "Debiut",
+        "originalTitle": "The Debut",
+        "director": "Jesse Eisenberg",
+        "year": "2026",
+        "premiereDate": "2026-12-25",
+        "duration": "105",
+        "countries": "USA",
+        "shortDesc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Jesse Eisenberg <br>USA <br>2026,105’",
+        "desc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/debiut/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038100#total",
+        "prePremier": true,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Debiut",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/debiut-3-800x450.jpg",
+        "description": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "shortDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "genres": [
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt34718200",
+            "url": "https://www.imdb.com/title/tt34718200/",
+            "rating": 7.8,
+            "votes": 1664
+          },
+          "filmweb": {
+            "id": "10127603",
+            "url": "https://www.filmweb.pl/film/Debiut-2026-10127603",
+            "genres": [
+              "Komedia"
+            ],
+            "rating": 7.1,
+            "votes": 1069
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/the_debut_2026",
+            "title": "The Debut (2026)",
+            "year": "2026",
+            "directors": [
+              "Jesse Eisenberg"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 161,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.\n\nZdobywczyni Oscara JULIANNE MOORE w porywającej komedii twórcy oscarowego „Prawdziwego bólu” JESSEGO EISENBERGA.\n\nWzruszająca, pełna ciepła komedia o tym, że na nowy początek nigdy nie jest za późno.\n\nMona odkąd pamięta jest panią domu, żoną i matką. Kropka. Na jej własne ambicje, plany i marzenia nigdy nie było miejsca ani czasu. Teraz, gdy dzieci dorosły, a mąż poświęca się karierze, Mona postanawia zaskoczyć wszystkich i zrealizować swoje wielkie marzenie: zagrać w teatrze. Gdy udaje jej się zdobyć rolę w lokalnym teatrze, ekscentryczny reżyser nie ukrywa, że wybrał ją nie ze względu na oszałamiający talent, którego nie posiada, ale dlatego, że była jedyną kandydatką. Mona wpada w szalony wir teatralnego życia, próbując odnaleźć się w tej kolorowej ekipie. Choć wydaje się, że pasuje tu jak pięść do nosa, to wkrótce zacznie traktować teatralną trupę jak własną rodzinę. Ale jak wiadomo z rodziną najlepiej wychodzi się na zdjęciach….",
+        "poster": "media/posters/db574d6a80581a9e05d4.webp"
       },
       {
         "hour": "20:30",
@@ -437,7 +606,7 @@
             "id": "tt14849194",
             "url": "https://www.imdb.com/title/tt14849194/",
             "rating": 7.9,
-            "votes": 278913
+            "votes": 279037
           },
           "filmweb": {
             "id": "10032689",
@@ -448,7 +617,7 @@
               "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 69583
+            "votes": 69608
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -484,7 +653,7 @@
         "desc": "<p>Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.</p>\n",
         "hall": "1",
         "movieLink": "https://www.kinomuza.pl/movie/diuna-czesc-trzecia/",
-        "ticketLink": "",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038121#total",
         "prePremier": false,
         "tape35mm": false,
         "ad": false,
@@ -511,8 +680,8 @@
             "genres": [
               "Sci-Fi"
             ],
-            "rating": 7.4,
-            "votes": 472
+            "rating": 7.3,
+            "votes": 1765
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -522,7 +691,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 199,
+            "criticsVotes": 222,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -548,7 +717,7 @@
         "desc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
         "hall": "3",
         "movieLink": "https://www.kinomuza.pl/movie/wiklinowy-maz/",
-        "ticketLink": "",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038141#total",
         "prePremier": false,
         "tape35mm": false,
         "ad": false,
@@ -568,7 +737,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 18819
+            "votes": 19050
           },
           "filmweb": {
             "id": "10108008",
@@ -578,7 +747,7 @@
               "Komedia rom."
             ],
             "rating": 6.8,
-            "votes": 1750
+            "votes": 1811
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -594,7 +763,7 @@
             "audienceVotes": null
           }
         },
-        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór. W tej wyjątkowej romantycznej opowieści, w której humor spotyka się z magią, a nieoczekiwane uczucie staje się siłą zdolną zmienić cały świat, spotkali się zdobywczyni Oscara za film „Faworyta” Olivia Colman oraz gwiazdy hitowych seriali: Alexander Skarsgård – „Sukcesja”, Peter Dinklage – „Gra o tron” i Elizabeth Debicki – „The Crown”.  Film twórczego duetu Alex Huston Fischer i Eleanor Wilson, oparty na kultowym opowiadaniu Ursuli Wills-Jones, zachwycił publiczność festiwalu w Sundance i oczarował krytyków (94% pozytywnych recenzji w serwisie Rotten Tomatoes).\n\nW niewielkiej nadmorskiej osadzie żyje samotna kobieta (Olivia Coleman), od lat wyśmiewana przez mieszkańców z powodu braku męża. Zmęczona ciągłymi docinkami, pewnego dnia postanawia zrobić wszystkim na przekór i zamawia u lokalnego koszykarza (Peter Dinklage) męża wyplecionego z wikliny. Ku zdumieniu całej społeczności wiklinowy mężczyzna (Aleksander Skarsgård) ożywa i okazuje się kimś znacznie bardziej niezwykłym, niż ktokolwiek mógł przypuszczać. Jego niezwykły urok wywołują wśród mieszkańców falę zazdrości, fascynacji i zamieszania, która zaczyna zagrażać skostniałemu porządkowi. Wkrótce bohaterka odkrywa, że największe cuda zdarzają się wtedy, gdy przestajemy przejmować się tym, czego oczekują od nas inni.",
         "poster": "media/posters/5952d45dfdddb0d1c992.webp"
       }
     ]

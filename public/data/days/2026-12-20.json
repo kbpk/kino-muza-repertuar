@@ -1,14 +1,134 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-20",
-  "updatedAt": "2026-12-16T04:45:29.420Z",
+  "updatedAt": "2026-12-16T20:00:40.989Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
     "id": "04",
     "date": "20.12",
-    "now": "2026-12-16 05:43:55",
+    "now": "2026-12-16 20:54:44",
     "info": [],
     "repertoire": [
+      {
+        "hour": "12:00",
+        "datetime": "2026-12-20 12:00:00",
+        "title": "Pikkuli i Świąteczny Renifer",
+        "originalTitle": "Pikkuli and Starlight Reindeer",
+        "director": "Metsämarja Aittokoski",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "80",
+        "countries": "Finlandia",
+        "shortDesc": "<p>Kiedy Boże Narodzenie zostaje odwołane, rezolutny ptaszek Pikkuli wyrusza z przyjaciółmi na zimową przygodę, aby odnaleźć Świątecznego Renifera i przywrócić magię świąt.</p>\n",
+        "lang": "",
+        "subtitlesLang": "",
+        "age": "4",
+        "credits": "reż. Metsämarja Aittokoski <br>Finlandia <br>2026,80’",
+        "desc": "<p>Kiedy Boże Narodzenie zostaje odwołane, rezolutny ptaszek Pikkuli wyrusza z przyjaciółmi na zimową przygodę, aby odnaleźć Świątecznego Renifera i przywrócić magię świąt.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/pikkuli-i-swiateczny-renifer/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038111#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Pikkuli i Świąteczny Renifer",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/pikk-800x450.jpg",
+        "dubbing": true,
+        "cycle": "dzieciaki, do kina!",
+        "description": "Kiedy Boże Narodzenie zostaje odwołane, rezolutny ptaszek Pikkuli wyrusza z przyjaciółmi na zimową przygodę, aby odnaleźć Świątecznego Renifera i przywrócić magię świąt.",
+        "shortDescription": "Kiedy Boże Narodzenie zostaje odwołane, rezolutny ptaszek Pikkuli wyrusza z przyjaciółmi na zimową przygodę, aby odnaleźć Świątecznego Renifera i przywrócić magię świąt.",
+        "genres": [
+          "Animacja",
+          "Świąteczny",
+          "Familijny"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt48314447",
+            "url": "https://www.imdb.com/title/tt48314447/",
+            "rating": 6.6,
+            "votes": 21
+          },
+          "filmweb": {
+            "id": "10133435",
+            "url": "https://www.filmweb.pl/film/Pikkuli+i+%C5%9Awi%C4%85teczny+Renifer-2026-10133435",
+            "genres": [
+              "Animacja",
+              "Świąteczny",
+              "Familijny"
+            ],
+            "rating": 6.2,
+            "votes": 49
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "Kiedy Boże Narodzenie zostaje odwołane, rezolutny ptaszek Pikkuli wyrusza z przyjaciółmi na zimową przygodę, aby odnaleźć Świątecznego Renifera i przywrócić magię świąt. Podróż przez lodowe krajobrazy będzie długa i trudna, jednak nasi sympatyczni bohaterowie nie dadzą za wygraną!\n\nWyobraźcie sobie cichy, ośnieżony las z lśniącymi płatkami śniegu spadającymi ze srebrzystego nieba. To właśnie w tym magicznym krajobrazie rozgrywa się przygoda małego ptaszka o imieniu Pikkuli. Razem ze swoimi przyjaciółmi podejmuje się wyjątkowej misji – trzeba uratować Boże Narodzenie! Jak to zrobić? Recepta jest prosta: odnaleźć Świątecznego Renifera, którego pojawienie się zapowiada Gwiazdkę! Legendy głoszą, że mieszka hen daleko na Północy. Czy bohaterowie zdołają tam dotrzeć i wrócić na czas do domu? Wyruszcie na zimową wyprawę z Pikkuli i jego przyjaciółmi!\n\n„Pikkuli i Świąteczny Renifer” to ekscytująca przygoda pełna świątecznego ciepła. Ta piękna animacja dla całej rodziny pokazuje, że dzięki współpracy, odwadze i empatii jesteśmy w stanie dokonać niemożliwego.",
+        "poster": "media/posters/a9625571c7dade51a43e.webp"
+      },
+      {
+        "hour": "12:15",
+        "datetime": "2026-12-20 12:15:00",
+        "title": "Asteriks i Obeliks: Królestwo Nubii",
+        "originalTitle": "",
+        "director": "Alexandre Heboyan",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "86",
+        "countries": "Francja",
+        "shortDesc": "<p>Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata.</p>\n",
+        "lang": "",
+        "subtitlesLang": "",
+        "age": "9",
+        "credits": "reż. Alexandre Heboyan <br>Francja <br>2026,86’",
+        "desc": "<p>Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/asteriks-i-obeliks-krolestwo-nubii/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038086#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Asteriks i Obeliks: Królestwo Nubii",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/obelix-3-800x450.jpg",
+        "dubbing": true,
+        "cycle": "dzieciaki, do kina!",
+        "description": "Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata.",
+        "shortDescription": "Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata.",
+        "genres": [
+          "Animacja",
+          "Familijny",
+          "Komedia",
+          "Przygodowy"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt32243339",
+            "url": "https://www.imdb.com/title/tt32243339/",
+            "rating": 6.5,
+            "votes": 368
+          },
+          "filmweb": {
+            "id": "10053410",
+            "url": "https://www.filmweb.pl/film/Asteriks+i+Obeliks%3A+Kr%C3%B3lestwo+Nubii-2026-10053410",
+            "genres": [
+              "Animacja",
+              "Familijny",
+              "Komedia",
+              "Przygodowy"
+            ],
+            "rating": 6.6,
+            "votes": 562
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata. Nowa animowana komedia wyprodukowana przez Philippe Bony’ego („Asteriks i Obeliks. Tajemnica magicznego wywaru”, „Asteriks i Obeliks: Osiedle Bogów”) i wyreżyserowana przez Alexandre’a Heboyana – twórcę „Munio: Strażnika Księżyca”, który doświadczenie w kinowej animacji zdobywał pracując także przy hitach: „Kung Fu Panda” oraz „Potwory kontra Obcy”.\n\nNa terenach zajmowanych przez Rzymian ostała się jedna waleczna wioska – to Galowie. Sekretem ich oporu jest magiczny wywar przygotowywany przez Panoramiksa. Pewnego dnia przypadkowo do kociołka z cennym napojem wlewa się eliksir młodości, a Galowie przemieniają się w nieszkodliwe dzieci. Aby uratować swoją wioskę, teraz narażoną bardziej niż kiedykolwiek na ataki Rzymian, Asteriks i Obeliks wyruszają w długą i szaloną podróż do odległego królestwa Nubii w poszukiwaniu cennego nasiona baobabu, niezbędnego do przygotowania antidotum.",
+        "poster": "media/posters/8bd8405180bc6658c4e3.webp"
+      },
       {
         "hour": "12:45",
         "datetime": "2026-12-20 12:45:00",
@@ -46,7 +166,7 @@
             "id": "tt45368240",
             "url": "https://www.imdb.com/title/tt45368240/",
             "rating": 8.6,
-            "votes": 90388
+            "votes": 91606
           },
           "filmweb": {
             "id": "10133825",
@@ -55,7 +175,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 33330
+            "votes": 33490
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -66,7 +186,7 @@
               "Lance Oppenheim"
             ],
             "criticsRating": null,
-            "criticsVotes": 291,
+            "criticsVotes": 292,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -92,7 +212,7 @@
         "desc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
         "hall": "1",
         "movieLink": "https://www.kinomuza.pl/movie/wiklinowy-maz/",
-        "ticketLink": "",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038112#total",
         "prePremier": false,
         "tape35mm": false,
         "ad": false,
@@ -112,7 +232,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 18819
+            "votes": 19050
           },
           "filmweb": {
             "id": "10108008",
@@ -122,7 +242,7 @@
               "Komedia rom."
             ],
             "rating": 6.8,
-            "votes": 1750
+            "votes": 1811
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -138,8 +258,63 @@
             "audienceVotes": null
           }
         },
-        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór. W tej wyjątkowej romantycznej opowieści, w której humor spotyka się z magią, a nieoczekiwane uczucie staje się siłą zdolną zmienić cały świat, spotkali się zdobywczyni Oscara za film „Faworyta” Olivia Colman oraz gwiazdy hitowych seriali: Alexander Skarsgård – „Sukcesja”, Peter Dinklage – „Gra o tron” i Elizabeth Debicki – „The Crown”.  Film twórczego duetu Alex Huston Fischer i Eleanor Wilson, oparty na kultowym opowiadaniu Ursuli Wills-Jones, zachwycił publiczność festiwalu w Sundance i oczarował krytyków (94% pozytywnych recenzji w serwisie Rotten Tomatoes).\n\nW niewielkiej nadmorskiej osadzie żyje samotna kobieta (Olivia Coleman), od lat wyśmiewana przez mieszkańców z powodu braku męża. Zmęczona ciągłymi docinkami, pewnego dnia postanawia zrobić wszystkim na przekór i zamawia u lokalnego koszykarza (Peter Dinklage) męża wyplecionego z wikliny. Ku zdumieniu całej społeczności wiklinowy mężczyzna (Aleksander Skarsgård) ożywa i okazuje się kimś znacznie bardziej niezwykłym, niż ktokolwiek mógł przypuszczać. Jego niezwykły urok wywołują wśród mieszkańców falę zazdrości, fascynacji i zamieszania, która zaczyna zagrażać skostniałemu porządkowi. Wkrótce bohaterka odkrywa, że największe cuda zdarzają się wtedy, gdy przestajemy przejmować się tym, czego oczekują od nas inni.",
         "poster": "media/posters/5952d45dfdddb0d1c992.webp"
+      },
+      {
+        "hour": "13:45",
+        "datetime": "2026-12-20 13:45:00",
+        "title": "Violetta Villas",
+        "originalTitle": "",
+        "director": "Karolina Bielawska",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "126",
+        "countries": "Polska",
+        "shortDesc": "<p>Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.</p>\n",
+        "lang": "pl",
+        "subtitlesLang": "",
+        "age": "16",
+        "credits": "reż. Karolina Bielawska <br>Polska <br>2026,126’",
+        "desc": "<p>Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/violetta-villas/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038087#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Violetta Villas",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/violeta-2-800x450.jpg",
+        "description": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.",
+        "shortDescription": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.",
+        "genres": [
+          "Dramat",
+          "Biograficzny"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt21151342",
+            "url": "https://www.imdb.com/title/tt21151342/",
+            "rating": 6.2,
+            "votes": 106
+          },
+          "filmweb": {
+            "id": "10015384",
+            "url": "https://www.filmweb.pl/film/Violetta+Villas-2026-10015384",
+            "genres": [
+              "Dramat",
+              "Biograficzny"
+            ],
+            "rating": 6,
+            "votes": 3332
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy. Za reżyserię odpowiada Karolina Bielawska – autorka nagradzanego dokumentu „Mów mi Marianna”, uhonorowanego m.in. Złotym Rogiem na Krakowskim Festiwalu Filmowym oraz wyróżnieniami w Locarno, Lizbonie i Sankt Petersburgu. Reżyserka została również nominowana również do Paszportu „Polityki”. Jest ona też współautorką scenariusza, który stworzyła wspólnie z Małgorzatą Gospodarek. Za charakteryzację Sandry Drzymalskiej odpowiada zespół nominowany do tegorocznych Oscarów za Najlepszą Charakteryzację w filmie „Brzydka siostra” – Anne Cathrine Sauerberg i Thomas Foldberg.",
+        "poster": "media/posters/82f380ac9eac61607781.webp"
       },
       {
         "hour": "15:30",
@@ -159,7 +334,7 @@
         "desc": "<p>Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.</p>\n",
         "hall": "1",
         "movieLink": "https://www.kinomuza.pl/movie/diuna-czesc-trzecia/",
-        "ticketLink": "",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038113#total",
         "prePremier": false,
         "tape35mm": false,
         "ad": false,
@@ -186,8 +361,8 @@
             "genres": [
               "Sci-Fi"
             ],
-            "rating": 7.4,
-            "votes": 472
+            "rating": 7.3,
+            "votes": 1765
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -197,7 +372,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 199,
+            "criticsVotes": 222,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -242,7 +417,7 @@
             "id": "tt39571626",
             "url": "https://www.imdb.com/title/tt39571626/",
             "rating": 6.5,
-            "votes": 609
+            "votes": 614
           },
           "filmweb": {
             "id": "10120908",
@@ -251,7 +426,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 501
+            "votes": 508
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",
@@ -287,7 +462,7 @@
         "desc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
         "hall": "2",
         "movieLink": "https://www.kinomuza.pl/movie/wiklinowy-maz/",
-        "ticketLink": "",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038088#total",
         "prePremier": false,
         "tape35mm": false,
         "ad": false,
@@ -307,7 +482,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 18819
+            "votes": 19050
           },
           "filmweb": {
             "id": "10108008",
@@ -317,7 +492,7 @@
               "Komedia rom."
             ],
             "rating": 6.8,
-            "votes": 1750
+            "votes": 1811
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -333,7 +508,7 @@
             "audienceVotes": null
           }
         },
-        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór. W tej wyjątkowej romantycznej opowieści, w której humor spotyka się z magią, a nieoczekiwane uczucie staje się siłą zdolną zmienić cały świat, spotkali się zdobywczyni Oscara za film „Faworyta” Olivia Colman oraz gwiazdy hitowych seriali: Alexander Skarsgård – „Sukcesja”, Peter Dinklage – „Gra o tron” i Elizabeth Debicki – „The Crown”.  Film twórczego duetu Alex Huston Fischer i Eleanor Wilson, oparty na kultowym opowiadaniu Ursuli Wills-Jones, zachwycił publiczność festiwalu w Sundance i oczarował krytyków (94% pozytywnych recenzji w serwisie Rotten Tomatoes).\n\nW niewielkiej nadmorskiej osadzie żyje samotna kobieta (Olivia Coleman), od lat wyśmiewana przez mieszkańców z powodu braku męża. Zmęczona ciągłymi docinkami, pewnego dnia postanawia zrobić wszystkim na przekór i zamawia u lokalnego koszykarza (Peter Dinklage) męża wyplecionego z wikliny. Ku zdumieniu całej społeczności wiklinowy mężczyzna (Aleksander Skarsgård) ożywa i okazuje się kimś znacznie bardziej niezwykłym, niż ktokolwiek mógł przypuszczać. Jego niezwykły urok wywołują wśród mieszkańców falę zazdrości, fascynacji i zamieszania, która zaczyna zagrażać skostniałemu porządkowi. Wkrótce bohaterka odkrywa, że największe cuda zdarzają się wtedy, gdy przestajemy przejmować się tym, czego oczekują od nas inni.",
         "poster": "media/posters/5952d45dfdddb0d1c992.webp"
       },
       {
@@ -354,7 +529,7 @@
         "desc": "<p>To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.</p>\n",
         "hall": "3",
         "movieLink": "https://www.kinomuza.pl/movie/dziki-kon-dziewiec/",
-        "ticketLink": "",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038132#total",
         "prePremier": false,
         "tape35mm": false,
         "ad": false,
@@ -374,7 +549,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 36161
+            "votes": 36425
           },
           "filmweb": {
             "id": "10075493",
@@ -384,7 +559,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 9103
+            "votes": 9180
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -441,7 +616,7 @@
             "id": "tt14849194",
             "url": "https://www.imdb.com/title/tt14849194/",
             "rating": 7.9,
-            "votes": 278913
+            "votes": 279037
           },
           "filmweb": {
             "id": "10032689",
@@ -452,7 +627,7 @@
               "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 69583
+            "votes": 69608
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -488,7 +663,7 @@
         "desc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
         "hall": "1",
         "movieLink": "https://www.kinomuza.pl/movie/wiklinowy-maz/",
-        "ticketLink": "",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038114#total",
         "prePremier": false,
         "tape35mm": false,
         "ad": false,
@@ -508,7 +683,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 18819
+            "votes": 19050
           },
           "filmweb": {
             "id": "10108008",
@@ -518,7 +693,7 @@
               "Komedia rom."
             ],
             "rating": 6.8,
-            "votes": 1750
+            "votes": 1811
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -534,7 +709,7 @@
             "audienceVotes": null
           }
         },
-        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór. W tej wyjątkowej romantycznej opowieści, w której humor spotyka się z magią, a nieoczekiwane uczucie staje się siłą zdolną zmienić cały świat, spotkali się zdobywczyni Oscara za film „Faworyta” Olivia Colman oraz gwiazdy hitowych seriali: Alexander Skarsgård – „Sukcesja”, Peter Dinklage – „Gra o tron” i Elizabeth Debicki – „The Crown”.  Film twórczego duetu Alex Huston Fischer i Eleanor Wilson, oparty na kultowym opowiadaniu Ursuli Wills-Jones, zachwycił publiczność festiwalu w Sundance i oczarował krytyków (94% pozytywnych recenzji w serwisie Rotten Tomatoes).\n\nW niewielkiej nadmorskiej osadzie żyje samotna kobieta (Olivia Coleman), od lat wyśmiewana przez mieszkańców z powodu braku męża. Zmęczona ciągłymi docinkami, pewnego dnia postanawia zrobić wszystkim na przekór i zamawia u lokalnego koszykarza (Peter Dinklage) męża wyplecionego z wikliny. Ku zdumieniu całej społeczności wiklinowy mężczyzna (Aleksander Skarsgård) ożywa i okazuje się kimś znacznie bardziej niezwykłym, niż ktokolwiek mógł przypuszczać. Jego niezwykły urok wywołują wśród mieszkańców falę zazdrości, fascynacji i zamieszania, która zaczyna zagrażać skostniałemu porządkowi. Wkrótce bohaterka odkrywa, że największe cuda zdarzają się wtedy, gdy przestajemy przejmować się tym, czego oczekują od nas inni.",
         "poster": "media/posters/5952d45dfdddb0d1c992.webp"
       },
       {
@@ -574,7 +749,7 @@
             "id": "tt31434030",
             "url": "https://www.imdb.com/title/tt31434030/",
             "rating": 6.2,
-            "votes": 50176
+            "votes": 50205
           },
           "filmweb": {
             "id": "10069663",
@@ -583,7 +758,7 @@
               "Komedia"
             ],
             "rating": 5.7,
-            "votes": 269
+            "votes": 271
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dracula_2025",
@@ -619,7 +794,7 @@
         "desc": "<p>Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.</p>\n",
         "hall": "1",
         "movieLink": "https://www.kinomuza.pl/movie/diuna-czesc-trzecia/",
-        "ticketLink": "",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038115#total",
         "prePremier": false,
         "tape35mm": false,
         "ad": false,
@@ -646,8 +821,8 @@
             "genres": [
               "Sci-Fi"
             ],
-            "rating": 7.4,
-            "votes": 472
+            "rating": 7.3,
+            "votes": 1765
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -657,13 +832,63 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 199,
+            "criticsVotes": 222,
             "audienceRating": null,
             "audienceVotes": null
           }
         },
         "longDescription": "Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji. Wracają dawni sojusznicy, pojawiają się nowe, potworne zagrożenia, a za każdym rogiem czai się zdrada. Paul, nawiedzany wizjami upadku Imperium i powrotu dawnej ukochanej, zostaje wciągnięty we wszechogarniający spisek z Chani w roli głównej. Kiedy bunt się nasila, a wrogowie nadciągają, Paul musi zmierzyć się z prawdziwą ceną władzy i losu tych, których kocha najbardziej.",
         "poster": "media/posters/a988a2376c690ba4e2c2.webp"
+      },
+      {
+        "hour": "20:45",
+        "datetime": "2026-12-20 20:45:00",
+        "title": "Holiday",
+        "originalTitle": "Holiday",
+        "director": "Nancy Meyers",
+        "year": "2006",
+        "premiereDate": "",
+        "duration": "136",
+        "countries": "Polska",
+        "shortDesc": "<p>Dwie nieznające się kobiety, aby uciec od problemów, postanawiają na święta zamienić się domami. Iris przeprowadza się do słonecznego Los Angeles, a Amanda wyjeżdża na zaśnieżoną angielską wieś.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż.  Nancy Meyers <br>Polska <br>2006,136’",
+        "desc": "<p>Dwie nieznające się kobiety, aby uciec od problemów, postanawiają na święta zamienić się domami. Iris przeprowadza się do słonecznego Los Angeles, a Amanda wyjeżdża na zaśnieżoną angielską wieś.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/holiday/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1038090#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Holiday",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/524b55ba-ffb9-4413-a96a-a763143815b3-800x450.jpg",
+        "description": "Dwie nieznające się kobiety, aby uciec od problemów, postanawiają na święta zamienić się domami. Iris przeprowadza się do słonecznego Los Angeles, a Amanda wyjeżdża na zaśnieżoną angielską wieś.",
+        "shortDescription": "Dwie nieznające się kobiety, aby uciec od problemów, postanawiają na święta zamienić się domami. Iris przeprowadza się do słonecznego Los Angeles, a Amanda wyjeżdża na zaśnieżoną angielską wieś.",
+        "genres": [
+          "Komedia rom.",
+          "Świąteczny"
+        ],
+        "external": {
+          "imdb": null,
+          "filmweb": {
+            "id": "261979",
+            "url": "https://www.filmweb.pl/film/Holiday-2006-261979",
+            "genres": [
+              "Komedia rom.",
+              "Świąteczny"
+            ],
+            "rating": 7.2,
+            "votes": 215241
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "Amanda Woods (Cameron Diaz), właścicielka dobrze prosperującej agencji reklamowej przygotowującej zwiastuny filmowe, mieszka w Południowej Kalifornii. Iris Simpkins (Kate Winslet) pisze do popularnej kolumny ślubnej dla londyńskiego Daily Telegraph i mieszka w uroczym domu na angielskiej wsi.\n\nChociaż Iris i Amanda mieszkają w odległości 4 000 kilometrów, znajdują się dokładnie w tym samym miejscu w życiu. Tuż przed Bożym Narodzeniem, Iris i Amanda decydują się na odpocząć od łamiących ich serca mężczyzn (w tych rolach Edward Burns i Rufus Sewell) — i żadna z nich nie ma nastroju na wysłuchiwanie nostalgicznych świątecznych melodii.\n\nAmanda, mając zamiar wyjechać z miasta na święta, loguje się na stronie internetowej, która specjalizuje się w zamianie domów i okazuje się, że angielski domek Iris może być idealnym antidotum na jej kłopoty. Powodowane impulsem, Amanda i Iris decydują się na wyprawę za ocean i spędzenie w swoich domach dwóch świątecznych tygodni.\n\nIris ląduje w Los Angeles wyjątkowo pięknego dnia i wkrótce po przyjeździe do domu Amandy w Brentwood, zaprzyjaźnia się z Arthurem (Eli Wallach), znanym scenarzystą Złotej Ery Hollywood oraz Milesem (Jack Black), kompozytorem muzyki filmowej pracującym z byłym narzeczonym Amandy.\n\nW Anglii, kiedy Amanda właśnie rozgaszcza się w przytulnej, pokrytej śniegiem Rose Hill Cottage, do drzwi domku puka przystojny brat Iris, Graham (Jude Law).\n\nPodczas niespodziewanego obrotu wydarzeń, obie kobiety odkrywają, że najlepsze podróże to te, podczas których zostawiamy za sobą swój życiowy bagaż.",
+        "poster": "media/posters/011d0d67fb93d224eaef.webp"
       }
     ]
   }

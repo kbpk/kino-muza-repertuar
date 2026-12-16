@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-17",
-  "updatedAt": "2026-12-16T04:45:29.420Z",
+  "updatedAt": "2026-12-16T20:00:40.989Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
     "id": "32",
     "date": "17.01",
-    "now": "2026-12-16 05:44:40",
+    "now": "2026-12-16 20:57:28",
     "info": [],
     "repertoire": [
       {
@@ -46,11 +46,11 @@
             "id": "tt39213126",
             "url": "https://www.imdb.com/title/tt39213126/",
             "rating": 7.3,
-            "votes": 565
+            "votes": 566
           },
           "filmweb": {
             "id": "10116808",
-            "url": "https://www.filmweb.pl/film/Staatsschutz-2026-10116808",
+            "url": "https://www.filmweb.pl/film/Pod+ochron%C4%85+pa%C5%84stwa-2026-10116808",
             "genres": [
               "Dramat"
             ],

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-19",
+  "updatedAt": "2026-12-16T04:45:29.420Z",
+  "source": "https://www.kinomuza.pl/repertoire/day/",
+  "day": {
+    "id": "34",
+    "date": "19.01",
+    "now": "2026-12-16 05:44:52",
+    "info": [],
+    "repertoire": [
+      {
+        "hour": "18:00",
+        "datetime": "2027-01-19 18:00:00",
+        "title": "Agnes i Amir",
+        "originalTitle": "Agnes und Amir",
+        "director": "Helena Hufnagel",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "108",
+        "countries": "Niemcy",
+        "shortDesc": "<p><span style=\"font-weight: 400;\">Oparta na faktach, pokrzepiająca serce historia: przyjaźń nie zna granic (wiekowych)! </span></p>\n",
+        "lang": "de",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Helena Hufnagel <br>Niemcy <br>2026,108’",
+        "desc": "<p><span style=\"font-weight: 400;\">Oparta na faktach, pokrzepiająca serce historia: przyjaźń nie zna granic (wiekowych)! </span></p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/agnes-i-amir/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1036948#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Agnes i Amir",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/Agnes-Amir_1-©-NORDPOLARIS-AnneWilk-800x450.jpg",
+        "description": "Oparta na faktach, pokrzepiająca serce historia: przyjaźń nie zna granic (wiekowych)!",
+        "shortDescription": "Oparta na faktach, pokrzepiająca serce historia: przyjaźń nie zna granic (wiekowych)!",
+        "genres": [
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt43598591",
+            "url": "https://www.imdb.com/title/tt43598591/",
+            "rating": 7.7,
+            "votes": 297
+          },
+          "filmweb": {
+            "id": "10137233",
+            "url": "https://www.filmweb.pl/film/Agnes+i+Amir-2026-10137233",
+            "genres": [
+              "Komedia"
+            ],
+            "rating": 7.4,
+            "votes": 5
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "Oparta na faktach, pokrzepiająca serce historia: przyjaźń nie zna granic (wiekowych)! \n\nCo łączy 31-letniego homoseksualnego uchodźcę i 101-letnią berlińską nestorkę? Odpowiedź brzmi: wspólne mieszkanie. Agnes potrzebuje Amira jako współlokatora, aby uniknąć przeprowadzki do domu spokojnej starości. \n\nTo, co początkowo jest jedynie pełnym sceptycyzmu układem z rozsądku, z czasem przeradza się w coś więcej, a oboje bohaterowie odnajdują oparcie, odwagę i nowe perspektywy na życie.",
+        "poster": "media/posters/a977f7c58310f277a310.webp"
+      }
+    ]
+  }
+}

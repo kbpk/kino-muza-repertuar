@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-16",
+  "updatedAt": "2026-12-16T04:45:29.420Z",
+  "source": "https://www.kinomuza.pl/repertoire/day/",
+  "day": {
+    "id": "31",
+    "date": "16.01",
+    "now": "2026-12-16 05:44:40",
+    "info": [],
+    "repertoire": [
+      {
+        "hour": "19:00",
+        "datetime": "2027-01-16 19:00:00",
+        "title": "Trzy kumpele",
+        "originalTitle": "Drei Kameradinnen",
+        "director": "Milena Aboyan",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "93",
+        "countries": "Niemcy",
+        "shortDesc": "<p><span style=\"font-weight: 400;\">W adaptacji powieści Shidy Bazyar reżyserka splata dramat trzech przyjaciółek z opowieścią o rasizmie, wykluczeniu i prawie do opowiedzenia własnej historii.</span></p>\n",
+        "lang": "de",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Milena Aboyan <br>Niemcy <br>2026,93’",
+        "desc": "<p><span style=\"font-weight: 400;\">W adaptacji powieści Shidy Bazyar reżyserka splata dramat trzech przyjaciółek z opowieścią o rasizmie, wykluczeniu i prawie do opowiedzenia własnej historii.</span></p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/trzy-kumpele/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1036945#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Trzy kumpele",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/01_DreiKameradinnen_BLayla_MRagaaSabit_BRay_c_SusanneBernhard_diefilmgmbhWest-800x450.jpg",
+        "description": "W adaptacji powieści Shidy Bazyar reżyserka splata dramat trzech przyjaciółek z opowieścią o rasizmie, wykluczeniu i prawie do opowiedzenia własnej historii.",
+        "shortDescription": "W adaptacji powieści Shidy Bazyar reżyserka splata dramat trzech przyjaciółek z opowieścią o rasizmie, wykluczeniu i prawie do opowiedzenia własnej historii.",
+        "genres": [],
+        "external": {
+          "imdb": {
+            "id": "tt43548654",
+            "url": "https://www.imdb.com/title/tt43548654/",
+            "rating": 6.3,
+            "votes": 33
+          },
+          "filmweb": null,
+          "rottenTomatoes": null
+        },
+        "longDescription": "Kasih, Saya i Hani przyjaźnią się od dzieciństwa. Po latach wracają na dawne osiedle, by świętować ślub wspólnej znajomej. Tej samej nocy w pobliskim budynku wybucha pożar, w którym giną ludzie. Gdy Saya zostaje zatrzymana jako główna podejrzana, Kasih próbuje jej pomóc. W rozmowach z reporterką telewizyjną wraca do wspólnej przeszłości i odkrywa, jak różnie można opowiedzieć tę samą historię.\n\nW adaptacji powieści Shidy Bazyar reżyserka splata dramat trzech przyjaciółek z opowieścią o rasizmie, wykluczeniu i prawie do opowiedzenia własnej historii.",
+        "poster": "media/posters/b0a0fc441edb980c7f37.webp"
+      }
+    ]
+  }
+}

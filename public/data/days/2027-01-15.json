@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-15",
+  "updatedAt": "2026-12-16T04:45:29.420Z",
+  "source": "https://www.kinomuza.pl/repertoire/day/",
+  "day": {
+    "id": "30",
+    "date": "15.01",
+    "now": "2026-12-16 05:44:40",
+    "info": [],
+    "repertoire": [
+      {
+        "hour": "18:00",
+        "datetime": "2027-01-15 18:00:00",
+        "title": "Dom. Historia przemijania",
+        "originalTitle": "Heimsuchung",
+        "director": "Volker Schlöndorff",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "118",
+        "countries": "Niemcy",
+        "shortDesc": "<p><span style=\"font-weight: 400;\">W latach trzydziestych pod Berlinem architekt buduje dla siebie i żony letni dom nad jeziorem. Na sąsiedniej działce wypoczywa rodzina żydowskiego fabrykanta, która po dojściu nazistów do władzy zostaje zmuszona do sprzedaży swojej ziemi. </span></p>\n",
+        "lang": "de",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Volker Schlöndorff <br>Niemcy <br>2026,118’",
+        "desc": "<p><span style=\"font-weight: 400;\">W latach trzydziestych pod Berlinem architekt buduje dla siebie i żony letni dom nad jeziorem. Na sąsiedniej działce wypoczywa rodzina żydowskiego fabrykanta, która po dojściu nazistów do władzy zostaje zmuszona do sprzedaży swojej ziemi. </span></p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/dom-historia-przemijania/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1036944#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Dom. Historia przemijania",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/Heimsuchung-Eine-Jahrhundertgeschichte-Stills-Press-Photos-German-2658x1772-HEIMSUCHUNG-009-jpg-800x450.jpg",
+        "description": "W latach trzydziestych pod Berlinem architekt buduje dla siebie i żony letni dom nad jeziorem. Na sąsiedniej działce wypoczywa rodzina żydowskiego fabrykanta, która po dojściu nazistów do władzy zostaje zmuszona do sprzedaży swojej ziemi.",
+        "shortDescription": "W latach trzydziestych pod Berlinem architekt buduje dla siebie i żony letni dom nad jeziorem. Na sąsiedniej działce wypoczywa rodzina żydowskiego fabrykanta, która po dojściu nazistów do władzy zostaje zmuszona do sprzedaży swojej ziemi.",
+        "genres": [
+          "Dramat",
+          "Historyczny"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt38805050",
+            "url": "https://www.imdb.com/title/tt38805050/",
+            "rating": 6.6,
+            "votes": 450
+          },
+          "filmweb": {
+            "id": "10120979",
+            "url": "https://www.filmweb.pl/film/Heimsuchung+%E2%80%93+Eine+Jahrhundertgeschichte-2026-10120979",
+            "genres": [
+              "Dramat",
+              "Historyczny"
+            ],
+            "rating": 5.7,
+            "votes": 18
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "W latach trzydziestych pod Berlinem architekt buduje dla siebie i żony letni dom nad jeziorem. Na sąsiedniej działce wypoczywa rodzina żydowskiego fabrykanta, która po dojściu nazistów do władzy zostaje zmuszona do sprzedaży swojej ziemi. Przez kolejne dekady jedni mieszkańcy wyjeżdżają, inni próbują się tu zadomowić. Wojna, powstanie NRD i zjednoczenie Niemiec za każdym razem zmieniają odpowiedź na pytanie, do kogo należy to miejsce.\n\nW Heimsuchung – Eine Jahrhundertgeschichte , adaptacji powieści Jenny Erpenbeck (w Polsce wydana pod tytułem “Klucz do grodu”), Volker Schlöndorff opowiada historię XX-wiecznych Niemiec poprzez losy ludzi związanych z jednym domem. Z ich historii wyłania się opowieść o przywiązaniu do miejsca i o tym, co pozostaje po tych, którzy musieli je opuścić.",
+        "poster": "media/posters/2479f565735779764430.webp"
+      }
+    ]
+  }
+}

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-17",
-  "updatedAt": "2026-12-15T07:35:05.643Z",
+  "updatedAt": "2026-12-16T04:45:29.420Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "02",
+    "id": "01",
     "date": "17.12",
-    "now": "2026-12-15 08:34:33",
+    "now": "2026-12-16 05:43:55",
     "info": [],
     "repertoire": [
       {
@@ -58,7 +58,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 9013
+            "votes": 9103
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -107,8 +107,8 @@
         "description": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.",
         "shortDescription": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.",
         "genres": [
-          "Biograficzny",
-          "Dramat"
+          "Dramat",
+          "Biograficzny"
         ],
         "external": {
           "imdb": {
@@ -121,11 +121,11 @@
             "id": "10015384",
             "url": "https://www.filmweb.pl/film/Violetta+Villas-2026-10015384",
             "genres": [
-              "Biograficzny",
-              "Dramat"
+              "Dramat",
+              "Biograficzny"
             ],
             "rating": 6,
-            "votes": 3205
+            "votes": 3262
           },
           "rottenTomatoes": null
         },
@@ -234,8 +234,8 @@
               "Dramat",
               "Muzyczny"
             ],
-            "rating": 6.5,
-            "votes": 1607
+            "rating": 6.6,
+            "votes": 1678
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -302,7 +302,7 @@
               "Komedia rom."
             ],
             "rating": 6.8,
-            "votes": 1567
+            "votes": 1750
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -367,8 +367,8 @@
             "genres": [
               "Sci-Fi"
             ],
-            "rating": 6,
-            "votes": 2
+            "rating": 7.4,
+            "votes": 472
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -378,7 +378,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 176,
+            "criticsVotes": 199,
             "audienceRating": null,
             "audienceVotes": null
           }

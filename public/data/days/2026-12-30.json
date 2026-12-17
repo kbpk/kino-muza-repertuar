@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "updatedAt": "2026-12-16T20:00:40.989Z",
+  "updatedAt": "2026-12-17T16:31:30.220Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "14",
+    "id": "13",
     "date": "30.12",
-    "now": "2026-12-16 20:56:41",
+    "now": "2026-12-17 17:29:53",
     "info": [],
     "repertoire": [
       {
@@ -60,7 +60,7 @@
               "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 69608
+            "votes": 69645
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",

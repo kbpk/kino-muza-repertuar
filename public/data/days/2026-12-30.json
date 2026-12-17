@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "updatedAt": "2026-12-17T16:31:30.220Z",
+  "updatedAt": "2026-12-17T20:50:10.532Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
     "id": "13",
     "date": "30.12",
-    "now": "2026-12-17 17:29:53",
+    "now": "2026-12-17 21:48:51",
     "info": [],
     "repertoire": [
       {
@@ -49,7 +49,7 @@
             "id": "tt14849194",
             "url": "https://www.imdb.com/title/tt14849194/",
             "rating": 7.9,
-            "votes": 279037
+            "votes": 279136
           },
           "filmweb": {
             "id": "10032689",

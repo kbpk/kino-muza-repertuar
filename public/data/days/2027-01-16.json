@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-16",
-  "updatedAt": "2026-12-17T16:31:30.220Z",
+  "updatedAt": "2026-12-17T20:50:10.532Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
     "id": "30",
     "date": "16.01",
-    "now": "2026-12-17 17:30:35",
+    "now": "2026-12-17 21:49:15",
     "info": [],
     "repertoire": [
       {
@@ -44,7 +44,7 @@
             "id": "tt43548654",
             "url": "https://www.imdb.com/title/tt43548654/",
             "rating": 6.4,
-            "votes": 34
+            "votes": 35
           },
           "filmweb": null,
           "rottenTomatoes": null

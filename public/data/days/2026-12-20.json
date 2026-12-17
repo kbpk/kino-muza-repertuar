@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-20",
-  "updatedAt": "2026-12-17T16:31:30.220Z",
+  "updatedAt": "2026-12-17T20:50:10.532Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
     "id": "03",
     "date": "20.12",
-    "now": "2026-12-17 17:29:19",
+    "now": "2026-12-17 21:46:10",
     "info": [],
     "repertoire": [
       {
@@ -110,7 +110,7 @@
             "id": "tt32243339",
             "url": "https://www.imdb.com/title/tt32243339/",
             "rating": 6.5,
-            "votes": 368
+            "votes": 380
           },
           "filmweb": {
             "id": "10053410",
@@ -166,7 +166,7 @@
             "id": "tt45368240",
             "url": "https://www.imdb.com/title/tt45368240/",
             "rating": 8.6,
-            "votes": 91606
+            "votes": 92765
           },
           "filmweb": {
             "id": "10133825",
@@ -232,7 +232,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 19050
+            "votes": 19246
           },
           "filmweb": {
             "id": "10108008",
@@ -298,8 +298,8 @@
           "imdb": {
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
-            "rating": 6.2,
-            "votes": 106
+            "rating": 5.7,
+            "votes": 107
           },
           "filmweb": {
             "id": "10015384",
@@ -352,8 +352,8 @@
           "imdb": {
             "id": "tt31378509",
             "url": "https://www.imdb.com/title/tt31378509/",
-            "rating": null,
-            "votes": null
+            "rating": 8,
+            "votes": 12164
           },
           "filmweb": {
             "id": "10068059",
@@ -417,7 +417,7 @@
             "id": "tt39571626",
             "url": "https://www.imdb.com/title/tt39571626/",
             "rating": 6.5,
-            "votes": 614
+            "votes": 616
           },
           "filmweb": {
             "id": "10120908",
@@ -482,7 +482,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 19050
+            "votes": 19246
           },
           "filmweb": {
             "id": "10108008",
@@ -549,7 +549,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 36425
+            "votes": 36631
           },
           "filmweb": {
             "id": "10075493",
@@ -616,7 +616,7 @@
             "id": "tt14849194",
             "url": "https://www.imdb.com/title/tt14849194/",
             "rating": 7.9,
-            "votes": 279037
+            "votes": 279136
           },
           "filmweb": {
             "id": "10032689",
@@ -683,7 +683,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 19050
+            "votes": 19246
           },
           "filmweb": {
             "id": "10108008",
@@ -749,7 +749,7 @@
             "id": "tt31434030",
             "url": "https://www.imdb.com/title/tt31434030/",
             "rating": 6.2,
-            "votes": 50205
+            "votes": 50239
           },
           "filmweb": {
             "id": "10069663",
@@ -812,8 +812,8 @@
           "imdb": {
             "id": "tt31378509",
             "url": "https://www.imdb.com/title/tt31378509/",
-            "rating": null,
-            "votes": null
+            "rating": 8,
+            "votes": 12164
           },
           "filmweb": {
             "id": "10068059",

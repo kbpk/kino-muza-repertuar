@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-17",
-  "updatedAt": "2026-12-16T20:00:40.989Z",
+  "updatedAt": "2026-12-17T16:31:30.220Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "01",
+    "id": "00",
     "date": "17.12",
-    "now": "2026-12-16 20:54:43",
+    "now": "2026-12-17 17:29:16",
     "info": [],
     "repertoire": [
       {
@@ -302,7 +302,7 @@
               "Komedia rom."
             ],
             "rating": 6.8,
-            "votes": 1811
+            "votes": 1972
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -367,8 +367,8 @@
             "genres": [
               "Sci-Fi"
             ],
-            "rating": 7.3,
-            "votes": 1765
+            "rating": 7.2,
+            "votes": 3916
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -378,7 +378,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 222,
+            "criticsVotes": 251,
             "audienceRating": null,
             "audienceVotes": null
           }

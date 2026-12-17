@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-21",
-  "updatedAt": "2026-12-16T20:00:40.989Z",
+  "updatedAt": "2026-12-17T16:31:30.220Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "05",
+    "id": "04",
     "date": "21.12",
-    "now": "2026-12-16 20:54:44",
+    "now": "2026-12-17 17:29:35",
     "info": [],
     "repertoire": [
       {
@@ -55,7 +55,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 2489
+            "votes": 2528
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -103,8 +103,8 @@
         "description": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.",
         "shortDescription": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.",
         "genres": [
-          "Dramat",
-          "Biograficzny"
+          "Biograficzny",
+          "Dramat"
         ],
         "external": {
           "imdb": {
@@ -117,11 +117,11 @@
             "id": "10015384",
             "url": "https://www.filmweb.pl/film/Violetta+Villas-2026-10015384",
             "genres": [
-              "Dramat",
-              "Biograficzny"
+              "Biograficzny",
+              "Dramat"
             ],
             "rating": 6,
-            "votes": 3332
+            "votes": 3369
           },
           "rottenTomatoes": null
         },
@@ -173,8 +173,8 @@
             "genres": [
               "Sci-Fi"
             ],
-            "rating": 7.3,
-            "votes": 1765
+            "rating": 7.2,
+            "votes": 3916
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -184,7 +184,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 222,
+            "criticsVotes": 251,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -222,8 +222,8 @@
         "description": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "shortDescription": "Utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po 20 latach spędzonych w trasie.",
         "genres": [
-          "Muzyczny",
-          "Dramat"
+          "Dramat",
+          "Muzyczny"
         ],
         "external": {
           "imdb": {
@@ -236,11 +236,11 @@
             "id": "10091549",
             "url": "https://www.filmweb.pl/film/Behemot!-2026-10091549",
             "genres": [
-              "Muzyczny",
-              "Dramat"
+              "Dramat",
+              "Muzyczny"
             ],
             "rating": 6.5,
-            "votes": 1748
+            "votes": 1801
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -250,7 +250,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 223,
+            "criticsVotes": 225,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -308,7 +308,7 @@
               "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 69608
+            "votes": 69645
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -371,8 +371,8 @@
             "genres": [
               "Sci-Fi"
             ],
-            "rating": 7.3,
-            "votes": 1765
+            "rating": 7.2,
+            "votes": 3916
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -382,7 +382,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 222,
+            "criticsVotes": 251,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -436,7 +436,7 @@
               "Komedia"
             ],
             "rating": 5.7,
-            "votes": 271
+            "votes": 284
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dracula_2025",
@@ -502,7 +502,7 @@
               "Komedia rom."
             ],
             "rating": 6.8,
-            "votes": 1811
+            "votes": 1972
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -566,8 +566,8 @@
             "genres": [
               "Sci-Fi"
             ],
-            "rating": 7.3,
-            "votes": 1765
+            "rating": 7.2,
+            "votes": 3916
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -577,7 +577,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 222,
+            "criticsVotes": 251,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -616,8 +616,8 @@
         "description": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "shortDescription": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "genres": [
-          "Czarna komedia",
-          "Szpiegowski"
+          "Szpiegowski",
+          "Czarna komedia"
         ],
         "external": {
           "imdb": {
@@ -630,11 +630,11 @@
             "id": "10075493",
             "url": "https://www.filmweb.pl/film/Dziki+Ko%C5%84+Dziewi%C4%99%C4%87-2026-10075493",
             "genres": [
-              "Czarna komedia",
-              "Szpiegowski"
+              "Szpiegowski",
+              "Czarna komedia"
             ],
             "rating": 8,
-            "votes": 9180
+            "votes": 9266
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -700,7 +700,7 @@
               "Komedia rom."
             ],
             "rating": 6.8,
-            "votes": 1811
+            "votes": 1972
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",

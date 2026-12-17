@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-20",
-  "updatedAt": "2026-12-16T20:00:40.989Z",
+  "updatedAt": "2026-12-17T16:31:30.220Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "04",
+    "id": "03",
     "date": "20.12",
-    "now": "2026-12-16 20:54:44",
+    "now": "2026-12-17 17:29:19",
     "info": [],
     "repertoire": [
       {
@@ -42,8 +42,8 @@
         "shortDescription": "Kiedy Boże Narodzenie zostaje odwołane, rezolutny ptaszek Pikkuli wyrusza z przyjaciółmi na zimową przygodę, aby odnaleźć Świątecznego Renifera i przywrócić magię świąt.",
         "genres": [
           "Animacja",
-          "Świąteczny",
-          "Familijny"
+          "Familijny",
+          "Świąteczny"
         ],
         "external": {
           "imdb": {
@@ -57,11 +57,11 @@
             "url": "https://www.filmweb.pl/film/Pikkuli+i+%C5%9Awi%C4%85teczny+Renifer-2026-10133435",
             "genres": [
               "Animacja",
-              "Świąteczny",
-              "Familijny"
+              "Familijny",
+              "Świąteczny"
             ],
             "rating": 6.2,
-            "votes": 49
+            "votes": 50
           },
           "rottenTomatoes": null
         },
@@ -122,7 +122,7 @@
               "Przygodowy"
             ],
             "rating": 6.6,
-            "votes": 562
+            "votes": 584
           },
           "rottenTomatoes": null
         },
@@ -175,7 +175,7 @@
               "Dokumentalny"
             ],
             "rating": 8.1,
-            "votes": 33490
+            "votes": 33628
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/you_can_see_everything",
@@ -186,7 +186,7 @@
               "Lance Oppenheim"
             ],
             "criticsRating": null,
-            "criticsVotes": 292,
+            "criticsVotes": 293,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -242,7 +242,7 @@
               "Komedia rom."
             ],
             "rating": 6.8,
-            "votes": 1811
+            "votes": 1972
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -291,8 +291,8 @@
         "description": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.",
         "shortDescription": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.",
         "genres": [
-          "Dramat",
-          "Biograficzny"
+          "Biograficzny",
+          "Dramat"
         ],
         "external": {
           "imdb": {
@@ -305,11 +305,11 @@
             "id": "10015384",
             "url": "https://www.filmweb.pl/film/Violetta+Villas-2026-10015384",
             "genres": [
-              "Dramat",
-              "Biograficzny"
+              "Biograficzny",
+              "Dramat"
             ],
             "rating": 6,
-            "votes": 3332
+            "votes": 3369
           },
           "rottenTomatoes": null
         },
@@ -361,8 +361,8 @@
             "genres": [
               "Sci-Fi"
             ],
-            "rating": 7.3,
-            "votes": 1765
+            "rating": 7.2,
+            "votes": 3916
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -372,7 +372,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 222,
+            "criticsVotes": 251,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -426,7 +426,7 @@
               "Thriller"
             ],
             "rating": 6.7,
-            "votes": 508
+            "votes": 526
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_meltdown",
@@ -492,7 +492,7 @@
               "Komedia rom."
             ],
             "rating": 6.8,
-            "votes": 1811
+            "votes": 1972
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -541,8 +541,8 @@
         "description": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "shortDescription": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "genres": [
-          "Czarna komedia",
-          "Szpiegowski"
+          "Szpiegowski",
+          "Czarna komedia"
         ],
         "external": {
           "imdb": {
@@ -555,11 +555,11 @@
             "id": "10075493",
             "url": "https://www.filmweb.pl/film/Dziki+Ko%C5%84+Dziewi%C4%99%C4%87-2026-10075493",
             "genres": [
-              "Czarna komedia",
-              "Szpiegowski"
+              "Szpiegowski",
+              "Czarna komedia"
             ],
             "rating": 8,
-            "votes": 9180
+            "votes": 9266
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -627,7 +627,7 @@
               "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 69608
+            "votes": 69645
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -693,7 +693,7 @@
               "Komedia rom."
             ],
             "rating": 6.8,
-            "votes": 1811
+            "votes": 1972
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -758,7 +758,7 @@
               "Komedia"
             ],
             "rating": 5.7,
-            "votes": 271
+            "votes": 284
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dracula_2025",
@@ -821,8 +821,8 @@
             "genres": [
               "Sci-Fi"
             ],
-            "rating": 7.3,
-            "votes": 1765
+            "rating": 7.2,
+            "votes": 3916
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -832,7 +832,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 222,
+            "criticsVotes": 251,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -883,7 +883,7 @@
               "Świąteczny"
             ],
             "rating": 7.2,
-            "votes": 215241
+            "votes": 215316
           },
           "rottenTomatoes": null
         },

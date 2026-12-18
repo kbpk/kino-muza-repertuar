@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "updatedAt": "2026-12-18T16:12:50.666Z",
+  "source": "https://www.kinomuza.pl/repertoire/day/",
+  "day": {
+    "id": "08",
+    "date": "26.12",
+    "now": "2026-12-18 17:12:06",
+    "info": [],
+    "repertoire": [
+      {
+        "hour": "15:45",
+        "datetime": "2026-12-26 15:45:00",
+        "title": "Przez ścianę",
+        "originalTitle": "Through the Wall",
+        "director": "Maciej Sobieszczański",
+        "year": "2026",
+        "premiereDate": "2027-01-01",
+        "duration": "115",
+        "countries": "Polska",
+        "shortDesc": "<p>Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.</p>\n",
+        "lang": "pl",
+        "subtitlesLang": "",
+        "age": "16",
+        "credits": "reż. Maciej Sobieszczański <br>Polska <br>2026,115’",
+        "desc": "<p>Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/przez-sciane/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1039886#total",
+        "prePremier": true,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Przez ścianę",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/przez-sciane-2-800x450.jpg",
+        "description": "Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.",
+        "shortDescription": "Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.",
+        "genres": [
+          "Melodramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt33265399",
+            "url": "https://www.imdb.com/title/tt33265399/",
+            "rating": 6.8,
+            "votes": 34
+          },
+          "filmweb": {
+            "id": "10058563",
+            "url": "https://www.filmweb.pl/film/Przez+%C5%9Bcian%C4%99-2026-10058563",
+            "genres": [
+              "Melodramat"
+            ],
+            "rating": 7.4,
+            "votes": 943
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/through_the_wall_2",
+            "title": "Through the Wall",
+            "year": "",
+            "directors": [
+              "Maciej Sobieszczanski"
+            ],
+            "criticsRating": null,
+            "criticsVotes": null,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "“Przez ścianę” to historia, która wydarzyła się naprawdę.\n\nW 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej. Kilka dni później do tego samego więzienia trafia 27-letni Jerzy Śmiechowski. Pewnej nocy rozpoczynają rozmowę przez ścianę za pomocą kodu Morse’a. Choć trudno w to uwierzyć, młodzi zakochują się w sobie. Po sześciu latach od poznania, po raz pierwszy widzą się “nażywo” podczas swojego ślubu w więzieniu.\n\nPo wyjściu na wolność żyją razem szczęśliwie przez 55 lat. To opowieść niezwykłego spotkania i miłości, która ocaliła ich oboje.",
+        "poster": "media/posters/502debb3eedbf96b4457.webp"
+      }
+    ]
+  }
+}

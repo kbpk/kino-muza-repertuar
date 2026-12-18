@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-26",
-  "updatedAt": "2026-12-18T16:12:50.666Z",
+  "updatedAt": "2026-12-18T20:49:38.661Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
     "id": "08",
     "date": "26.12",
-    "now": "2026-12-18 17:12:06",
+    "now": "2026-12-18 21:47:52",
     "info": [],
     "repertoire": [
       {
@@ -72,6 +72,70 @@
         },
         "longDescription": "“Przez ścianę” to historia, która wydarzyła się naprawdę.\n\nW 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej. Kilka dni później do tego samego więzienia trafia 27-letni Jerzy Śmiechowski. Pewnej nocy rozpoczynają rozmowę przez ścianę za pomocą kodu Morse’a. Choć trudno w to uwierzyć, młodzi zakochują się w sobie. Po sześciu latach od poznania, po raz pierwszy widzą się “nażywo” podczas swojego ślubu w więzieniu.\n\nPo wyjściu na wolność żyją razem szczęśliwie przez 55 lat. To opowieść niezwykłego spotkania i miłości, która ocaliła ich oboje.",
         "poster": "media/posters/502debb3eedbf96b4457.webp"
+      },
+      {
+        "hour": "18:00",
+        "datetime": "2026-12-26 18:00:00",
+        "title": "Fiord",
+        "originalTitle": "Fjord",
+        "director": "Cristian Mungiu",
+        "year": "2026",
+        "premiereDate": "2027-01-29",
+        "duration": "146",
+        "countries": "Francja, Szwecja, Dania, Norwegia, Rumunia",
+        "shortDesc": "<p>Małżeństwo z piątką dzieci przyjeżdża do idyllicznego miasteczka nad norweskim fiordem z nadzieją na nowy początek. Choć szybko zaprzyjaźniają się z sąsiadami, ich surowy, oparty na religii styl życia wzbudza poruszenie wśród lokalnej społeczności.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Cristian Mungiu <br>Francja, Szwecja, Dania, Norwegia, Rumunia <br>2026,146’",
+        "desc": "<p>Małżeństwo z piątką dzieci przyjeżdża do idyllicznego miasteczka nad norweskim fiordem z nadzieją na nowy początek. Choć szybko zaprzyjaźniają się z sąsiadami, ich surowy, oparty na religii styl życia wzbudza poruszenie wśród lokalnej społeczności.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/fiord/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1039887#total",
+        "prePremier": true,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Fiord",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/76461_1.11.jpg",
+        "description": "Małżeństwo z piątką dzieci przyjeżdża do idyllicznego miasteczka nad norweskim fiordem z nadzieją na nowy początek. Choć szybko zaprzyjaźniają się z sąsiadami, ich surowy, oparty na religii styl życia wzbudza poruszenie wśród lokalnej społeczności.",
+        "shortDescription": "Małżeństwo z piątką dzieci przyjeżdża do idyllicznego miasteczka nad norweskim fiordem z nadzieją na nowy początek. Choć szybko zaprzyjaźniają się z sąsiadami, ich surowy, oparty na religii styl życia wzbudza poruszenie wśród lokalnej społeczności.",
+        "genres": [
+          "Dramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt35410859",
+            "url": "https://www.imdb.com/title/tt35410859/",
+            "rating": 7.5,
+            "votes": 14877
+          },
+          "filmweb": {
+            "id": "10100686",
+            "url": "https://www.filmweb.pl/film/Fiord-2026-10100686",
+            "genres": [
+              "Dramat"
+            ],
+            "rating": 7.2,
+            "votes": 1765
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/fjord",
+            "title": "Fjord",
+            "year": "2026",
+            "directors": [
+              "Cristian Mungiu"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 181,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Nominowani do Oscara Renate Reinsve („Wartość sentymentalna”, „Backrooms. Bez wyjścia”) i Sebastian Stan („Wybraniec”, seria „Avengers”) w nagrodzonym Złotą Palmą w Cannes, trzymającym w napięciu dramacie o cienkiej granicy między troską a przemocą, rodzicielską miłością a władzą państwa. „Fiord” zelektryzował widzów na całym świecie, wywołując burzę emocji i gorącą debatę.\n\nMałżeństwo z piątką dzieci przyjeżdża do idyllicznego miasteczka nad norweskim fiordem z nadzieją na nowy początek. Choć szybko zaprzyjaźniają się z sąsiadami, ich surowy, oparty na religii styl życia wzbudza poruszenie wśród lokalnej społeczności. Zauważony przez nauczycielkę siniak na ciele jednej z córek uruchamia ciąg dramatycznych zdarzeń. W tej sprawie każdy musi opowiedzieć się po jednej ze stron. Gdzie przebiega granica między wychowaniem a przemocą? Co rzeczywiście jest najlepsze dla dzieci? Czy możliwe jest pogodzenie skrajnie różnych systemów wartości?\n\nReżyser Cristian Mungiu („4 miesiące, 3 tygodnie i 2 dni”) misternie łączy niepokojący thriller z pasjonującym dramatem sądowym i bierze na warsztat jeden z najbardziej zapalnych tematów dzisiejszej Europy: konflikt między państwem a rodziną. „Fiord” z niezwykłą precyzją odsłania kolejne warstwy sporu i każe widzom nieustannie kwestionować własne osądy. Nie ma tu prostego podziału na dobrych i złych, a racje każdej ze stron okazują się bardziej skomplikowane, niż mogłoby się wydawać. Stawiane przez reżysera pytania o wolność, odpowiedzialność i granice władzy dotyczą nas wszystkich. Bo kto ma decydować, według jakich zasad wolno nam żyć?",
+        "poster": "media/posters/3690f858041cc39a2e0d.webp"
       }
     ]
   }

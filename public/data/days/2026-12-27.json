@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-18T20:49:38.661Z",
+  "source": "https://www.kinomuza.pl/repertoire/day/",
+  "day": {
+    "id": "09",
+    "date": "27.12",
+    "now": "2026-12-18 21:47:53",
+    "info": [],
+    "repertoire": [
+      {
+        "hour": "15:30",
+        "datetime": "2026-12-27 15:30:00",
+        "title": "Czarna kula",
+        "originalTitle": "La bola negra",
+        "director": "Javier Calvo, Javier Ambrossi",
+        "year": "2026",
+        "premiereDate": "2027-02-19",
+        "duration": "155",
+        "countries": "Francja, Hiszpania",
+        "shortDesc": "<p>Prowadzona w trzech planach czasowych opowieść — od republikańskiej Hiszpanii lat 30., przez okres wojny domowej w 1937 roku, po współczesną Hiszpanię roku 2017 — splata losy trzech bohaterów w refleksję nad miłością, tożsamością i pamięcią.</p>\n",
+        "lang": "es",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Javier Calvo, Javier Ambrossi <br>Francja, Hiszpania <br>2026,155’",
+        "desc": "<p>Prowadzona w trzech planach czasowych opowieść — od republikańskiej Hiszpanii lat 30., przez okres wojny domowej w 1937 roku, po współczesną Hiszpanię roku 2017 — splata losy trzech bohaterów w refleksję nad miłością, tożsamością i pamięcią.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/czarna-kula/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1039888#total",
+        "prePremier": true,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Czarna kula",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/Czarna-kula_04-800x450.jpg",
+        "description": "Prowadzona w trzech planach czasowych opowieść — od republikańskiej Hiszpanii lat 30., przez okres wojny domowej w 1937 roku, po współczesną Hiszpanię roku 2017 — splata losy trzech bohaterów w refleksję nad miłością, tożsamością i pamięcią.",
+        "shortDescription": "Prowadzona w trzech planach czasowych opowieść — od republikańskiej Hiszpanii lat 30., przez okres wojny domowej w 1937 roku, po współczesną Hiszpanię roku 2017 — splata losy trzech bohaterów w refleksję nad miłością, tożsamością i pamięcią.",
+        "genres": [
+          "Dramat historyczny"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt35511966",
+            "url": "https://www.imdb.com/title/tt35511966/",
+            "rating": 8.1,
+            "votes": 23430
+          },
+          "filmweb": {
+            "id": "10099866",
+            "url": "https://www.filmweb.pl/film/Czarna+kula-2026-10099866",
+            "genres": [
+              "Dramat historyczny"
+            ],
+            "rating": 7.7,
+            "votes": 1502
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/la_bola_negra",
+            "title": "La Bola Negra",
+            "year": "2026",
+            "directors": [
+              "Javier Ambrossi",
+              "Javier Calvo"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 214,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "W 1932 roku Carlos pragnie znaleźć swoje miejsce w męskim świecie i sprawić, by surowy ojciec był z niego dumny. W 1937 roku, w ogniu hiszpańskiej wojny domowej, młody żołnierz Sebastián dostaje rozkaz pilnowania rannego jeńca. W 2017 roku skłócony z matką Alberto próbuje rozwikłać rodzinną tajemnicę. Trzech mężczyzn, trzy linie czasowe. Ich historie w nieoczywisty sposób splata zaginiony rękopis Federica Garcíi Lorki. Razem tworzą przejmującą opowieść o tęsknocie, bliskości i życiu, którego nie wolno było przeżyć.",
+        "poster": "media/posters/d732d338efb3ca3e6d1c.webp"
+      },
+      {
+        "hour": "18:30",
+        "datetime": "2026-12-27 18:30:00",
+        "title": "Ostatni Hamlet",
+        "originalTitle": "Elsinore",
+        "director": "Simon Stone",
+        "year": "2026",
+        "premiereDate": "2027-01-29",
+        "duration": "111",
+        "countries": "Wielka Brytania",
+        "shortDesc": "<p>Londyn, przełom lat 80, Ian nieoczekiwanie dostaje propozycję roli Hamleta na scenie prestiżowego National Theatre. Znajdujący się u szczytu kariery aktor mierzy się jednocześnie z osobistym dramatem, który może przekreślić jego plany i marzenia &#8211; dowiaduje się, że zachorował na AIDS.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Simon Stone <br>Wielka Brytania <br>2026,111’",
+        "desc": "<p>Londyn, przełom lat 80, Ian nieoczekiwanie dostaje propozycję roli Hamleta na scenie prestiżowego National Theatre. Znajdujący się u szczytu kariery aktor mierzy się jednocześnie z osobistym dramatem, który może przekreślić jego plany i marzenia &#8211; dowiaduje się, że zachorował na AIDS.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/ostatni-hamlet/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1039889#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Ostatni Hamlet",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/ostatni-h-2-800x450.jpg",
+        "description": "Londyn, przełom lat 80, Ian nieoczekiwanie dostaje propozycję roli Hamleta na scenie prestiżowego National Theatre. Znajdujący się u szczytu kariery aktor mierzy się jednocześnie z osobistym dramatem, który może przekreślić jego plany i marzenia &#8211; dowiaduje się, że zachorował na AIDS.",
+        "shortDescription": "Londyn, przełom lat 80, Ian nieoczekiwanie dostaje propozycję roli Hamleta na scenie prestiżowego National Theatre. Znajdujący się u szczytu kariery aktor mierzy się jednocześnie z osobistym dramatem, który może przekreślić jego plany i marzenia &#8211; dowiaduje się, że zachorował na AIDS.",
+        "genres": [
+          "Dramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt37363222",
+            "url": "https://www.imdb.com/title/tt37363222/",
+            "rating": 7.8,
+            "votes": 2696
+          },
+          "filmweb": {
+            "id": "10112663",
+            "url": "https://www.filmweb.pl/film/Ostatni+Hamlet-2026-10112663",
+            "genres": [
+              "Dramat"
+            ],
+            "rating": 7.8,
+            "votes": 190
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/elsinore",
+            "title": "Elsinore",
+            "year": "2026",
+            "directors": [
+              "Simon Stone"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 168,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Zdobywca BAFTA i Srebrnego Niedźwiedzia Andrew Scott powraca w jednej z najbardziej przejmujących filmowych kreacji. „Ostatni Hamlet” to oparta na prawdziwych wydarzeniach, głęboko poruszająca historia wybitnego aktora Iana Charlesona, który w obliczu życiowej próby podejmuje się roli mającej na zawsze uczynić go legendą.\n\nLondyn, przełom lat 80, Ian Charleson (Andrew Scott) nieoczekiwanie dostaje propozycję roli Hamleta na scenie prestiżowego National Theatre. Znajdujący się u szczytu kariery aktor mierzy się jednocześnie z osobistym dramatem, który może przekreślić jego plany i marzenia – dowiaduje się, że zachorował na AIDS. Jego zmagania tworzą poruszającą i inspirującą historię o niezłomności i afirmującej sile życia. „Ostatni Hamlet” to emocjonujący zapis doświadczeń wyjątkowego artysty, który walcząc z losem, stworzył rolę życia i na zawsze zapisał w historii.",
+        "poster": "media/posters/55162e33ff08fb231532.webp"
+      }
+    ]
+  }
+}

@@ -1,14 +1,80 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "updatedAt": "2026-12-17T20:50:10.532Z",
+  "updatedAt": "2026-12-18T16:12:50.666Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "12",
+    "id": "11",
     "date": "29.12",
-    "now": "2026-12-17 21:48:50",
+    "now": "2026-12-18 17:12:07",
     "info": [],
     "repertoire": [
+      {
+        "hour": "18:00",
+        "datetime": "2026-12-29 18:00:00",
+        "title": "Między słowami",
+        "originalTitle": "Lost in translation",
+        "director": "Sofia Coppola",
+        "year": "2003",
+        "premiereDate": "",
+        "duration": "103",
+        "countries": "Japonia, USA",
+        "shortDesc": "<p>Nawet w samym sercu tętniącego życiem Tokio, wśród tysięcy ludzi, można czuć się samotnym jak nigdy dotąd.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Sofia Coppola <br>Japonia, USA <br>2003,103’",
+        "desc": "<p>Nawet w samym sercu tętniącego życiem Tokio, wśród tysięcy ludzi, można czuć się samotnym jak nigdy dotąd.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/miedzy-slowami/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1039347#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Między słowami",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/215934_01830-800x450.jpg",
+        "description": "Nawet w samym sercu tętniącego życiem Tokio, wśród tysięcy ludzi, można czuć się samotnym jak nigdy dotąd.",
+        "shortDescription": "Nawet w samym sercu tętniącego życiem Tokio, wśród tysięcy ludzi, można czuć się samotnym jak nigdy dotąd.",
+        "genres": [
+          "Komedia",
+          "Melodramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt0335266",
+            "url": "https://www.imdb.com/title/tt0335266/",
+            "rating": 7.7,
+            "votes": 538098
+          },
+          "filmweb": {
+            "id": "104454",
+            "url": "https://www.filmweb.pl/film/Mi%C4%99dzy+s%C5%82owami-2003-104454",
+            "genres": [
+              "Komedia",
+              "Melodramat"
+            ],
+            "rating": 7.4,
+            "votes": 185986
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/lost_in_translation",
+            "title": "Lost in Translation",
+            "year": "2003",
+            "directors": [
+              "Sofia Coppola"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 232,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Nawet w samym sercu tętniącego życiem Tokio, wśród tysięcy ludzi, można czuć się samotnym jak nigdy dotąd. Bob Harris (Bill Murray), podstarzały gwiazdor filmowy, przyjeżdża do Japonii, by wystąpić w reklamie whisky. Charlotte (Scarlett Johansson) towarzyszy mężowi w podróży służbowej, próbując odnaleźć sens w życiu, które nie do końca potoczyło się zgodnie z jej wyobrażeniami. Oboje czują się zagubieni – w obcym mieście, w swoich związkach, a może przede wszystkim w samych sobie. Kiedy przypadkiem spotykają się w hotelowym barze, rodzi się między nimi niezwykła więź. Wśród tokijskich neonów, nocnych spacerów, karaoke i rozmów zaczyna się znajomość, która wymyka się prostym definicjom…\n\nSofia Coppola z niezwykłą czułością i subtelnym humorem opowiada o samotności, bliskości i tych rzadkich spotkaniach, które potrafią zmienić więcej, niż się spodziewamy. Ten film zostaje z widzem na długo, jak wspomnienie pewnej nocy, której nigdy nie chciało się kończyć.\n\nOrganizator: Stowarzyszenie Kin Studyjnych\n\nAutorka plakatu: Kasia Kaffka\n\nPartnerzy: SpoilerMaster, Pełna sala, Kino gorzkie, Filmawka, MEK, Wydawnictwo Czarne",
+        "poster": "media/posters/94528d0d508288e52c4c.webp"
+      },
       {
         "hour": "20:00",
         "datetime": "2026-12-29 20:00:00",
@@ -58,7 +124,7 @@
               "Komedia"
             ],
             "rating": 7.5,
-            "votes": 18115
+            "votes": 18116
           },
           "rottenTomatoes": null
         },

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "updatedAt": "2026-12-18T16:12:50.666Z",
+  "source": "https://www.kinomuza.pl/repertoire/day/",
+  "day": {
+    "id": "10",
+    "date": "28.12",
+    "now": "2026-12-18 17:12:08",
+    "info": [],
+    "repertoire": [
+      {
+        "hour": "18:00",
+        "datetime": "2026-12-28 18:00:00",
+        "title": "Forrest Gump",
+        "originalTitle": "",
+        "director": "Robert Zemeckis",
+        "year": "1994",
+        "premiereDate": "",
+        "duration": "142",
+        "countries": "USA",
+        "shortDesc": "<p>Nie trzeba być geniuszem, żeby przeżyć niezwykłe życie. Czasem wystarczy odwaga, by iść przed siebie, otwartość na świat i serce, które nie przestaje kochać.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Robert Zemeckis <br>USA <br>1994,142’",
+        "desc": "<p>Nie trzeba być geniuszem, żeby przeżyć niezwykłe życie. Czasem wystarczy odwaga, by iść przed siebie, otwartość na świat i serce, które nie przestaje kochać.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/forrest-gump/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1039346#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Forrest Gump",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/GEN_FORRES_103519_PUBLICITYPICTURES_RENTALRETAIL_P_49813-800x450.jpg",
+        "description": "Nie trzeba być geniuszem, żeby przeżyć niezwykłe życie. Czasem wystarczy odwaga, by iść przed siebie, otwartość na świat i serce, które nie przestaje kochać.",
+        "shortDescription": "Nie trzeba być geniuszem, żeby przeżyć niezwykłe życie. Czasem wystarczy odwaga, by iść przed siebie, otwartość na świat i serce, które nie przestaje kochać.",
+        "genres": [
+          "Dramat",
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt0109830",
+            "url": "https://www.imdb.com/title/tt0109830/",
+            "rating": 8.8,
+            "votes": 2560039
+          },
+          "filmweb": {
+            "id": "998",
+            "url": "https://www.filmweb.pl/film/Forrest+Gump-1994-998",
+            "genres": [
+              "Dramat",
+              "Komedia"
+            ],
+            "rating": 8.5,
+            "votes": 1052130
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/forrest_gump",
+            "title": "Forrest Gump",
+            "year": "1994",
+            "directors": [
+              "Robert Zemeckis"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 159,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Nie trzeba być geniuszem, żeby przeżyć niezwykłe życie. Czasem wystarczy odwaga, by iść przed siebie, otwartość na świat i serce, które nie przestaje kochać. Forrest Gump (Tom Hanks) nigdy nie uważał się za kogoś wyjątkowego. A jednak los sprawia, że ten prostoduszny chłopak z Alabamy staje się mimowolnym uczestnikiem najważniejszych wydarzeń w historii powojennej Ameryki. Spotyka prezydentów, zostaje bohaterem wojennym, gwiazdą sportu i odnoszącym sukcesy przedsiębiorcą. Przez życie prowadzą go przypadek, niezwykła determinacja i bezgraniczna wiara w ludzi. Ale niezależnie od tego, dokąd zaprowadzi go los, w jego sercu zawsze pozostaje miejsce dla Jenny – dziewczyny, którą pokochał jeszcze jako dziecko.\n\nRobert Zemeckis stworzył film, który przypomina, że życie – zupełnie jak pudełko czekoladek – potrafi zaskoczyć nawet wtedy, gdy wydaje się, że wszystko jest już przesądzone. To historia, po której chce się ruszyć przed siebie i uwierzyć, że wszystko jest możliwe.\n\nOrganizator: Stowarzyszenie Kin Studyjnych\n\nAutorka plakatu: Kasia Kaffka\n\nPartnerzy: SpoilerMaster, Pełna sala, Kino gorzkie, Filmawka, MEK, Wydawnictwo Czarne",
+        "poster": "media/posters/3b80fe6f8060699f7438.webp"
+      }
+    ]
+  }
+}

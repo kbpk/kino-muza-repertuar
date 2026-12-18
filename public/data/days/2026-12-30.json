@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "updatedAt": "2026-12-17T20:50:10.532Z",
+  "updatedAt": "2026-12-18T16:12:50.666Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "13",
+    "id": "12",
     "date": "30.12",
-    "now": "2026-12-17 21:48:51",
+    "now": "2026-12-18 17:12:07",
     "info": [],
     "repertoire": [
       {
@@ -60,7 +60,7 @@
               "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 69645
+            "votes": 69672
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -77,6 +77,70 @@
         },
         "longDescription": "Nominowany do Oscara®, Paul Giamatti w roli nielubianego nauczyciela, Paula. Paul jest postrzegany przez uczniów, nauczycieli oraz dyrektora szkoły jako osoba pompatyczna i irytująca.\n\nZbliżają się święta Bożego Narodzenia w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu. Po kilku dniach zostaje tylko jeden uczeń – sprawiający kłopoty 15-latek o imieniu Angus (Dominic Sessa), któremu grozi wydalenie za fatalne zachowanie. Do Paula i Angusa dołącza kucharka Mary (Randolph) , której syn niedawno zginął w Wietnamie.\n\nTych troje bardzo różnych rozbitków tworzy nieprawdopodobną świąteczną rodzinę, która dzieli się komicznymi perypetiami podczas dwóch bardzo śnieżnych tygodni w Nowej Anglii. Prawdziwą podróżą okaże się to, jak pomagają sobie nawzajem zrozumieć, że nie są przywiązani do swojej przeszłości – mogą wybrać własną przyszłość.",
         "poster": "media/posters/23dc3b4de6ceabcc3721.webp"
+      },
+      {
+        "hour": "18:00",
+        "datetime": "2026-12-30 18:00:00",
+        "title": "Notting Hill",
+        "originalTitle": "",
+        "director": "Roger Michell",
+        "year": "1999",
+        "premiereDate": "",
+        "duration": "124",
+        "countries": "Wielka Brytania, USA",
+        "shortDesc": "<p>Co może się wydarzyć, kiedy jedna z największych gwiazd Hollywood przekroczy próg niewielkiej londyńskiej księgarni? Jak się okazuje – niemal wszystko.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Roger Michell <br>Wielka Brytania, USA <br>1999,124’",
+        "desc": "<p>Co może się wydarzyć, kiedy jedna z największych gwiazd Hollywood przekroczy próg niewielkiej londyńskiej księgarni? Jak się okazuje – niemal wszystko.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/notting-hill/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1039345#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Notting Hill",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/NHILL_00902-800x450.jpg",
+        "description": "Co może się wydarzyć, kiedy jedna z największych gwiazd Hollywood przekroczy próg niewielkiej londyńskiej księgarni? Jak się okazuje – niemal wszystko.",
+        "shortDescription": "Co może się wydarzyć, kiedy jedna z największych gwiazd Hollywood przekroczy próg niewielkiej londyńskiej księgarni? Jak się okazuje – niemal wszystko.",
+        "genres": [
+          "Komedia rom."
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt0125439",
+            "url": "https://www.imdb.com/title/tt0125439/",
+            "rating": 7.2,
+            "votes": 394551
+          },
+          "filmweb": {
+            "id": "683",
+            "url": "https://www.filmweb.pl/film/Notting+Hill-1999-683",
+            "genres": [
+              "Komedia rom."
+            ],
+            "rating": 7.1,
+            "votes": 188199
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/notting_hill",
+            "title": "Notting Hill",
+            "year": "1999",
+            "directors": [
+              "Roger Michell"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 103,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Co może się wydarzyć, kiedy jedna z największych gwiazd Hollywood przekroczy próg niewielkiej londyńskiej księgarni? Jak się okazuje – niemal wszystko. William Thacker (Hugh Grant) prowadzi niezbyt ekscytujące życie w jednej z najbardziej urokliwych dzielnic Londynu. Anna Scott (Julia Roberts) jest światowej sławy aktorką, której twarz zdobi okładki magazynów i kinowe plakaty. Dzieli ich właściwie wszystko, a jednak przypadkowe spotkanie staje się początkiem uczucia, które wymyka się zarówno zdrowemu rozsądkowi, jak i regułom świata wielkich gwiazd. Tylko czy miłość może przetrwać zderzenie dwóch tak różnych rzeczywistości?\n\n„Notting Hill” to jedna z najbardziej lubianych komedii romantycznych wszech czasów – połączenie błyskotliwego brytyjskiego humoru, niezapomnianych dialogów i bohaterów, których nie sposób nie polubić. Bo kto powiedział, że wielka miłość zdarza się tylko w filmach?\n\nOrganizator: Stowarzyszenie Kin Studyjnych\n\nAutorka plakatu: Kasia Kaffka\n\nPartnerzy: SpoilerMaster, Pełna sala, Kino gorzkie, Filmawka, MEK, Wydawnictwo Czarne",
+        "poster": "media/posters/ddca95d134ef5accbf57.webp"
       }
     ]
   }

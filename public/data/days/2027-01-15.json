@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-15",
-  "updatedAt": "2026-12-18T20:49:38.661Z",
+  "updatedAt": "2026-12-19T15:27:57.173Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "28",
+    "id": "27",
     "date": "15.01",
-    "now": "2026-12-18 21:48:56",
+    "now": "2026-12-19 16:27:19",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt38805050",
             "url": "https://www.imdb.com/title/tt38805050/",
             "rating": 6.6,
-            "votes": 457
+            "votes": 466
           },
           "filmweb": {
             "id": "10120979",

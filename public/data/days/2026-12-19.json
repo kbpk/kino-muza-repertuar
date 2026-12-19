@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-19",
-  "updatedAt": "2026-12-18T20:49:38.661Z",
+  "updatedAt": "2026-12-19T15:27:57.173Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "01",
+    "id": "00",
     "date": "19.12",
-    "now": "2026-12-18 21:47:49",
+    "now": "2026-12-19 16:26:58",
     "info": [],
     "repertoire": [
       {
@@ -410,7 +410,7 @@
             "id": "tt31434030",
             "url": "https://www.imdb.com/title/tt31434030/",
             "rating": 6.2,
-            "votes": 50239
+            "votes": 50320
           },
           "filmweb": {
             "id": "10069663",
@@ -419,7 +419,7 @@
               "Komedia"
             ],
             "rating": 5.7,
-            "votes": 291
+            "votes": 305
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dracula_2025",
@@ -475,7 +475,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 36631
+            "votes": 37047
           },
           "filmweb": {
             "id": "10075493",
@@ -485,7 +485,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 9344
+            "votes": 9416
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -539,8 +539,8 @@
           "imdb": {
             "id": "tt31378509",
             "url": "https://www.imdb.com/title/tt31378509/",
-            "rating": 8,
-            "votes": 12164
+            "rating": 7.9,
+            "votes": 32226
           },
           "filmweb": {
             "id": "10068059",
@@ -548,8 +548,8 @@
             "genres": [
               "Sci-Fi"
             ],
-            "rating": 7.2,
-            "votes": 5666
+            "rating": 7.1,
+            "votes": 8227
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -559,7 +559,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 278,
+            "criticsVotes": 301,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -597,25 +597,25 @@
         "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "genres": [
-          "Komedia rom.",
-          "Fantasy"
+          "Fantasy",
+          "Komedia rom."
         ],
         "external": {
           "imdb": {
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 19246
+            "votes": 19616
           },
           "filmweb": {
             "id": "10108008",
             "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
             "genres": [
-              "Komedia rom.",
-              "Fantasy"
+              "Fantasy",
+              "Komedia rom."
             ],
             "rating": 6.8,
-            "votes": 2103
+            "votes": 2223
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -671,7 +671,7 @@
             "id": "tt35932869",
             "url": "https://www.imdb.com/title/tt35932869/",
             "rating": 7.5,
-            "votes": 970
+            "votes": 972
           },
           "filmweb": {
             "id": "10110275",
@@ -680,7 +680,7 @@
               "Dokumentalny"
             ],
             "rating": 7.4,
-            "votes": 2557
+            "votes": 2579
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_golden_spurtle",
@@ -734,8 +734,8 @@
           "imdb": {
             "id": "tt31378509",
             "url": "https://www.imdb.com/title/tt31378509/",
-            "rating": 8,
-            "votes": 12164
+            "rating": 7.9,
+            "votes": 32226
           },
           "filmweb": {
             "id": "10068059",
@@ -743,8 +743,8 @@
             "genres": [
               "Sci-Fi"
             ],
-            "rating": 7.2,
-            "votes": 5666
+            "rating": 7.1,
+            "votes": 8227
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -754,7 +754,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 278,
+            "criticsVotes": 301,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -800,7 +800,7 @@
             "id": "tt36415529",
             "url": "https://www.imdb.com/title/tt36415529/",
             "rating": 7.2,
-            "votes": 5632
+            "votes": 5909
           },
           "filmweb": {
             "id": "10091549",
@@ -810,7 +810,7 @@
               "Muzyczny"
             ],
             "rating": 6.5,
-            "votes": 1872
+            "votes": 1898
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/behemoth_2026",
@@ -820,7 +820,7 @@
               "Tony Gilroy"
             ],
             "criticsRating": null,
-            "criticsVotes": 231,
+            "criticsVotes": 232,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -871,7 +871,7 @@
               "Świąteczny"
             ],
             "rating": 7.2,
-            "votes": 215364
+            "votes": 215464
           },
           "rottenTomatoes": null
         },

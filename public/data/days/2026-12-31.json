@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "updatedAt": "2026-12-18T20:49:38.661Z",
+  "updatedAt": "2026-12-19T15:27:57.173Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "13",
+    "id": "12",
     "date": "31.12",
-    "now": "2026-12-18 21:48:39",
+    "now": "2026-12-19 16:27:13",
     "info": [],
     "repertoire": [
       {
@@ -46,7 +46,7 @@
             "id": "tt39150043",
             "url": "https://www.imdb.com/title/tt39150043/",
             "rating": 7.6,
-            "votes": 217
+            "votes": 220
           },
           "filmweb": {
             "id": "10111401",
@@ -55,7 +55,7 @@
               "Dokumentalny"
             ],
             "rating": 7.6,
-            "votes": 243
+            "votes": 245
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/to_hold_a_mountain",
@@ -110,8 +110,8 @@
           "imdb": {
             "id": "tt35410859",
             "url": "https://www.imdb.com/title/tt35410859/",
-            "rating": 7.5,
-            "votes": 14877
+            "rating": 7.4,
+            "votes": 15286
           },
           "filmweb": {
             "id": "10100686",
@@ -120,7 +120,7 @@
               "Dramat"
             ],
             "rating": 7.2,
-            "votes": 1765
+            "votes": 1775
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/fjord",
@@ -177,7 +177,7 @@
             "id": "tt14849194",
             "url": "https://www.imdb.com/title/tt14849194/",
             "rating": 7.9,
-            "votes": 279136
+            "votes": 279423
           },
           "filmweb": {
             "id": "10032689",
@@ -188,7 +188,7 @@
               "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 69672
+            "votes": 69729
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -243,7 +243,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.8,
-            "votes": 1748
+            "votes": 1869
           },
           "filmweb": {
             "id": "10127603",
@@ -252,7 +252,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1113
+            "votes": 1136
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -262,7 +262,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 168,
+            "criticsVotes": 171,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -307,7 +307,7 @@
             "id": "tt35511966",
             "url": "https://www.imdb.com/title/tt35511966/",
             "rating": 8.1,
-            "votes": 23430
+            "votes": 23990
           },
           "filmweb": {
             "id": "10099866",
@@ -316,7 +316,7 @@
               "Dramat historyczny"
             ],
             "rating": 7.7,
-            "votes": 1502
+            "votes": 1512
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/la_bola_negra",
@@ -327,7 +327,7 @@
               "Javier Calvo"
             ],
             "criticsRating": null,
-            "criticsVotes": 214,
+            "criticsVotes": 216,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -365,25 +365,25 @@
         "description": "Ośmioletnia Josephine staje się świadkiem brutalnego przestępstwa. Jej rodzice muszą zdecydować, czy córka powinna zeznawać w procesie sprawcy.",
         "shortDescription": "Ośmioletnia Josephine staje się świadkiem brutalnego przestępstwa. Jej rodzice muszą zdecydować, czy córka powinna zeznawać w procesie sprawcy.",
         "genres": [
-          "Psychologiczny",
-          "Thriller"
+          "Thriller",
+          "Psychologiczny"
         ],
         "external": {
           "imdb": {
             "id": "tt32321285",
             "url": "https://www.imdb.com/title/tt32321285/",
             "rating": 8,
-            "votes": 2715
+            "votes": 2779
           },
           "filmweb": {
             "id": "10108035",
             "url": "https://www.filmweb.pl/film/Josephine-2026-10108035",
             "genres": [
-              "Psychologiczny",
-              "Thriller"
+              "Thriller",
+              "Psychologiczny"
             ],
             "rating": 7.6,
-            "votes": 912
+            "votes": 916
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/josephine",
@@ -431,25 +431,25 @@
         "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "genres": [
-          "Komedia rom.",
-          "Fantasy"
+          "Fantasy",
+          "Komedia rom."
         ],
         "external": {
           "imdb": {
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 19246
+            "votes": 19616
           },
           "filmweb": {
             "id": "10108008",
             "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
             "genres": [
-              "Komedia rom.",
-              "Fantasy"
+              "Fantasy",
+              "Komedia rom."
             ],
             "rating": 6.8,
-            "votes": 2103
+            "votes": 2223
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -505,7 +505,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.8,
-            "votes": 1748
+            "votes": 1869
           },
           "filmweb": {
             "id": "10127603",
@@ -514,7 +514,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1113
+            "votes": 1136
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -524,7 +524,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 168,
+            "criticsVotes": 171,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -562,22 +562,22 @@
         "description": "Rok 1969. Ambitny wydawca Rupert Murdoch przejmuje brytyjski dziennik „The Sun” i powierza jego prowadzenie bezkompromisowemu redaktorowi Larry&#8217;emu Lambowi.",
         "shortDescription": "Rok 1969. Ambitny wydawca Rupert Murdoch przejmuje brytyjski dziennik „The Sun” i powierza jego prowadzenie bezkompromisowemu redaktorowi Larry&#8217;emu Lambowi.",
         "genres": [
-          "Biograficzny",
-          "Dramat"
+          "Dramat",
+          "Biograficzny"
         ],
         "external": {
           "imdb": {
             "id": "tt37967547",
             "url": "https://www.imdb.com/title/tt37967547/",
             "rating": 6.9,
-            "votes": 1354
+            "votes": 1447
           },
           "filmweb": {
             "id": "10100972",
             "url": "https://www.filmweb.pl/film/Tabloid-2026-10100972",
             "genres": [
-              "Biograficzny",
-              "Dramat"
+              "Dramat",
+              "Biograficzny"
             ],
             "rating": 6.5,
             "votes": 221
@@ -635,7 +635,7 @@
             "id": "tt37363222",
             "url": "https://www.imdb.com/title/tt37363222/",
             "rating": 7.8,
-            "votes": 2696
+            "votes": 2807
           },
           "filmweb": {
             "id": "10112663",
@@ -644,7 +644,7 @@
               "Dramat"
             ],
             "rating": 7.8,
-            "votes": 190
+            "votes": 192
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/elsinore",

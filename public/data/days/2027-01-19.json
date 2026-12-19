@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-19",
-  "updatedAt": "2026-12-18T20:49:38.661Z",
+  "updatedAt": "2026-12-19T15:27:57.173Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "32",
+    "id": "31",
     "date": "19.01",
-    "now": "2026-12-18 21:49:19",
+    "now": "2026-12-19 16:27:24",
     "info": [],
     "repertoire": [
       {
@@ -46,7 +46,7 @@
             "id": "tt43598591",
             "url": "https://www.imdb.com/title/tt43598591/",
             "rating": 7.7,
-            "votes": 304
+            "votes": 312
           },
           "filmweb": {
             "id": "10137233",

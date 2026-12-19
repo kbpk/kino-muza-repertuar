@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-20",
-  "updatedAt": "2026-12-18T20:49:38.661Z",
+  "updatedAt": "2026-12-19T15:27:57.173Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "33",
+    "id": "32",
     "date": "20.01",
-    "now": "2026-12-18 21:49:22",
+    "now": "2026-12-19 16:27:26",
     "info": [],
     "repertoire": [
       {
@@ -57,7 +57,7 @@
               "Komedia"
             ],
             "rating": 6.8,
-            "votes": 25
+            "votes": 26
           },
           "rottenTomatoes": null
         },

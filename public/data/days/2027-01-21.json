@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-21",
-  "updatedAt": "2026-12-18T20:49:38.661Z",
+  "updatedAt": "2026-12-19T15:27:57.173Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "34",
+    "id": "33",
     "date": "21.01",
-    "now": "2026-12-18 21:49:22",
+    "now": "2026-12-19 16:27:27",
     "info": [],
     "repertoire": [
       {
@@ -43,8 +43,8 @@
           "imdb": {
             "id": "tt43258259",
             "url": "https://www.imdb.com/title/tt43258259/",
-            "rating": 6,
-            "votes": 8
+            "rating": 6.2,
+            "votes": 9
           },
           "filmweb": null,
           "rottenTomatoes": null

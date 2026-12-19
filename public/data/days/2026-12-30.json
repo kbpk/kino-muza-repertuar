@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "updatedAt": "2026-12-18T20:49:38.661Z",
+  "updatedAt": "2026-12-19T15:27:57.173Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "12",
+    "id": "11",
     "date": "30.12",
-    "now": "2026-12-18 21:48:39",
+    "now": "2026-12-19 16:27:14",
     "info": [],
     "repertoire": [
       {
@@ -49,7 +49,7 @@
             "id": "tt14849194",
             "url": "https://www.imdb.com/title/tt14849194/",
             "rating": 7.9,
-            "votes": 279136
+            "votes": 279423
           },
           "filmweb": {
             "id": "10032689",
@@ -60,7 +60,7 @@
               "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 69672
+            "votes": 69729
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -115,7 +115,7 @@
             "id": "tt0125439",
             "url": "https://www.imdb.com/title/tt0125439/",
             "rating": 7.2,
-            "votes": 394551
+            "votes": 394634
           },
           "filmweb": {
             "id": "683",
@@ -124,7 +124,7 @@
               "Komedia rom."
             ],
             "rating": 7.1,
-            "votes": 188199
+            "votes": 188201
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/notting_hill",

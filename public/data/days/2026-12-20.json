@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-20",
-  "updatedAt": "2026-12-19T19:48:28.656Z",
+  "updatedAt": "2026-12-20T15:41:37.668Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "01",
+    "id": "00",
     "date": "20.12",
-    "now": "2026-12-19 20:46:51",
+    "now": "2026-12-20 16:40:38",
     "info": [],
     "repertoire": [
       {
@@ -474,25 +474,25 @@
         "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "genres": [
-          "Fantasy",
-          "Komedia rom."
+          "Komedia rom.",
+          "Fantasy"
         ],
         "external": {
           "imdb": {
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 19616
+            "votes": 19842
           },
           "filmweb": {
             "id": "10108008",
             "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
             "genres": [
-              "Fantasy",
-              "Komedia rom."
+              "Komedia rom.",
+              "Fantasy"
             ],
             "rating": 6.8,
-            "votes": 2223
+            "votes": 2363
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -549,7 +549,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 37047
+            "votes": 37242
           },
           "filmweb": {
             "id": "10075493",
@@ -559,7 +559,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 9416
+            "votes": 9500
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -616,7 +616,7 @@
             "id": "tt14849194",
             "url": "https://www.imdb.com/title/tt14849194/",
             "rating": 7.9,
-            "votes": 279423
+            "votes": 279599
           },
           "filmweb": {
             "id": "10032689",
@@ -627,7 +627,7 @@
               "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 69729
+            "votes": 69782
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -675,25 +675,25 @@
         "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "genres": [
-          "Fantasy",
-          "Komedia rom."
+          "Komedia rom.",
+          "Fantasy"
         ],
         "external": {
           "imdb": {
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 19616
+            "votes": 19842
           },
           "filmweb": {
             "id": "10108008",
             "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
             "genres": [
-              "Fantasy",
-              "Komedia rom."
+              "Komedia rom.",
+              "Fantasy"
             ],
             "rating": 6.8,
-            "votes": 2223
+            "votes": 2363
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -749,7 +749,7 @@
             "id": "tt31434030",
             "url": "https://www.imdb.com/title/tt31434030/",
             "rating": 6.2,
-            "votes": 50320
+            "votes": 50360
           },
           "filmweb": {
             "id": "10069663",
@@ -757,8 +757,8 @@
             "genres": [
               "Komedia"
             ],
-            "rating": 5.7,
-            "votes": 305
+            "rating": 5.6,
+            "votes": 328
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dracula_2025",
@@ -813,7 +813,7 @@
             "id": "tt31378509",
             "url": "https://www.imdb.com/title/tt31378509/",
             "rating": 7.9,
-            "votes": 32226
+            "votes": 46569
           },
           "filmweb": {
             "id": "10068059",
@@ -822,7 +822,7 @@
               "Sci-Fi"
             ],
             "rating": 7.1,
-            "votes": 8227
+            "votes": 11376
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -832,7 +832,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 301,
+            "criticsVotes": 309,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -883,7 +883,7 @@
               "Świąteczny"
             ],
             "rating": 7.2,
-            "votes": 215464
+            "votes": 215542
           },
           "rottenTomatoes": null
         },

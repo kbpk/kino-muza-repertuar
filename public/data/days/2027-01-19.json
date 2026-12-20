@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-19",
-  "updatedAt": "2026-12-19T19:48:28.656Z",
+  "updatedAt": "2026-12-20T15:41:37.668Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "31",
+    "id": "30",
     "date": "19.01",
-    "now": "2026-12-19 20:48:16",
+    "now": "2026-12-20 16:41:02",
     "info": [],
     "repertoire": [
       {
@@ -46,7 +46,7 @@
             "id": "tt43598591",
             "url": "https://www.imdb.com/title/tt43598591/",
             "rating": 7.7,
-            "votes": 312
+            "votes": 315
           },
           "filmweb": {
             "id": "10137233",
@@ -54,8 +54,8 @@
             "genres": [
               "Komedia"
             ],
-            "rating": 7.4,
-            "votes": 5
+            "rating": 7.3,
+            "votes": 6
           },
           "rottenTomatoes": null
         },

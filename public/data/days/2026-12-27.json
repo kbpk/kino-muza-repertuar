@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-27",
-  "updatedAt": "2026-12-19T19:48:28.656Z",
+  "updatedAt": "2026-12-20T15:41:37.668Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "08",
+    "id": "07",
     "date": "27.12",
-    "now": "2026-12-19 20:47:15",
+    "now": "2026-12-20 16:40:42",
     "info": [],
     "repertoire": [
       {
@@ -46,7 +46,7 @@
             "id": "tt35511966",
             "url": "https://www.imdb.com/title/tt35511966/",
             "rating": 8.1,
-            "votes": 23990
+            "votes": 24312
           },
           "filmweb": {
             "id": "10099866",
@@ -55,7 +55,7 @@
               "Dramat historyczny"
             ],
             "rating": 7.7,
-            "votes": 1512
+            "votes": 1527
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/la_bola_negra",
@@ -111,7 +111,7 @@
             "id": "tt37363222",
             "url": "https://www.imdb.com/title/tt37363222/",
             "rating": 7.8,
-            "votes": 2807
+            "votes": 2833
           },
           "filmweb": {
             "id": "10112663",
@@ -120,7 +120,7 @@
               "Dramat"
             ],
             "rating": 7.8,
-            "votes": 192
+            "votes": 193
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/elsinore",

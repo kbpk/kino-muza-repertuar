@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-28",
-  "updatedAt": "2026-12-19T19:48:28.656Z",
+  "updatedAt": "2026-12-20T15:41:37.668Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "09",
+    "id": "08",
     "date": "28.12",
-    "now": "2026-12-19 20:47:15",
+    "now": "2026-12-20 16:40:43",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt0109830",
             "url": "https://www.imdb.com/title/tt0109830/",
             "rating": 8.8,
-            "votes": 2560559
+            "votes": 2560832
           },
           "filmweb": {
             "id": "998",
@@ -57,7 +57,7 @@
               "Komedia"
             ],
             "rating": 8.5,
-            "votes": 1052186
+            "votes": 1052263
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/forrest_gump",

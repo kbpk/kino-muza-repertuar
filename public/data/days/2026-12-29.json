@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "updatedAt": "2026-12-19T19:48:28.656Z",
+  "updatedAt": "2026-12-20T15:41:37.668Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "10",
+    "id": "09",
     "date": "29.12",
-    "now": "2026-12-19 20:47:28",
+    "now": "2026-12-20 16:40:44",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt0335266",
             "url": "https://www.imdb.com/title/tt0335266/",
             "rating": 7.7,
-            "votes": 538186
+            "votes": 538211
           },
           "filmweb": {
             "id": "104454",
@@ -57,7 +57,7 @@
               "Melodramat"
             ],
             "rating": 7.4,
-            "votes": 185997
+            "votes": 186010
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/lost_in_translation",
@@ -114,7 +114,7 @@
             "id": "tt0095675",
             "url": "https://www.imdb.com/title/tt0095675/",
             "rating": 7.5,
-            "votes": 51763
+            "votes": 51766
           },
           "filmweb": {
             "id": "6796",
@@ -124,7 +124,7 @@
               "Komedia"
             ],
             "rating": 7.5,
-            "votes": 18120
+            "votes": 18124
           },
           "rottenTomatoes": null
         },

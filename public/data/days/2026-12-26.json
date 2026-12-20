@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-26",
-  "updatedAt": "2026-12-19T19:48:28.656Z",
+  "updatedAt": "2026-12-20T15:41:37.668Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "07",
+    "id": "06",
     "date": "26.12",
-    "now": "2026-12-19 20:47:13",
+    "now": "2026-12-20 16:40:42",
     "info": [],
     "repertoire": [
       {
@@ -55,7 +55,7 @@
               "Melodramat"
             ],
             "rating": 7.4,
-            "votes": 948
+            "votes": 957
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/through_the_wall_2",
@@ -110,7 +110,7 @@
             "id": "tt35410859",
             "url": "https://www.imdb.com/title/tt35410859/",
             "rating": 7.4,
-            "votes": 15286
+            "votes": 15491
           },
           "filmweb": {
             "id": "10100686",
@@ -119,7 +119,7 @@
               "Dramat"
             ],
             "rating": 7.2,
-            "votes": 1775
+            "votes": 1785
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/fjord",

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "updatedAt": "2026-12-20T20:00:04.247Z",
+  "updatedAt": "2026-12-21T19:51:07.345Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "10",
+    "id": "09",
     "date": "30.12",
-    "now": "2026-12-20 20:58:42",
+    "now": "2026-12-21 20:47:45",
     "info": [],
     "repertoire": [
       {
@@ -41,26 +41,26 @@
         "shortDescription": "Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.",
         "genres": [
           "Dramat",
-          "Komedia",
-          "Świąteczny"
+          "Świąteczny",
+          "Komedia"
         ],
         "external": {
           "imdb": {
             "id": "tt14849194",
             "url": "https://www.imdb.com/title/tt14849194/",
             "rating": 7.9,
-            "votes": 279599
+            "votes": 279851
           },
           "filmweb": {
             "id": "10032689",
             "url": "https://www.filmweb.pl/film/Przesilenie+zimowe-2023-10032689",
             "genres": [
               "Dramat",
-              "Komedia",
-              "Świąteczny"
+              "Świąteczny",
+              "Komedia"
             ],
             "rating": 7.6,
-            "votes": 69782
+            "votes": 69857
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -115,7 +115,7 @@
             "id": "tt0125439",
             "url": "https://www.imdb.com/title/tt0125439/",
             "rating": 7.2,
-            "votes": 394685
+            "votes": 394773
           },
           "filmweb": {
             "id": "683",
@@ -124,7 +124,7 @@
               "Komedia rom."
             ],
             "rating": 7.1,
-            "votes": 188216
+            "votes": 188224
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/notting_hill",

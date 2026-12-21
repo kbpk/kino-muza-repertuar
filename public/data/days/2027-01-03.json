@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-03",
+  "updatedAt": "2026-12-21T19:51:07.345Z",
+  "source": "https://www.kinomuza.pl/repertoire/day/",
+  "day": {
+    "id": "13",
+    "date": "03.01",
+    "now": "2026-12-21 20:48:02",
+    "info": [],
+    "repertoire": [
+      {
+        "hour": "18:30",
+        "datetime": "2027-01-03 18:30:00",
+        "title": "Werwulf | pokaz z taśmy 35mm",
+        "originalTitle": "",
+        "director": "Robert Eggers",
+        "year": "2026",
+        "premiereDate": "2027-01-08",
+        "duration": "120",
+        "countries": "USA, Wielka Brytania",
+        "shortDesc": "<div class=\"filmPosterSection__posterWrapper\">\n<div class=\"filmPosterSection__poster \">\n<div class=\"filmPosterSection__posterCount\" data-poster-count=\"20\">W XIII-wiecznej Anglii tajemnicza istota przemierza spowite mgłą tereny, a lokalne legendy zaczynają przerażająco urzeczywistniać się na oczach mieszkańców.</div>\n</div>\n</div>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Robert Eggers <br>USA, Wielka Brytania <br>2026,120’",
+        "desc": "<div class=\"filmPosterSection__posterWrapper\">\n<div class=\"filmPosterSection__poster \">\n<div class=\"filmPosterSection__posterCount\" data-poster-count=\"20\">W XIII-wiecznej Anglii tajemnicza istota przemierza spowite mgłą tereny, a lokalne legendy zaczynają przerażająco urzeczywistniać się na oczach mieszkańców.</div>\n</div>\n</div>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/werwulf-pokaz-z-tasmy-35mm/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1041642#total",
+        "prePremier": true,
+        "tape35mm": true,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Werwulf | pokaz z taśmy 35mm",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/WERWULF-2-800x450.jpg",
+        "description": "W XIII-wiecznej Anglii tajemnicza istota przemierza spowite mgłą tereny, a lokalne legendy zaczynają przerażająco urzeczywistniać się na oczach mieszkańców.",
+        "shortDescription": "W XIII-wiecznej Anglii tajemnicza istota przemierza spowite mgłą tereny, a lokalne legendy zaczynają przerażająco urzeczywistniać się na oczach mieszkańców.",
+        "genres": [],
+        "external": {
+          "imdb": null,
+          "filmweb": null,
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/werwulf",
+            "title": "Werwulf",
+            "year": "2026",
+            "directors": [
+              "Robert Eggers"
+            ],
+            "criticsRating": null,
+            "criticsVotes": null,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Na początku stycznia do Kina Muza w Poznaniu trafi wyjątkowa kopia „Werwulfa” Roberta Eggersa – analogowa taśma 35 mm sprowadzona do Polski przez Studio Universal i dystrybutora filmu, United International Pictures (UIP).\n\nW XIII-wiecznej Anglii tajemnicza istota przemierza spowite mgłą tereny, a lokalne legendy zaczynają przerażająco urzeczywistniać się na oczach mieszkańców.\n\nNowy film Roberta Eggersa realizowany przez Focus Features.\n\nScenariusz do nowego filmu „Werwulf” Eggers pisze razem z islandzkim poetą i prozaikiem – Sjónem, który również był współautorem scenariusza do „Wikinga”. Akcja horroru będzie się toczyła w XIII Anglii.\n\nW rolach głownych zobaczymy : Aarona Taylora-Johnsona, Willema Daffoe, Lily Rose-Depp.\n\nZarówno Eggers, jak i Sjón będą producentami filmu, a Chris i Eleanor Columbus producentami wykonawczymi.",
+        "poster": "media/posters/5bbce23de3c43053ad5a.webp"
+      }
+    ]
+  }
+}

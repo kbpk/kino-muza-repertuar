@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-28",
-  "updatedAt": "2026-12-20T20:00:04.247Z",
+  "updatedAt": "2026-12-21T19:51:07.345Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "08",
+    "id": "07",
     "date": "28.12",
-    "now": "2026-12-20 20:58:22",
+    "now": "2026-12-21 20:47:45",
     "info": [],
     "repertoire": [
       {
@@ -39,25 +39,25 @@
         "description": "Nie trzeba być geniuszem, żeby przeżyć niezwykłe życie. Czasem wystarczy odwaga, by iść przed siebie, otwartość na świat i serce, które nie przestaje kochać.",
         "shortDescription": "Nie trzeba być geniuszem, żeby przeżyć niezwykłe życie. Czasem wystarczy odwaga, by iść przed siebie, otwartość na świat i serce, które nie przestaje kochać.",
         "genres": [
-          "Dramat",
-          "Komedia"
+          "Komedia",
+          "Dramat"
         ],
         "external": {
           "imdb": {
             "id": "tt0109830",
             "url": "https://www.imdb.com/title/tt0109830/",
             "rating": 8.8,
-            "votes": 2560832
+            "votes": 2561151
           },
           "filmweb": {
             "id": "998",
             "url": "https://www.filmweb.pl/film/Forrest+Gump-1994-998",
             "genres": [
-              "Dramat",
-              "Komedia"
+              "Komedia",
+              "Dramat"
             ],
             "rating": 8.5,
-            "votes": 1052263
+            "votes": 1052335
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/forrest_gump",

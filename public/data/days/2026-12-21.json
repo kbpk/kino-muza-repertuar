@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-21",
-  "updatedAt": "2026-12-20T20:00:04.247Z",
+  "updatedAt": "2026-12-21T19:51:07.345Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "01",
+    "id": "00",
     "date": "21.12",
-    "now": "2026-12-20 20:58:18",
+    "now": "2026-12-21 20:47:25",
     "info": [],
     "repertoire": [
       {
@@ -558,7 +558,7 @@
             "id": "tt31378509",
             "url": "https://www.imdb.com/title/tt31378509/",
             "rating": 7.9,
-            "votes": 46569
+            "votes": 60976
           },
           "filmweb": {
             "id": "10068059",
@@ -567,7 +567,7 @@
               "Sci-Fi"
             ],
             "rating": 7.1,
-            "votes": 11376
+            "votes": 14521
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -577,7 +577,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 309,
+            "criticsVotes": 322,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -616,25 +616,25 @@
         "description": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "shortDescription": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "genres": [
-          "Czarna komedia",
-          "Szpiegowski"
+          "Szpiegowski",
+          "Czarna komedia"
         ],
         "external": {
           "imdb": {
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 37242
+            "votes": 37491
           },
           "filmweb": {
             "id": "10075493",
             "url": "https://www.filmweb.pl/film/Dziki+Ko%C5%84+Dziewi%C4%99%C4%87-2026-10075493",
             "genres": [
-              "Czarna komedia",
-              "Szpiegowski"
+              "Szpiegowski",
+              "Czarna komedia"
             ],
             "rating": 8,
-            "votes": 9500
+            "votes": 9593
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -682,25 +682,25 @@
         "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "genres": [
-          "Komedia rom.",
-          "Fantasy"
+          "Fantasy",
+          "Komedia rom."
         ],
         "external": {
           "imdb": {
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 19842
+            "votes": 20164
           },
           "filmweb": {
             "id": "10108008",
             "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
             "genres": [
-              "Komedia rom.",
-              "Fantasy"
+              "Fantasy",
+              "Komedia rom."
             ],
-            "rating": 6.8,
-            "votes": 2363
+            "rating": 6.9,
+            "votes": 2558
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",

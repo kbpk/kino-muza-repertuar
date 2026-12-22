@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "updatedAt": "2026-12-21T19:51:07.345Z",
+  "updatedAt": "2026-12-22T17:32:18.877Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "10",
+    "id": "09",
     "date": "31.12",
-    "now": "2026-12-21 20:47:54",
+    "now": "2026-12-22 18:30:50",
     "info": [],
     "repertoire": [
       {
@@ -55,7 +55,7 @@
               "Dokumentalny"
             ],
             "rating": 7.6,
-            "votes": 251
+            "votes": 253
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/to_hold_a_mountain",
@@ -120,7 +120,7 @@
               "Dramat"
             ],
             "rating": 7.2,
-            "votes": 1805
+            "votes": 1815
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/fjord",
@@ -130,13 +130,13 @@
               "Cristian Mungiu"
             ],
             "criticsRating": null,
-            "criticsVotes": 181,
+            "criticsVotes": 182,
             "audienceRating": null,
             "audienceVotes": null
           }
         },
         "longDescription": "Nominowani do Oscara Renate Reinsve („Wartość sentymentalna”, „Backrooms. Bez wyjścia”) i Sebastian Stan („Wybraniec”, seria „Avengers”) w nagrodzonym Złotą Palmą w Cannes, trzymającym w napięciu dramacie o cienkiej granicy między troską a przemocą, rodzicielską miłością a władzą państwa. „Fiord” zelektryzował widzów na całym świecie, wywołując burzę emocji i gorącą debatę.\n\nMałżeństwo z piątką dzieci przyjeżdża do idyllicznego miasteczka nad norweskim fiordem z nadzieją na nowy początek. Choć szybko zaprzyjaźniają się z sąsiadami, ich surowy, oparty na religii styl życia wzbudza poruszenie wśród lokalnej społeczności. Zauważony przez nauczycielkę siniak na ciele jednej z córek uruchamia ciąg dramatycznych zdarzeń. W tej sprawie każdy musi opowiedzieć się po jednej ze stron. Gdzie przebiega granica między wychowaniem a przemocą? Co rzeczywiście jest najlepsze dla dzieci? Czy możliwe jest pogodzenie skrajnie różnych systemów wartości?\n\nReżyser Cristian Mungiu („4 miesiące, 3 tygodnie i 2 dni”) misternie łączy niepokojący thriller z pasjonującym dramatem sądowym i bierze na warsztat jeden z najbardziej zapalnych tematów dzisiejszej Europy: konflikt między państwem a rodziną. „Fiord” z niezwykłą precyzją odsłania kolejne warstwy sporu i każe widzom nieustannie kwestionować własne osądy. Nie ma tu prostego podziału na dobrych i złych, a racje każdej ze stron okazują się bardziej skomplikowane, niż mogłoby się wydawać. Stawiane przez reżysera pytania o wolność, odpowiedzialność i granice władzy dotyczą nas wszystkich. Bo kto ma decydować, według jakich zasad wolno nam żyć?",
-        "poster": "media/posters/3690f858041cc39a2e0d.webp"
+        "poster": "media/posters/747030e4a94ece09556b.webp"
       },
       {
         "hour": "15:15",
@@ -188,7 +188,7 @@
               "Komedia"
             ],
             "rating": 7.6,
-            "votes": 69857
+            "votes": 69912
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -252,7 +252,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1188
+            "votes": 1208
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -262,7 +262,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 176,
+            "criticsVotes": 180,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -316,7 +316,7 @@
               "Dramat historyczny"
             ],
             "rating": 7.7,
-            "votes": 1538
+            "votes": 1553
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/la_bola_negra",
@@ -393,7 +393,7 @@
               "Beth de Araújo"
             ],
             "criticsRating": null,
-            "criticsVotes": 177,
+            "criticsVotes": 178,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -448,8 +448,8 @@
               "Fantasy",
               "Komedia rom."
             ],
-            "rating": 6.9,
-            "votes": 2558
+            "rating": 6.8,
+            "votes": 2640
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -514,7 +514,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1188
+            "votes": 1208
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -524,7 +524,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 176,
+            "criticsVotes": 180,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -580,7 +580,7 @@
               "Dramat"
             ],
             "rating": 6.5,
-            "votes": 221
+            "votes": 222
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/ink_2026",
@@ -654,7 +654,7 @@
               "Simon Stone"
             ],
             "criticsRating": null,
-            "criticsVotes": 168,
+            "criticsVotes": 173,
             "audienceRating": null,
             "audienceVotes": null
           }

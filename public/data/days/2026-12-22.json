@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-22",
-  "updatedAt": "2026-12-21T19:51:07.345Z",
+  "updatedAt": "2026-12-22T17:32:18.877Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "01",
+    "id": "00",
     "date": "22.12",
-    "now": "2026-12-21 20:47:31",
+    "now": "2026-12-22 18:30:41",
     "info": [],
     "repertoire": [
       {
@@ -435,7 +435,7 @@
               "Komedia"
             ],
             "rating": 5.6,
-            "votes": 347
+            "votes": 363
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dracula_2025",
@@ -483,8 +483,8 @@
         "description": "Dwie nieznające się kobiety, aby uciec od problemów, postanawiają na święta zamienić się domami. Iris przeprowadza się do słonecznego Los Angeles, a Amanda wyjeżdża na zaśnieżoną angielską wieś.",
         "shortDescription": "Dwie nieznające się kobiety, aby uciec od problemów, postanawiają na święta zamienić się domami. Iris przeprowadza się do słonecznego Los Angeles, a Amanda wyjeżdża na zaśnieżoną angielską wieś.",
         "genres": [
-          "Komedia rom.",
-          "Świąteczny"
+          "Świąteczny",
+          "Komedia rom."
         ],
         "external": {
           "imdb": null,
@@ -492,11 +492,11 @@
             "id": "261979",
             "url": "https://www.filmweb.pl/film/Holiday-2006-261979",
             "genres": [
-              "Komedia rom.",
-              "Świąteczny"
+              "Świąteczny",
+              "Komedia rom."
             ],
             "rating": 7.2,
-            "votes": 215633
+            "votes": 215685
           },
           "rottenTomatoes": null
         },
@@ -549,7 +549,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1188
+            "votes": 1208
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -559,7 +559,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 176,
+            "criticsVotes": 180,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -617,7 +617,7 @@
               "Komedia"
             ],
             "rating": 7.6,
-            "votes": 69857
+            "votes": 69912
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -681,7 +681,7 @@
               "Sci-Fi"
             ],
             "rating": 7.1,
-            "votes": 14521
+            "votes": 16171
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -691,7 +691,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 322,
+            "criticsVotes": 335,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -746,8 +746,8 @@
               "Fantasy",
               "Komedia rom."
             ],
-            "rating": 6.9,
-            "votes": 2558
+            "rating": 6.8,
+            "votes": 2640
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",

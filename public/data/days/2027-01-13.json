@@ -1,14 +1,68 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-13",
-  "updatedAt": "2026-12-21T19:51:07.345Z",
+  "updatedAt": "2026-12-22T17:32:18.877Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "23",
+    "id": "22",
     "date": "13.01",
-    "now": "2026-12-21 20:48:29",
+    "now": "2026-12-22 18:31:03",
     "info": [],
     "repertoire": [
+      {
+        "hour": "15:00",
+        "datetime": "2027-01-13 15:00:00",
+        "title": "Tierra viva",
+        "originalTitle": "",
+        "director": "Blaise Grisson",
+        "year": "2026",
+        "premiereDate": "2026-12-04",
+        "duration": "97",
+        "countries": "Polska, Gwatemala",
+        "shortDesc": "<p>Intymna opowieść o żałobie, pamięci i bliskości, która przychodzi z nieoczekiwanej strony. Film balansuje na granicy fabuły i dokumentu.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl+en",
+        "age": "16",
+        "credits": "reż. Blaise Grisson <br>Polska, Gwatemala <br>2026,97’",
+        "desc": "<p>Intymna opowieść o żałobie, pamięci i bliskości, która przychodzi z nieoczekiwanej strony. Film balansuje na granicy fabuły i dokumentu.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/tierra-viva/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1039955#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Tierra viva",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/tera-2-800x450.jpg",
+        "cycle": "senior w muzie",
+        "description": "Intymna opowieść o żałobie, pamięci i bliskości, która przychodzi z nieoczekiwanej strony. Film balansuje na granicy fabuły i dokumentu.",
+        "shortDescription": "Intymna opowieść o żałobie, pamięci i bliskości, która przychodzi z nieoczekiwanej strony. Film balansuje na granicy fabuły i dokumentu.",
+        "genres": [
+          "Dramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt49567413",
+            "url": "https://www.imdb.com/title/tt49567413/",
+            "rating": 6.4,
+            "votes": 15
+          },
+          "filmweb": {
+            "id": "10094244",
+            "url": "https://www.filmweb.pl/film/Tierra+viva-2026-10094244",
+            "genres": [
+              "Dramat"
+            ],
+            "rating": 5.6,
+            "votes": 125
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "Marta, niegdyś sławna polska piosenkarka, przyjeżdża do Gwatemali po nagłej śmierci swojego syna, Daniela. Na lotnisku czeka na nią Marco, partner Daniela — mężczyzna, o którego istnieniu nigdy wcześniej nie słyszała. Wyruszają razem w podróż przez kraj, aby pochować Daniela, jednak między nimi narasta napięcie, kształtowane przez różnice kulturowe, przemilczane prawdy i nierozliczoną przeszłość. To, co początkowo jest walką o kontrolę, stopniowo przeradza się w nieoczekiwaną konfrontację z tym, kim byli — i kim nie potrafili być — dla Daniela.\n\nFilm opowiedziany jest w intymnym, niemal dokumentalnym stylu, pozostając blisko bohaterów przemierzających prawdziwe miejsca i spotykających realnych ludzi. Ważną rolę gra w nim muzyka – od przeszłości Marty jako piosenkarki po bardziej surowe i osobiste formy ekspresji, które pojawiają się podczas podróży.\n\nFilm dostępny z audiodeskrypcją lub lektorem. Skorzystaj bezpłatnie z aplikacji Kino Dostępne 2.0 w Twoim telefonie –  http://kinodostepne.pl",
+        "poster": "media/posters/850cdaa56a73fad26fe4.webp"
+      },
       {
         "hour": "18:00",
         "datetime": "2027-01-13 18:00:00",

@@ -1,14 +1,144 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "updatedAt": "2026-12-21T19:51:07.345Z",
+  "updatedAt": "2026-12-22T17:32:18.877Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "09",
+    "id": "08",
     "date": "30.12",
-    "now": "2026-12-21 20:47:45",
+    "now": "2026-12-22 18:30:50",
     "info": [],
     "repertoire": [
+      {
+        "hour": "14:15",
+        "datetime": "2026-12-30 14:15:00",
+        "title": "Dziki Koń Dziewięć",
+        "originalTitle": "Wild Horse Nine",
+        "director": "Martin McDonagh",
+        "year": "2026",
+        "premiereDate": "2026-11-17",
+        "duration": "118",
+        "countries": "Wielka Brytania, USA, Chile",
+        "shortDesc": "<p>To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Martin McDonagh <br>Wielka Brytania, USA, Chile <br>2026,118’",
+        "desc": "<p>To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/dziki-kon-dziewiec/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1042670#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Dziki Koń Dziewięć",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/dziki-kon-2-800x450.jpg",
+        "description": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
+        "shortDescription": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
+        "genres": [
+          "Szpiegowski",
+          "Czarna komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt15799564",
+            "url": "https://www.imdb.com/title/tt15799564/",
+            "rating": 8.1,
+            "votes": 37491
+          },
+          "filmweb": {
+            "id": "10075493",
+            "url": "https://www.filmweb.pl/film/Dziki+Ko%C5%84+Dziewi%C4%99%C4%87-2026-10075493",
+            "genres": [
+              "Szpiegowski",
+              "Czarna komedia"
+            ],
+            "rating": 8,
+            "votes": 9650
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
+            "title": "Wild Horse Nine",
+            "year": "2026",
+            "directors": [
+              "Martin McDonagh"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 288,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Film Martina McDonagha Dziki Koń Dziewięć  otrzymał aż 13 minut owacji na stojąco podczas swojej światowej premiery na Festiwalu Filmowym w Wenecji! Odtwórca głównej roli, 72-letni John Malkovich, ocierał łzy wzruszenia, gdy publiczność nie przestawała bić braw. Krytycy natychmiast okrzyknęli jego występ „rolą życia” i wróżą mu Oscara\n\nTo polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA (w tych rolach Malkovich i Sam Rockwell). Na krótko przed zamachem stanu w Chile w 1973 roku agenci CIA Chris i Lee zostają wysłani z Santiago na Wyspę Wielkanocną przez swoją szefową, MJ. W cieniu słynnych posągów wyspy wieloletni partnerzy muszą zmierzyć się z mroczną przeszłością i spiskami, które zaczynają wychodzić na jaw. Tymczasem nowa więź Chrisa z dwojgiem zbuntowanych studentów grozi tym, że pobyt wszystkich w tym odległym raju wymknie się spod kontroli.",
+        "poster": "media/posters/26ce6bd92d921ecc89ad.webp"
+      },
+      {
+        "hour": "14:15",
+        "datetime": "2026-12-30 14:15:00",
+        "title": "Debiut",
+        "originalTitle": "The Debut",
+        "director": "Jesse Eisenberg",
+        "year": "2026",
+        "premiereDate": "2026-12-25",
+        "duration": "105",
+        "countries": "USA",
+        "shortDesc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Jesse Eisenberg <br>USA <br>2026,105’",
+        "desc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/debiut/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1042692#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Debiut",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/debiut-3-800x450.jpg",
+        "description": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "shortDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "genres": [
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt34718200",
+            "url": "https://www.imdb.com/title/tt34718200/",
+            "rating": 7.7,
+            "votes": 2025
+          },
+          "filmweb": {
+            "id": "10127603",
+            "url": "https://www.filmweb.pl/film/Debiut-2026-10127603",
+            "genres": [
+              "Komedia"
+            ],
+            "rating": 7.1,
+            "votes": 1208
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/the_debut_2026",
+            "title": "The Debut (2026)",
+            "year": "2026",
+            "directors": [
+              "Jesse Eisenberg"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 180,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.\n\nZdobywczyni Oscara JULIANNE MOORE w porywającej komedii twórcy oscarowego „Prawdziwego bólu” JESSEGO EISENBERGA.\n\nWzruszająca, pełna ciepła komedia o tym, że na nowy początek nigdy nie jest za późno.\n\nMona odkąd pamięta jest panią domu, żoną i matką. Kropka. Na jej własne ambicje, plany i marzenia nigdy nie było miejsca ani czasu. Teraz, gdy dzieci dorosły, a mąż poświęca się karierze, Mona postanawia zaskoczyć wszystkich i zrealizować swoje wielkie marzenie: zagrać w teatrze. Gdy udaje jej się zdobyć rolę w lokalnym teatrze, ekscentryczny reżyser nie ukrywa, że wybrał ją nie ze względu na oszałamiający talent, którego nie posiada, ale dlatego, że była jedyną kandydatką. Mona wpada w szalony wir teatralnego życia, próbując odnaleźć się w tej kolorowej ekipie. Choć wydaje się, że pasuje tu jak pięść do nosa, to wkrótce zacznie traktować teatralną trupę jak własną rodzinę. Ale jak wiadomo z rodziną najlepiej wychodzi się na zdjęciach….",
+        "poster": "media/posters/db574d6a80581a9e05d4.webp"
+      },
       {
         "hour": "15:00",
         "datetime": "2026-12-30 15:00:00",
@@ -60,7 +190,7 @@
               "Komedia"
             ],
             "rating": 7.6,
-            "votes": 69857
+            "votes": 69912
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -77,6 +207,137 @@
         },
         "longDescription": "Nominowany do Oscara®, Paul Giamatti w roli nielubianego nauczyciela, Paula. Paul jest postrzegany przez uczniów, nauczycieli oraz dyrektora szkoły jako osoba pompatyczna i irytująca.\n\nZbliżają się święta Bożego Narodzenia w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu. Po kilku dniach zostaje tylko jeden uczeń – sprawiający kłopoty 15-latek o imieniu Angus (Dominic Sessa), któremu grozi wydalenie za fatalne zachowanie. Do Paula i Angusa dołącza kucharka Mary (Randolph) , której syn niedawno zginął w Wietnamie.\n\nTych troje bardzo różnych rozbitków tworzy nieprawdopodobną świąteczną rodzinę, która dzieli się komicznymi perypetiami podczas dwóch bardzo śnieżnych tygodni w Nowej Anglii. Prawdziwą podróżą okaże się to, jak pomagają sobie nawzajem zrozumieć, że nie są przywiązani do swojej przeszłości – mogą wybrać własną przyszłość.",
         "poster": "media/posters/23dc3b4de6ceabcc3721.webp"
+      },
+      {
+        "hour": "16:15",
+        "datetime": "2026-12-30 16:15:00",
+        "title": "Drakula",
+        "originalTitle": "Dracula",
+        "director": "Radu Jude",
+        "year": "2025",
+        "premiereDate": "2026-12-18",
+        "duration": "170",
+        "countries": "Rumunia, Austria, Luksemburg, Brazylia",
+        "shortDesc": "<p>Czarna komedia z elementami horroru i społecznym komentarzem. Reżyser po raz kolejny daje dowód swojej niezwykłej kreatywności i ukazuje historię Drakuli z całkiem nowej perspektywy.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Radu Jude <br>Rumunia, Austria, Luksemburg, Brazylia <br>2025,170’",
+        "desc": "<p>Czarna komedia z elementami horroru i społecznym komentarzem. Reżyser po raz kolejny daje dowód swojej niezwykłej kreatywności i ukazuje historię Drakuli z całkiem nowej perspektywy.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/drakula/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1042693#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Drakula",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/drakula-1-800x450.jpg",
+        "description": "Czarna komedia z elementami horroru i społecznym komentarzem. Reżyser po raz kolejny daje dowód swojej niezwykłej kreatywności i ukazuje historię Drakuli z całkiem nowej perspektywy.",
+        "shortDescription": "Czarna komedia z elementami horroru i społecznym komentarzem. Reżyser po raz kolejny daje dowód swojej niezwykłej kreatywności i ukazuje historię Drakuli z całkiem nowej perspektywy.",
+        "genres": [
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt31434030",
+            "url": "https://www.imdb.com/title/tt31434030/",
+            "rating": 6.2,
+            "votes": 50415
+          },
+          "filmweb": {
+            "id": "10069663",
+            "url": "https://www.filmweb.pl/film/Drakula-2025-10069663",
+            "genres": [
+              "Komedia"
+            ],
+            "rating": 5.6,
+            "votes": 363
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/dracula_2025",
+            "title": "Dracula (2025)",
+            "year": "2025",
+            "directors": [
+              "Radu Jude"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 45,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "„ Drakula ” Radu Jude łączy w sobie czarną komedię z elementami horroru i społecznym komentarzem. Reżyser po raz kolejny daje dowód swojej niezwykłej kreatywności i ukazuje historię Drakuli z całkiem nowej perspektywy.\n\nFilm stanowi hołd rumuńskiego reżysera dla amerykańskich twórców, takich jak Ed Wood, Andy Warhol czy filmowcy z grupy Fluxus.\n\nW swoim nowym filmie czołowy rumuński reżyser Radu Jude bierze na warsztat klasyczny mit o Drakuli, wielokrotnie przekładany już na język kina. Odchodzi przy tym od tradycyjnych interpretacji, nadając mu nowatorską i oryginalną formę. W tej rozgrywającej się we współczesnej Transylwanii wielowątkowej opowieści obok wampirów zobaczymy też zombie, pościgi samochodowe, nagość, dużo krwi oraz ob­razy generowane przez sztuczną inteligencję.",
+        "poster": "media/posters/b0ccd425128c322a61e1.webp"
+      },
+      {
+        "hour": "16:30",
+        "datetime": "2026-12-30 16:30:00",
+        "title": "Wiklinowy mąż",
+        "originalTitle": "Wicker",
+        "director": "Alex Huston Fischer, Eleanor Wilson",
+        "year": "2026",
+        "premiereDate": "2026-12-11",
+        "duration": "105",
+        "countries": "Australia, USA, Wielka Brytania",
+        "shortDesc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Alex Huston Fischer, Eleanor Wilson <br>Australia, USA, Wielka Brytania <br>2026,105’",
+        "desc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/wiklinowy-maz/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1042671#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Wiklinowy mąż",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/maz-2-800x450.jpg",
+        "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "genres": [
+          "Fantasy",
+          "Komedia rom."
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt29611136",
+            "url": "https://www.imdb.com/title/tt29611136/",
+            "rating": 7.2,
+            "votes": 20164
+          },
+          "filmweb": {
+            "id": "10108008",
+            "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
+            "genres": [
+              "Fantasy",
+              "Komedia rom."
+            ],
+            "rating": 6.8,
+            "votes": 2640
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/wicker",
+            "title": "Wicker",
+            "year": "2026",
+            "directors": [
+              "Alex Huston Fischer",
+              "Eleanor Wilson"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 225,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór. W tej wyjątkowej romantycznej opowieści, w której humor spotyka się z magią, a nieoczekiwane uczucie staje się siłą zdolną zmienić cały świat, spotkali się zdobywczyni Oscara za film „Faworyta” Olivia Colman oraz gwiazdy hitowych seriali: Alexander Skarsgård – „Sukcesja”, Peter Dinklage – „Gra o tron” i Elizabeth Debicki – „The Crown”.  Film twórczego duetu Alex Huston Fischer i Eleanor Wilson, oparty na kultowym opowiadaniu Ursuli Wills-Jones, zachwycił publiczność festiwalu w Sundance i oczarował krytyków (94% pozytywnych recenzji w serwisie Rotten Tomatoes).\n\nW niewielkiej nadmorskiej osadzie żyje samotna kobieta (Olivia Coleman), od lat wyśmiewana przez mieszkańców z powodu braku męża. Zmęczona ciągłymi docinkami, pewnego dnia postanawia zrobić wszystkim na przekór i zamawia u lokalnego koszykarza (Peter Dinklage) męża wyplecionego z wikliny. Ku zdumieniu całej społeczności wiklinowy mężczyzna (Aleksander Skarsgård) ożywa i okazuje się kimś znacznie bardziej niezwykłym, niż ktokolwiek mógł przypuszczać. Jego niezwykły urok wywołują wśród mieszkańców falę zazdrości, fascynacji i zamieszania, która zaczyna zagrażać skostniałemu porządkowi. Wkrótce bohaterka odkrywa, że największe cuda zdarzają się wtedy, gdy przestajemy przejmować się tym, czego oczekują od nas inni.",
+        "poster": "media/posters/5952d45dfdddb0d1c992.webp"
       },
       {
         "hour": "18:00",
@@ -141,6 +402,330 @@
         },
         "longDescription": "Co może się wydarzyć, kiedy jedna z największych gwiazd Hollywood przekroczy próg niewielkiej londyńskiej księgarni? Jak się okazuje – niemal wszystko. William Thacker (Hugh Grant) prowadzi niezbyt ekscytujące życie w jednej z najbardziej urokliwych dzielnic Londynu. Anna Scott (Julia Roberts) jest światowej sławy aktorką, której twarz zdobi okładki magazynów i kinowe plakaty. Dzieli ich właściwie wszystko, a jednak przypadkowe spotkanie staje się początkiem uczucia, które wymyka się zarówno zdrowemu rozsądkowi, jak i regułom świata wielkich gwiazd. Tylko czy miłość może przetrwać zderzenie dwóch tak różnych rzeczywistości?\n\n„Notting Hill” to jedna z najbardziej lubianych komedii romantycznych wszech czasów – połączenie błyskotliwego brytyjskiego humoru, niezapomnianych dialogów i bohaterów, których nie sposób nie polubić. Bo kto powiedział, że wielka miłość zdarza się tylko w filmach?\n\nOrganizator: Stowarzyszenie Kin Studyjnych\n\nAutorka plakatu: Kasia Kaffka\n\nPartnerzy: SpoilerMaster, Pełna sala, Kino gorzkie, Filmawka, MEK, Wydawnictwo Czarne",
         "poster": "media/posters/ddca95d134ef5accbf57.webp"
+      },
+      {
+        "hour": "18:30",
+        "datetime": "2026-12-30 18:30:00",
+        "title": "Sekrety i kłamstwa",
+        "originalTitle": "Secrets & Lies",
+        "director": "Mike Leigh",
+        "year": "1996",
+        "premiereDate": "",
+        "duration": "142",
+        "countries": "Wielka Brytania, Francja",
+        "shortDesc": "<p>Cynthia pracuje w fabryce i spędza dni na kłótniach ze swą zgorzkniałą córką. Jej brat Maurice przeżywa gorzki kryzys małżeński, zarazem namawiając klientów swego zakładu fotograficznego do jak najszerszego uśmiechu.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Mike Leigh <br>Wielka Brytania, Francja <br>1996,142’",
+        "desc": "<p>Cynthia pracuje w fabryce i spędza dni na kłótniach ze swą zgorzkniałą córką. Jej brat Maurice przeżywa gorzki kryzys małżeński, zarazem namawiając klientów swego zakładu fotograficznego do jak najszerszego uśmiechu.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/sekrety-i-klamstwa/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1042672#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Sekrety i kłamstwa",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/2sekrety-i-kla-800x450.jpg",
+        "event": "Pokaz specjalny",
+        "description": "Cynthia pracuje w fabryce i spędza dni na kłótniach ze swą zgorzkniałą córką. Jej brat Maurice przeżywa gorzki kryzys małżeński, zarazem namawiając klientów swego zakładu fotograficznego do jak najszerszego uśmiechu.",
+        "shortDescription": "Cynthia pracuje w fabryce i spędza dni na kłótniach ze swą zgorzkniałą córką. Jej brat Maurice przeżywa gorzki kryzys małżeński, zarazem namawiając klientów swego zakładu fotograficznego do jak najszerszego uśmiechu.",
+        "genres": [
+          "Dramat",
+          "Komedia obycz."
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt0117589",
+            "url": "https://www.imdb.com/title/tt0117589/",
+            "rating": 8,
+            "votes": 51388
+          },
+          "filmweb": {
+            "id": "701",
+            "url": "https://www.filmweb.pl/film/Sekrety+i+k%C5%82amstwa-1996-701",
+            "genres": [
+              "Dramat",
+              "Komedia obycz."
+            ],
+            "rating": 7.8,
+            "votes": 10109
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/secrets_and_lies",
+            "title": "Secrets & Lies",
+            "year": "1996",
+            "directors": [
+              "Mike Leigh"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 42,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Cynthia (Brenda Blethyn) pracuje w fabryce i spędza dni na kłótniach ze swą zgorzkniałą córką. Jej brat Maurice (Timothy Spall) przeżywa gorzki kryzys małżeński, zarazem namawiając klientów swego zakładu fotograficznego do jak najszerszego uśmiechu. Hortense (Marianne Jean-Baptiste) to młoda, dobrze zarabiająca okulistka, która po pogrzebie przybranych rodziców decyduje się na odważne odkrywanie własnych korzeni…\n\nBohaterowie „Sekretów i kłamstw” Mike’a Leigh wydają się poruszać po zupełnie odrębnych orbitach. Każde z nich ma swój sekret, swoje kłamstwo, swoją codzienną zgryzotę. Ale w miarę jak Leigh snuje swoją mistrzowską opowieść — nagrodzoną Złotą Palmą na Festiwalu w Cannes w 1996 roku — okazuje się, że wszyscy ci ludzie są sobie bliżsi, niż można było się spodziewać, a granica między łzami smutki i śmiechu możne zostać przełamana. Wystarczy tylko się spotkać i spojrzeć sobie w oczy.\n\n„Sekrety i kłamstwa” to arcydzieło Mike’a Leigh, jednego z najwybitniejszych twórców kina brytyjskiego. Urodzony w 1943 roku w rodzinie żydowskiej z tradycjami medycznymi, Leigh pasjonował się teatrem, a zwłaszcza delikatną dramaturgią codzienności w wydaniu Antona Czechowa. Rozwinął własną metodę pracy teatralnej, opartą na rozbudowanej improwizacji z aktorami, którzy odkrywają swe postaci w miarę pracy i wspólnie z reżyserem tworzą dramaturgię spektaklu. Od 1973 roku Leigh realizował filmy telewizyjne dla BBC. Wiele z nich, takie jak choćby „Nuts in May” z 1976 roku, są uważane za arcydzieła realizacji TV. W 1980 roku zrealizował konwulsyjnie śmiesznych „Dorosłych” („Grown-Ups”), w których popisową rolę nieznośnej, ale i przejmująco bezbronnej siostry głównej bohaterki zagrała Brenda Blethyn.\n\nPo 16 latach Leigh obsadził Brendę Blethyn ponownie, dając jej rolę życia właśnia jako Cynthii w „Sekretach i kłamstwach”. Jak napisał o niej Jerzy Płażewski w relacji z Cannes 1996, z której aktorka wyjechała z Nagrodą Aktorską: „Blethyn wirtuozersko śmieje się przez łzy”. Jej Cynthia to kobieta z klasy robotniczej, której codzienna gorycz ulega przełamaniu po poznaniu kobiety zupełnie różnej, jaką jest odnosząca sukcesy Hortense. Ich niespodziewana bliskość jest sercem tego filmu — zarówno Blethyn, jak i grająca Hortense Marianne Jean-Baptiste otrzymały za swe role nominacje do Oscara.\n\nFilm Leigh po premierze został dosłownie obsypany nagrodami: pięć Oscarowych nominacji (poza aktorkami nominowano go jako Najlepszy Film, a także za Najlepszą Reżyserię i Najlepszy Scenariusz). Zdjęcia Dicka Pope otrzymały Złotą Żabę na Camerimage. W Cannes doceniło film także Jury Ekumeniczne, a brytyjskie BAFTY doceniły „Sekrety i kłamstwa” za rolę Blethyn i jako Film Roku.\n\nDla miłośnika całej twórczości Leigh „Sekrety i kłamstwa” zawierają sporo ujmujących Easter Eggów: większość aktorów, którzy pojawiają się w kilkusekundowych scenkach w studio fotograficznym Maurice’a, to twarze znane z wcześniejszych realizacji Mike’a Leigh: zarówno teatralnych, jak i telewizyjnych i filmowych.\n\nFilm do dziś urzeka jako ponadczasowa, kipiąca od emocji opowieść o rodzinie, leczeniu ran i o nagłym wybuchu wszystkiego, o czym się nie mówi i co wypiera się przez lata i dekady. Oczyszczająca moc opowieści Leigh nie osłabła. Jak to ujął w swej relacji canneńskiej Tadeusz Sobolewski:\n\n„Z ludzkich twarzy powstaje tu gorzko-komiczny mikrodramat. (…) Ludzka rodzina zaczyna żyć własnym życiem. (…) Oglądamy teatrzyk rodzinnego życia. Mimo bliskości wszyscy tu noszą deformujące maski, obwiniają się o coś, zastygają w grymasie wzajemnych pretensji. Ich twarze mówią: jestem zraniony, potrzebuję twoich uczuć, ale nie zbliżaj się do mnie! Prowadzą nieustanną „grę w zadowolenie” i pragną dobrze wypaść (…)”.\n\nWarto dodać, że najnowszy film Mike’a Leigh, „Tender Loving Care”, poświęcony ośrodkowi osób dla osób starszych, został niedawno nagrodzony Złotą Muszlą na Festiwalu w San Sebastian, a w 2024 roku premierę miała „Niewygodna prawda” Leigh, z poruszającą rolą główną Marianne Jean-Baptiste, która zagrała dokładne przeciwieństwo Hortense: kobietę zapiekłą w goryczy i agresji, która potrafi wyłącznie ranić.",
+        "poster": "media/posters/52bb7886dc29580eb1cb.webp"
+      },
+      {
+        "hour": "19:15",
+        "datetime": "2026-12-30 19:15:00",
+        "title": "Debiut",
+        "originalTitle": "The Debut",
+        "director": "Jesse Eisenberg",
+        "year": "2026",
+        "premiereDate": "2026-12-25",
+        "duration": "105",
+        "countries": "USA",
+        "shortDesc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Jesse Eisenberg <br>USA <br>2026,105’",
+        "desc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/debiut/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1042694#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Debiut",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/debiut-3-800x450.jpg",
+        "description": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "shortDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "genres": [
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt34718200",
+            "url": "https://www.imdb.com/title/tt34718200/",
+            "rating": 7.7,
+            "votes": 2025
+          },
+          "filmweb": {
+            "id": "10127603",
+            "url": "https://www.filmweb.pl/film/Debiut-2026-10127603",
+            "genres": [
+              "Komedia"
+            ],
+            "rating": 7.1,
+            "votes": 1208
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/the_debut_2026",
+            "title": "The Debut (2026)",
+            "year": "2026",
+            "directors": [
+              "Jesse Eisenberg"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 180,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.\n\nZdobywczyni Oscara JULIANNE MOORE w porywającej komedii twórcy oscarowego „Prawdziwego bólu” JESSEGO EISENBERGA.\n\nWzruszająca, pełna ciepła komedia o tym, że na nowy początek nigdy nie jest za późno.\n\nMona odkąd pamięta jest panią domu, żoną i matką. Kropka. Na jej własne ambicje, plany i marzenia nigdy nie było miejsca ani czasu. Teraz, gdy dzieci dorosły, a mąż poświęca się karierze, Mona postanawia zaskoczyć wszystkich i zrealizować swoje wielkie marzenie: zagrać w teatrze. Gdy udaje jej się zdobyć rolę w lokalnym teatrze, ekscentryczny reżyser nie ukrywa, że wybrał ją nie ze względu na oszałamiający talent, którego nie posiada, ale dlatego, że była jedyną kandydatką. Mona wpada w szalony wir teatralnego życia, próbując odnaleźć się w tej kolorowej ekipie. Choć wydaje się, że pasuje tu jak pięść do nosa, to wkrótce zacznie traktować teatralną trupę jak własną rodzinę. Ale jak wiadomo z rodziną najlepiej wychodzi się na zdjęciach….",
+        "poster": "media/posters/db574d6a80581a9e05d4.webp"
+      },
+      {
+        "hour": "20:30",
+        "datetime": "2026-12-30 20:30:00",
+        "title": "Diuna: Część Trzecia",
+        "originalTitle": "Dune: Part Three",
+        "director": "Denis Villeneuve",
+        "year": "2026",
+        "premiereDate": "2026-12-16",
+        "duration": "150",
+        "countries": "USA",
+        "shortDesc": "<p>Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Denis Villeneuve <br>USA <br>2026,150’",
+        "desc": "<p>Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/diuna-czesc-trzecia/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1042650#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Diuna: Część Trzecia",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/diuna3-3-800x450.jpg",
+        "description": "Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.",
+        "shortDescription": "Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji.",
+        "genres": [
+          "Sci-Fi"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt31378509",
+            "url": "https://www.imdb.com/title/tt31378509/",
+            "rating": 7.9,
+            "votes": 60976
+          },
+          "filmweb": {
+            "id": "10068059",
+            "url": "https://www.filmweb.pl/film/Diuna%3A+Cz%C4%99%C5%9B%C4%87+trzecia-2026-10068059",
+            "genres": [
+              "Sci-Fi"
+            ],
+            "rating": 7.1,
+            "votes": 16171
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/dune_part_three",
+            "title": "Dune: Part Three",
+            "year": "2026",
+            "directors": [
+              "Denis Villeneuve"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 335,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Część trzecia rozgrywa się prawie 20 lat po tym, jak Paul Atryda przejął władzę w Imperium. Teraz, jako bezwzględny Imperator, musi stawić czoło konsekwencjom swoich decyzji. Wracają dawni sojusznicy, pojawiają się nowe, potworne zagrożenia, a za każdym rogiem czai się zdrada. Paul, nawiedzany wizjami upadku Imperium i powrotu dawnej ukochanej, zostaje wciągnięty we wszechogarniający spisek z Chani w roli głównej. Kiedy bunt się nasila, a wrogowie nadciągają, Paul musi zmierzyć się z prawdziwą ceną władzy i losu tych, których kocha najbardziej.",
+        "poster": "media/posters/a988a2376c690ba4e2c2.webp"
+      },
+      {
+        "hour": "21:00",
+        "datetime": "2026-12-30 21:00:00",
+        "title": "Debiut",
+        "originalTitle": "The Debut",
+        "director": "Jesse Eisenberg",
+        "year": "2026",
+        "premiereDate": "2026-12-25",
+        "duration": "105",
+        "countries": "USA",
+        "shortDesc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Jesse Eisenberg <br>USA <br>2026,105’",
+        "desc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/debiut/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1042673#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Debiut",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/debiut-3-800x450.jpg",
+        "description": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "shortDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "genres": [
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt34718200",
+            "url": "https://www.imdb.com/title/tt34718200/",
+            "rating": 7.7,
+            "votes": 2025
+          },
+          "filmweb": {
+            "id": "10127603",
+            "url": "https://www.filmweb.pl/film/Debiut-2026-10127603",
+            "genres": [
+              "Komedia"
+            ],
+            "rating": 7.1,
+            "votes": 1208
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/the_debut_2026",
+            "title": "The Debut (2026)",
+            "year": "2026",
+            "directors": [
+              "Jesse Eisenberg"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 180,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.\n\nZdobywczyni Oscara JULIANNE MOORE w porywającej komedii twórcy oscarowego „Prawdziwego bólu” JESSEGO EISENBERGA.\n\nWzruszająca, pełna ciepła komedia o tym, że na nowy początek nigdy nie jest za późno.\n\nMona odkąd pamięta jest panią domu, żoną i matką. Kropka. Na jej własne ambicje, plany i marzenia nigdy nie było miejsca ani czasu. Teraz, gdy dzieci dorosły, a mąż poświęca się karierze, Mona postanawia zaskoczyć wszystkich i zrealizować swoje wielkie marzenie: zagrać w teatrze. Gdy udaje jej się zdobyć rolę w lokalnym teatrze, ekscentryczny reżyser nie ukrywa, że wybrał ją nie ze względu na oszałamiający talent, którego nie posiada, ale dlatego, że była jedyną kandydatką. Mona wpada w szalony wir teatralnego życia, próbując odnaleźć się w tej kolorowej ekipie. Choć wydaje się, że pasuje tu jak pięść do nosa, to wkrótce zacznie traktować teatralną trupę jak własną rodzinę. Ale jak wiadomo z rodziną najlepiej wychodzi się na zdjęciach….",
+        "poster": "media/posters/db574d6a80581a9e05d4.webp"
+      },
+      {
+        "hour": "21:15",
+        "datetime": "2026-12-30 21:15:00",
+        "title": "Córki góry",
+        "originalTitle": "To Hold a Mountain",
+        "director": "Biljana Tutorov, Petar Glomazić",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "105",
+        "countries": "Serbia, Francja, Czarnogóra, Słowenia, Chorwacja ",
+        "shortDesc": "<p>Gara i jej córka Nada żyją w rytmie natury, podtrzymując pasterską tradycję w Czarnogórze. Gdy rząd planuje utworzyć w pobliżu ich góry poligon wojskowy, kobiety stają wobec zagrożenia utraty ziemi. To intymna opowieść o oporze, więzi i kobiecej sile.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl+en",
+        "age": "16",
+        "credits": "reż. Biljana Tutorov, Petar Glomazić  <br>Serbia, Francja, Czarnogóra, Słowenia, Chorwacja  <br>2026,105’",
+        "desc": "<p>Gara i jej córka Nada żyją w rytmie natury, podtrzymując pasterską tradycję w Czarnogórze. Gdy rząd planuje utworzyć w pobliżu ich góry poligon wojskowy, kobiety stają wobec zagrożenia utraty ziemi. To intymna opowieść o oporze, więzi i kobiecej sile.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/corki-gory/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1042695#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Córki góry",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/03/to-hold-a-mountain-stills-0-2868487-800x450.png",
+        "description": "Gara i jej córka Nada żyją w rytmie natury, podtrzymując pasterską tradycję w Czarnogórze. Gdy rząd planuje utworzyć w pobliżu ich góry poligon wojskowy, kobiety stają wobec zagrożenia utraty ziemi. To intymna opowieść o oporze, więzi i kobiecej sile.",
+        "shortDescription": "Gara i jej córka Nada żyją w rytmie natury, podtrzymując pasterską tradycję w Czarnogórze. Gdy rząd planuje utworzyć w pobliżu ich góry poligon wojskowy, kobiety stają wobec zagrożenia utraty ziemi. To intymna opowieść o oporze, więzi i kobiecej sile.",
+        "genres": [
+          "Dokumentalny"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt39150043",
+            "url": "https://www.imdb.com/title/tt39150043/",
+            "rating": 7.6,
+            "votes": 226
+          },
+          "filmweb": {
+            "id": "10111401",
+            "url": "https://www.filmweb.pl/film/C%C3%B3rki+g%C3%B3ry-2026-10111401",
+            "genres": [
+              "Dokumentalny"
+            ],
+            "rating": 7.6,
+            "votes": 253
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/to_hold_a_mountain",
+            "title": "To Hold a Mountain",
+            "year": "2026",
+            "directors": [
+              "Biljana Tutorov",
+              "Petar Glomazić"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 27,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "W najwyższych partiach płaskowyżu Sinjajevina w Czarnogórze Gara i jej trzynastoletnia córka Nada co roku powracają na rodzinne pastwiska. W rytmie wyznaczanym przez naturę podtrzymują kruchą ciągłość tradycji i pamięci. Wypasają zwierzęta, zbierają zioła i żyją w bliskości z górą, którą nazywają „Matką”. Ten porządek zostaje zachwiany, gdy rząd ogłasza plany utworzenia na tym terenie poligonu wojskowego wspieranego przez NATO. W obliczu zagrożenia Gara wyrasta na liderkę lokalnej społeczności, stając się twarzą oporu wobec militaryzacji krajobrazu. Film splata perspektywę ekologicznej refleksji z intymnym portretem relacji matki i córki. Dzięki uważnej obserwacji tworzy opowieść o więzi z miejscem, kobiecej sile i wytrwałości wobec współczesnych form dominacji.",
+        "poster": "media/posters/e74de628ea5bef4ebc01.webp"
       }
     ]
   }

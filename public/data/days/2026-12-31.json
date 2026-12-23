@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "updatedAt": "2026-12-22T17:32:18.877Z",
+  "updatedAt": "2026-12-23T17:14:05.289Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "09",
+    "id": "08",
     "date": "31.12",
-    "now": "2026-12-22 18:30:50",
+    "now": "2026-12-23 18:12:31",
     "info": [],
     "repertoire": [
       {
@@ -46,7 +46,7 @@
             "id": "tt39150043",
             "url": "https://www.imdb.com/title/tt39150043/",
             "rating": 7.6,
-            "votes": 226
+            "votes": 229
           },
           "filmweb": {
             "id": "10111401",
@@ -55,7 +55,7 @@
               "Dokumentalny"
             ],
             "rating": 7.6,
-            "votes": 253
+            "votes": 255
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/to_hold_a_mountain",
@@ -111,7 +111,7 @@
             "id": "tt35410859",
             "url": "https://www.imdb.com/title/tt35410859/",
             "rating": 7.4,
-            "votes": 15773
+            "votes": 16211
           },
           "filmweb": {
             "id": "10100686",
@@ -120,7 +120,7 @@
               "Dramat"
             ],
             "rating": 7.2,
-            "votes": 1815
+            "votes": 1827
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/fjord",
@@ -177,7 +177,7 @@
             "id": "tt14849194",
             "url": "https://www.imdb.com/title/tt14849194/",
             "rating": 7.9,
-            "votes": 279851
+            "votes": 280304
           },
           "filmweb": {
             "id": "10032689",
@@ -188,7 +188,7 @@
               "Komedia"
             ],
             "rating": 7.6,
-            "votes": 69912
+            "votes": 69957
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -243,7 +243,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.7,
-            "votes": 2025
+            "votes": 2129
           },
           "filmweb": {
             "id": "10127603",
@@ -252,7 +252,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1208
+            "votes": 1221
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -262,7 +262,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 180,
+            "criticsVotes": 189,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -289,7 +289,7 @@
         "hall": "1",
         "movieLink": "https://www.kinomuza.pl/movie/czarna-kula/",
         "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1039897#total",
-        "prePremier": false,
+        "prePremier": true,
         "tape35mm": false,
         "ad": false,
         "deaf": false,
@@ -297,6 +297,7 @@
         "ticketHalfPrice": "",
         "alt": "Czarna kula",
         "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/Czarna-kula_04-800x450.jpg",
+        "event": "Sylwestrowe Pokazy Przedpremierowe",
         "description": "Prowadzona w trzech planach czasowych opowieść — od republikańskiej Hiszpanii lat 30., przez okres wojny domowej w 1937 roku, po współczesną Hiszpanię roku 2017 — splata losy trzech bohaterów w refleksję nad miłością, tożsamością i pamięcią.",
         "shortDescription": "Prowadzona w trzech planach czasowych opowieść — od republikańskiej Hiszpanii lat 30., przez okres wojny domowej w 1937 roku, po współczesną Hiszpanię roku 2017 — splata losy trzech bohaterów w refleksję nad miłością, tożsamością i pamięcią.",
         "genres": [
@@ -307,7 +308,7 @@
             "id": "tt35511966",
             "url": "https://www.imdb.com/title/tt35511966/",
             "rating": 8,
-            "votes": 24724
+            "votes": 25421
           },
           "filmweb": {
             "id": "10099866",
@@ -316,7 +317,7 @@
               "Dramat historyczny"
             ],
             "rating": 7.7,
-            "votes": 1553
+            "votes": 1567
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/la_bola_negra",
@@ -362,6 +363,7 @@
         "ticketHalfPrice": "",
         "alt": "Josephine",
         "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/JOSEPHINE-zdjęcie-800x450.jpg",
+        "event": "Sylwestrowe Pokazy Przedpremierowe",
         "description": "Ośmioletnia Josephine staje się świadkiem brutalnego przestępstwa. Jej rodzice muszą zdecydować, czy córka powinna zeznawać w procesie sprawcy.",
         "shortDescription": "Ośmioletnia Josephine staje się świadkiem brutalnego przestępstwa. Jej rodzice muszą zdecydować, czy córka powinna zeznawać w procesie sprawcy.",
         "genres": [
@@ -373,7 +375,7 @@
             "id": "tt32321285",
             "url": "https://www.imdb.com/title/tt32321285/",
             "rating": 8,
-            "votes": 2811
+            "votes": 2852
           },
           "filmweb": {
             "id": "10108035",
@@ -383,7 +385,7 @@
               "Psychologiczny"
             ],
             "rating": 7.6,
-            "votes": 922
+            "votes": 925
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/josephine",
@@ -439,7 +441,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 20164
+            "votes": 20610
           },
           "filmweb": {
             "id": "10108008",
@@ -448,8 +450,8 @@
               "Fantasy",
               "Komedia rom."
             ],
-            "rating": 6.8,
-            "votes": 2640
+            "rating": 6.9,
+            "votes": 2725
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -505,7 +507,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.7,
-            "votes": 2025
+            "votes": 2129
           },
           "filmweb": {
             "id": "10127603",
@@ -514,7 +516,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1208
+            "votes": 1221
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -524,7 +526,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 180,
+            "criticsVotes": 189,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -551,7 +553,7 @@
         "hall": "2",
         "movieLink": "https://www.kinomuza.pl/movie/tabloid/",
         "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1039906#total",
-        "prePremier": false,
+        "prePremier": true,
         "tape35mm": false,
         "ad": false,
         "deaf": false,
@@ -559,6 +561,7 @@
         "ticketHalfPrice": "",
         "alt": "Tabloid",
         "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/tabloit-2-800x450.jpg",
+        "event": "Sylwestrowe Pokazy Przedpremierowe",
         "description": "Rok 1969. Ambitny wydawca Rupert Murdoch przejmuje brytyjski dziennik „The Sun” i powierza jego prowadzenie bezkompromisowemu redaktorowi Larry&#8217;emu Lambowi.",
         "shortDescription": "Rok 1969. Ambitny wydawca Rupert Murdoch przejmuje brytyjski dziennik „The Sun” i powierza jego prowadzenie bezkompromisowemu redaktorowi Larry&#8217;emu Lambowi.",
         "genres": [
@@ -570,7 +573,7 @@
             "id": "tt37967547",
             "url": "https://www.imdb.com/title/tt37967547/",
             "rating": 6.9,
-            "votes": 1480
+            "votes": 1517
           },
           "filmweb": {
             "id": "10100972",
@@ -580,7 +583,7 @@
               "Dramat"
             ],
             "rating": 6.5,
-            "votes": 222
+            "votes": 224
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/ink_2026",
@@ -590,7 +593,7 @@
               "Danny Boyle"
             ],
             "criticsRating": null,
-            "criticsVotes": 122,
+            "criticsVotes": 125,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -617,7 +620,7 @@
         "hall": "1",
         "movieLink": "https://www.kinomuza.pl/movie/ostatni-hamlet/",
         "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1039907#total",
-        "prePremier": false,
+        "prePremier": true,
         "tape35mm": false,
         "ad": false,
         "deaf": false,
@@ -625,6 +628,7 @@
         "ticketHalfPrice": "",
         "alt": "Ostatni Hamlet",
         "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/ostatni-h-2-800x450.jpg",
+        "event": "Sylwestrowe Pokazy Przedpremierowe",
         "description": "Londyn, przełom lat 80, Ian nieoczekiwanie dostaje propozycję roli Hamleta na scenie prestiżowego National Theatre. Znajdujący się u szczytu kariery aktor mierzy się jednocześnie z osobistym dramatem, który może przekreślić jego plany i marzenia &#8211; dowiaduje się, że zachorował na AIDS.",
         "shortDescription": "Londyn, przełom lat 80, Ian nieoczekiwanie dostaje propozycję roli Hamleta na scenie prestiżowego National Theatre. Znajdujący się u szczytu kariery aktor mierzy się jednocześnie z osobistym dramatem, który może przekreślić jego plany i marzenia &#8211; dowiaduje się, że zachorował na AIDS.",
         "genres": [
@@ -635,7 +639,7 @@
             "id": "tt37363222",
             "url": "https://www.imdb.com/title/tt37363222/",
             "rating": 7.8,
-            "votes": 2867
+            "votes": 2936
           },
           "filmweb": {
             "id": "10112663",
@@ -644,7 +648,7 @@
               "Dramat"
             ],
             "rating": 7.8,
-            "votes": 194
+            "votes": 195
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/elsinore",

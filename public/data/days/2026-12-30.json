@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "updatedAt": "2026-12-22T17:32:18.877Z",
+  "updatedAt": "2026-12-23T17:14:05.289Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "08",
+    "id": "07",
     "date": "30.12",
-    "now": "2026-12-22 18:30:50",
+    "now": "2026-12-23 18:12:33",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 37491
+            "votes": 37913
           },
           "filmweb": {
             "id": "10075493",
@@ -57,7 +57,7 @@
               "Czarna komedia"
             ],
             "rating": 8,
-            "votes": 9650
+            "votes": 9710
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -112,7 +112,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.7,
-            "votes": 2025
+            "votes": 2129
           },
           "filmweb": {
             "id": "10127603",
@@ -121,7 +121,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1208
+            "votes": 1221
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -131,7 +131,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 180,
+            "criticsVotes": 189,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -179,7 +179,7 @@
             "id": "tt14849194",
             "url": "https://www.imdb.com/title/tt14849194/",
             "rating": 7.9,
-            "votes": 279851
+            "votes": 280304
           },
           "filmweb": {
             "id": "10032689",
@@ -190,7 +190,7 @@
               "Komedia"
             ],
             "rating": 7.6,
-            "votes": 69912
+            "votes": 69957
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -245,7 +245,7 @@
             "id": "tt31434030",
             "url": "https://www.imdb.com/title/tt31434030/",
             "rating": 6.2,
-            "votes": 50415
+            "votes": 50521
           },
           "filmweb": {
             "id": "10069663",
@@ -254,7 +254,7 @@
               "Komedia"
             ],
             "rating": 5.6,
-            "votes": 363
+            "votes": 372
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dracula_2025",
@@ -310,7 +310,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 20164
+            "votes": 20610
           },
           "filmweb": {
             "id": "10108008",
@@ -319,8 +319,8 @@
               "Fantasy",
               "Komedia rom."
             ],
-            "rating": 6.8,
-            "votes": 2640
+            "rating": 6.9,
+            "votes": 2725
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -366,6 +366,7 @@
         "ticketHalfPrice": "",
         "alt": "Notting Hill",
         "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/NHILL_00902-800x450.jpg",
+        "event": "PRZEGLĄD FILMOWY",
         "description": "Co może się wydarzyć, kiedy jedna z największych gwiazd Hollywood przekroczy próg niewielkiej londyńskiej księgarni? Jak się okazuje – niemal wszystko.",
         "shortDescription": "Co może się wydarzyć, kiedy jedna z największych gwiazd Hollywood przekroczy próg niewielkiej londyńskiej księgarni? Jak się okazuje – niemal wszystko.",
         "genres": [
@@ -376,7 +377,7 @@
             "id": "tt0125439",
             "url": "https://www.imdb.com/title/tt0125439/",
             "rating": 7.2,
-            "votes": 394773
+            "votes": 394891
           },
           "filmweb": {
             "id": "683",
@@ -385,7 +386,7 @@
               "Komedia rom."
             ],
             "rating": 7.1,
-            "votes": 188224
+            "votes": 188232
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/notting_hill",
@@ -442,7 +443,7 @@
             "id": "tt0117589",
             "url": "https://www.imdb.com/title/tt0117589/",
             "rating": 8,
-            "votes": 51388
+            "votes": 51397
           },
           "filmweb": {
             "id": "701",
@@ -452,7 +453,7 @@
               "Komedia obycz."
             ],
             "rating": 7.8,
-            "votes": 10109
+            "votes": 10112
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/secrets_and_lies",
@@ -507,7 +508,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.7,
-            "votes": 2025
+            "votes": 2129
           },
           "filmweb": {
             "id": "10127603",
@@ -516,7 +517,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1208
+            "votes": 1221
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -526,7 +527,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 180,
+            "criticsVotes": 189,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -570,8 +571,8 @@
           "imdb": {
             "id": "tt31378509",
             "url": "https://www.imdb.com/title/tt31378509/",
-            "rating": 7.9,
-            "votes": 60976
+            "rating": 7.8,
+            "votes": 83008
           },
           "filmweb": {
             "id": "10068059",
@@ -580,7 +581,7 @@
               "Sci-Fi"
             ],
             "rating": 7.1,
-            "votes": 16171
+            "votes": 17311
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -590,7 +591,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 335,
+            "criticsVotes": 348,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -635,7 +636,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.7,
-            "votes": 2025
+            "votes": 2129
           },
           "filmweb": {
             "id": "10127603",
@@ -644,7 +645,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1208
+            "votes": 1221
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -654,7 +655,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 180,
+            "criticsVotes": 189,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -699,7 +700,7 @@
             "id": "tt39150043",
             "url": "https://www.imdb.com/title/tt39150043/",
             "rating": 7.6,
-            "votes": 226
+            "votes": 229
           },
           "filmweb": {
             "id": "10111401",
@@ -708,7 +709,7 @@
               "Dokumentalny"
             ],
             "rating": 7.6,
-            "votes": 253
+            "votes": 255
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/to_hold_a_mountain",

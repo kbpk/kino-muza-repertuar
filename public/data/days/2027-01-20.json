@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-20",
-  "updatedAt": "2026-12-22T17:32:18.877Z",
+  "updatedAt": "2026-12-23T17:14:05.289Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "29",
+    "id": "28",
     "date": "20.01",
-    "now": "2026-12-22 18:31:40",
+    "now": "2026-12-23 18:13:23",
     "info": [],
     "repertoire": [
       {
@@ -48,7 +48,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 20164
+            "votes": 20610
           },
           "filmweb": {
             "id": "10108008",
@@ -57,8 +57,8 @@
               "Fantasy",
               "Komedia rom."
             ],
-            "rating": 6.8,
-            "votes": 2640
+            "rating": 6.9,
+            "votes": 2725
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -115,11 +115,11 @@
             "id": "tt32433627",
             "url": "https://www.imdb.com/title/tt32433627/",
             "rating": 6.8,
-            "votes": 1774
+            "votes": 1779
           },
           "filmweb": {
             "id": "10093251",
-            "url": "https://www.filmweb.pl/film/22+Bahnen-2025-10093251",
+            "url": "https://www.filmweb.pl/film/22+d%C5%82ugo%C5%9Bci-2025-10093251",
             "genres": [
               "Dramat",
               "Komedia"
@@ -173,7 +173,7 @@
               "Robert Eggers"
             ],
             "criticsRating": null,
-            "criticsVotes": null,
+            "criticsVotes": 85,
             "audienceRating": null,
             "audienceVotes": null
           }

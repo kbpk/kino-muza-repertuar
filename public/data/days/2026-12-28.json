@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-28",
-  "updatedAt": "2026-12-23T17:14:05.289Z",
+  "updatedAt": "2026-12-24T17:14:15.884Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "05",
+    "id": "04",
     "date": "28.12",
-    "now": "2026-12-23 18:12:30",
+    "now": "2026-12-24 18:13:10",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 20610
+            "votes": 20728
           },
           "filmweb": {
             "id": "10108008",
@@ -57,7 +57,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 2725
+            "votes": 2801
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -113,7 +113,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.7,
-            "votes": 2129
+            "votes": 2164
           },
           "filmweb": {
             "id": "10127603",
@@ -122,7 +122,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1221
+            "votes": 1227
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -132,7 +132,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 189,
+            "criticsVotes": 195,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -178,7 +178,7 @@
             "id": "tt21151342",
             "url": "https://www.imdb.com/title/tt21151342/",
             "rating": 5.7,
-            "votes": 116
+            "votes": 117
           },
           "filmweb": {
             "id": "10015384",
@@ -188,7 +188,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 3554
+            "votes": 3575
           },
           "rottenTomatoes": null
         },
@@ -232,7 +232,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.7,
-            "votes": 2129
+            "votes": 2164
           },
           "filmweb": {
             "id": "10127603",
@@ -241,7 +241,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1221
+            "votes": 1227
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -251,7 +251,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 189,
+            "criticsVotes": 195,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -297,7 +297,7 @@
             "id": "tt36932751",
             "url": "https://www.imdb.com/title/tt36932751/",
             "rating": 6.2,
-            "votes": 390
+            "votes": 391
           },
           "filmweb": {
             "id": "10111691",
@@ -307,7 +307,7 @@
               "Komedia"
             ],
             "rating": 6.3,
-            "votes": 171
+            "votes": 174
           },
           "rottenTomatoes": null
         },
@@ -344,25 +344,25 @@
         "description": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "shortDescription": "To polityczny thriller z czarnym humorem. Fabuła opowiada o dwóch agentach CIA.",
         "genres": [
-          "Szpiegowski",
-          "Czarna komedia"
+          "Czarna komedia",
+          "Szpiegowski"
         ],
         "external": {
           "imdb": {
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 37913
+            "votes": 38050
           },
           "filmweb": {
             "id": "10075493",
             "url": "https://www.filmweb.pl/film/Dziki+Ko%C5%84+Dziewi%C4%99%C4%87-2026-10075493",
             "genres": [
-              "Szpiegowski",
-              "Czarna komedia"
+              "Czarna komedia",
+              "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 9710
+            "votes": 9764
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -419,7 +419,7 @@
             "id": "tt0109830",
             "url": "https://www.imdb.com/title/tt0109830/",
             "rating": 8.8,
-            "votes": 2561756
+            "votes": 2561842
           },
           "filmweb": {
             "id": "998",
@@ -429,7 +429,7 @@
               "Komedia"
             ],
             "rating": 8.5,
-            "votes": 1052458
+            "votes": 1052527
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/forrest_gump",
@@ -484,7 +484,7 @@
             "id": "tt31434030",
             "url": "https://www.imdb.com/title/tt31434030/",
             "rating": 6.2,
-            "votes": 50521
+            "votes": 50548
           },
           "filmweb": {
             "id": "10069663",
@@ -493,7 +493,7 @@
               "Komedia"
             ],
             "rating": 5.6,
-            "votes": 372
+            "votes": 387
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dracula_2025",
@@ -548,7 +548,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.7,
-            "votes": 2129
+            "votes": 2164
           },
           "filmweb": {
             "id": "10127603",
@@ -557,7 +557,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1221
+            "votes": 1227
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -567,7 +567,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 189,
+            "criticsVotes": 195,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -612,7 +612,7 @@
             "id": "tt31378509",
             "url": "https://www.imdb.com/title/tt31378509/",
             "rating": 7.8,
-            "votes": 83008
+            "votes": 88665
           },
           "filmweb": {
             "id": "10068059",
@@ -621,7 +621,7 @@
               "Sci-Fi"
             ],
             "rating": 7.1,
-            "votes": 17311
+            "votes": 18818
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -631,7 +631,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 348,
+            "criticsVotes": 353,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -677,7 +677,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 20610
+            "votes": 20728
           },
           "filmweb": {
             "id": "10108008",
@@ -687,7 +687,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 2725
+            "votes": 2801
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -744,7 +744,7 @@
             "id": "tt39150043",
             "url": "https://www.imdb.com/title/tt39150043/",
             "rating": 7.6,
-            "votes": 229
+            "votes": 231
           },
           "filmweb": {
             "id": "10111401",
@@ -753,7 +753,7 @@
               "Dokumentalny"
             ],
             "rating": 7.6,
-            "votes": 255
+            "votes": 257
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/to_hold_a_mountain",

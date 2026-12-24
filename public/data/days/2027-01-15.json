@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-15",
-  "updatedAt": "2026-12-23T17:14:05.289Z",
+  "updatedAt": "2026-12-24T17:14:15.884Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "23",
+    "id": "22",
     "date": "15.01",
-    "now": "2026-12-23 18:12:54",
+    "now": "2026-12-24 18:13:34",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt38805050",
             "url": "https://www.imdb.com/title/tt38805050/",
             "rating": 6.5,
-            "votes": 476
+            "votes": 477
           },
           "filmweb": {
             "id": "10120979",
@@ -56,8 +56,8 @@
               "Dramat",
               "Historyczny"
             ],
-            "rating": 5.7,
-            "votes": 18
+            "rating": 5.9,
+            "votes": 20
           },
           "rottenTomatoes": null
         },
@@ -105,7 +105,7 @@
               "Robert Eggers"
             ],
             "criticsRating": null,
-            "criticsVotes": 85,
+            "criticsVotes": 120,
             "audienceRating": null,
             "audienceVotes": null
           }

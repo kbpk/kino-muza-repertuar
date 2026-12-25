@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-26",
-  "updatedAt": "2026-12-24T17:14:15.884Z",
+  "updatedAt": "2026-12-25T17:13:14.981Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "02",
+    "id": "01",
     "date": "26.12",
-    "now": "2026-12-24 18:13:06",
+    "now": "2026-12-25 18:12:29",
     "info": [],
     "repertoire": [
       {
@@ -61,7 +61,7 @@
               "Świąteczny"
             ],
             "rating": 6.3,
-            "votes": 61
+            "votes": 62
           },
           "rottenTomatoes": null
         },
@@ -98,9 +98,9 @@
         "description": "Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.",
         "shortDescription": "Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.",
         "genres": [
-          "Świąteczny",
+          "Komedia",
           "Dramat",
-          "Komedia"
+          "Świąteczny"
         ],
         "external": {
           "imdb": {
@@ -113,12 +113,12 @@
             "id": "10032689",
             "url": "https://www.filmweb.pl/film/Przesilenie+zimowe-2023-10032689",
             "genres": [
-              "Świąteczny",
+              "Komedia",
               "Dramat",
-              "Komedia"
+              "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 70037
+            "votes": 70115
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -184,7 +184,7 @@
               "Komedia"
             ],
             "rating": 6.3,
-            "votes": 174
+            "votes": 176
           },
           "rottenTomatoes": null
         },
@@ -237,7 +237,7 @@
               "Melodramat"
             ],
             "rating": 7.4,
-            "votes": 995
+            "votes": 996
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/through_the_wall_2",
@@ -300,8 +300,8 @@
             "genres": [
               "Dokumentalny"
             ],
-            "rating": 7.6,
-            "votes": 257
+            "rating": 7.5,
+            "votes": 261
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/to_hold_a_mountain",
@@ -312,7 +312,7 @@
               "Petar Glomazić"
             ],
             "criticsRating": null,
-            "criticsVotes": 27,
+            "criticsVotes": 28,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -368,7 +368,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 2801
+            "votes": 2833
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -433,7 +433,7 @@
               "Dramat"
             ],
             "rating": 7.2,
-            "votes": 1844
+            "votes": 1854
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/fjord",
@@ -497,7 +497,7 @@
               "Komedia"
             ],
             "rating": 5.6,
-            "votes": 387
+            "votes": 388
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dracula_2025",
@@ -561,7 +561,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1227
+            "votes": 1240
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -571,7 +571,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 195,
+            "criticsVotes": 206,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -625,7 +625,7 @@
               "Sci-Fi"
             ],
             "rating": 7.1,
-            "votes": 18818
+            "votes": 19386
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -635,7 +635,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 353,
+            "criticsVotes": 357,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -689,7 +689,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1227
+            "votes": 1240
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -699,7 +699,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 195,
+            "criticsVotes": 206,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -755,7 +755,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 9764
+            "votes": 9795
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",

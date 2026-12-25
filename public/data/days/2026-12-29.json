@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "updatedAt": "2026-12-24T17:14:15.884Z",
+  "updatedAt": "2026-12-25T17:13:14.981Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "05",
+    "id": "04",
     "date": "29.12",
-    "now": "2026-12-24 18:13:10",
+    "now": "2026-12-25 18:12:33",
     "info": [],
     "repertoire": [
       {
@@ -54,8 +54,8 @@
             "genres": [
               "Dokumentalny"
             ],
-            "rating": 7.6,
-            "votes": 257
+            "rating": 7.5,
+            "votes": 261
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/to_hold_a_mountain",
@@ -66,7 +66,7 @@
               "Petar Glomazić"
             ],
             "criticsRating": null,
-            "criticsVotes": 27,
+            "criticsVotes": 28,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -122,7 +122,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 3575
+            "votes": 3582
           },
           "rottenTomatoes": null
         },
@@ -175,7 +175,7 @@
               "Sci-Fi"
             ],
             "rating": 7.1,
-            "votes": 18818
+            "votes": 19386
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -185,7 +185,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 353,
+            "criticsVotes": 357,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -239,7 +239,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1227
+            "votes": 1240
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -249,7 +249,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 195,
+            "criticsVotes": 206,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -305,7 +305,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 2801
+            "votes": 2833
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -373,7 +373,7 @@
               "Melodramat"
             ],
             "rating": 7.4,
-            "votes": 186052
+            "votes": 186062
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/lost_in_translation",
@@ -439,7 +439,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 2801
+            "votes": 2833
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -504,7 +504,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1227
+            "votes": 1240
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -514,7 +514,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 195,
+            "criticsVotes": 206,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -571,7 +571,7 @@
               "Komedia"
             ],
             "rating": 7.5,
-            "votes": 18132
+            "votes": 18133
           },
           "rottenTomatoes": null
         },
@@ -624,7 +624,7 @@
               "Komedia"
             ],
             "rating": 5.6,
-            "votes": 387
+            "votes": 388
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dracula_2025",
@@ -690,7 +690,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 9764
+            "votes": 9795
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",

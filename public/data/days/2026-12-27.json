@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-27",
-  "updatedAt": "2026-12-24T17:14:15.884Z",
+  "updatedAt": "2026-12-25T17:13:14.981Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "03",
+    "id": "02",
     "date": "27.12",
-    "now": "2026-12-24 18:13:07",
+    "now": "2026-12-25 18:12:32",
     "info": [],
     "repertoire": [
       {
@@ -97,9 +97,9 @@
         "shortDescription": "Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata.",
         "genres": [
           "Animacja",
+          "Komedia",
           "Familijny",
-          "Przygodowy",
-          "Komedia"
+          "Przygodowy"
         ],
         "external": {
           "imdb": {
@@ -113,12 +113,12 @@
             "url": "https://www.filmweb.pl/film/Asteriks+i+Obeliks%3A+Kr%C3%B3lestwo+Nubii-2026-10053410",
             "genres": [
               "Animacja",
+              "Komedia",
               "Familijny",
-              "Przygodowy",
-              "Komedia"
+              "Przygodowy"
             ],
             "rating": 6.5,
-            "votes": 731
+            "votes": 737
           },
           "rottenTomatoes": null
         },
@@ -177,7 +177,7 @@
               "Świąteczny"
             ],
             "rating": 6.3,
-            "votes": 61
+            "votes": 62
           },
           "rottenTomatoes": null
         },
@@ -230,7 +230,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1227
+            "votes": 1240
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -240,7 +240,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 195,
+            "criticsVotes": 206,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -293,8 +293,8 @@
             "genres": [
               "Dokumentalny"
             ],
-            "rating": 7.6,
-            "votes": 257
+            "rating": 7.5,
+            "votes": 261
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/to_hold_a_mountain",
@@ -305,7 +305,7 @@
               "Petar Glomazić"
             ],
             "criticsRating": null,
-            "criticsVotes": 27,
+            "criticsVotes": 28,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -343,9 +343,9 @@
         "description": "Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.",
         "shortDescription": "Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.",
         "genres": [
-          "Świąteczny",
+          "Komedia",
           "Dramat",
-          "Komedia"
+          "Świąteczny"
         ],
         "external": {
           "imdb": {
@@ -358,12 +358,12 @@
             "id": "10032689",
             "url": "https://www.filmweb.pl/film/Przesilenie+zimowe-2023-10032689",
             "genres": [
-              "Świąteczny",
+              "Komedia",
               "Dramat",
-              "Komedia"
+              "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 70037
+            "votes": 70115
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -427,7 +427,7 @@
               "Dramat historyczny"
             ],
             "rating": 7.7,
-            "votes": 1572
+            "votes": 1576
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/la_bola_negra",
@@ -444,7 +444,7 @@
           }
         },
         "longDescription": "W 1932 roku Carlos pragnie znaleźć swoje miejsce w męskim świecie i sprawić, by surowy ojciec był z niego dumny. W 1937 roku, w ogniu hiszpańskiej wojny domowej, młody żołnierz Sebastián dostaje rozkaz pilnowania rannego jeńca. W 2017 roku skłócony z matką Alberto próbuje rozwikłać rodzinną tajemnicę. Trzech mężczyzn, trzy linie czasowe. Ich historie w nieoczywisty sposób splata zaginiony rękopis Federica Garcíi Lorki. Razem tworzą przejmującą opowieść o tęsknocie, bliskości i życiu, którego nie wolno było przeżyć.",
-        "poster": "media/posters/d732d338efb3ca3e6d1c.webp"
+        "poster": "media/posters/0d5daf286abc1c6ab244.webp"
       },
       {
         "hour": "16:00",
@@ -492,7 +492,7 @@
               "Komedia"
             ],
             "rating": 5.6,
-            "votes": 387
+            "votes": 388
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dracula_2025",
@@ -556,7 +556,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1227
+            "votes": 1240
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -566,7 +566,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 195,
+            "criticsVotes": 206,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -620,7 +620,7 @@
               "Dramat"
             ],
             "rating": 7.8,
-            "votes": 195
+            "votes": 196
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/elsinore",
@@ -630,7 +630,7 @@
               "Simon Stone"
             ],
             "criticsRating": null,
-            "criticsVotes": 173,
+            "criticsVotes": 174,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -686,7 +686,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 9764
+            "votes": 9795
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -752,7 +752,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 2801
+            "votes": 2833
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -817,7 +817,7 @@
               "Sci-Fi"
             ],
             "rating": 7.1,
-            "votes": 18818
+            "votes": 19386
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -827,7 +827,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 353,
+            "criticsVotes": 357,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -881,7 +881,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1227
+            "votes": 1240
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -891,7 +891,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 195,
+            "criticsVotes": 206,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -947,7 +947,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 2801
+            "votes": 2833
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",

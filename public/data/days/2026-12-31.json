@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "updatedAt": "2026-12-24T17:14:15.884Z",
+  "updatedAt": "2026-12-25T17:13:14.981Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "07",
+    "id": "06",
     "date": "31.12",
-    "now": "2026-12-24 18:13:15",
+    "now": "2026-12-25 18:12:33",
     "info": [],
     "repertoire": [
       {
@@ -54,8 +54,8 @@
             "genres": [
               "Dokumentalny"
             ],
-            "rating": 7.6,
-            "votes": 257
+            "rating": 7.5,
+            "votes": 261
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/to_hold_a_mountain",
@@ -66,7 +66,7 @@
               "Petar Glomazić"
             ],
             "criticsRating": null,
-            "criticsVotes": 27,
+            "criticsVotes": 28,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -120,7 +120,7 @@
               "Dramat"
             ],
             "rating": 7.2,
-            "votes": 1844
+            "votes": 1854
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/fjord",
@@ -168,9 +168,9 @@
         "description": "Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.",
         "shortDescription": "Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.",
         "genres": [
-          "Świąteczny",
+          "Komedia",
           "Dramat",
-          "Komedia"
+          "Świąteczny"
         ],
         "external": {
           "imdb": {
@@ -183,12 +183,12 @@
             "id": "10032689",
             "url": "https://www.filmweb.pl/film/Przesilenie+zimowe-2023-10032689",
             "genres": [
-              "Świąteczny",
+              "Komedia",
               "Dramat",
-              "Komedia"
+              "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 70037
+            "votes": 70115
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -252,7 +252,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1227
+            "votes": 1240
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -262,7 +262,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 195,
+            "criticsVotes": 206,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -317,7 +317,7 @@
               "Dramat historyczny"
             ],
             "rating": 7.7,
-            "votes": 1572
+            "votes": 1576
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/la_bola_negra",
@@ -334,7 +334,7 @@
           }
         },
         "longDescription": "W 1932 roku Carlos pragnie znaleźć swoje miejsce w męskim świecie i sprawić, by surowy ojciec był z niego dumny. W 1937 roku, w ogniu hiszpańskiej wojny domowej, młody żołnierz Sebastián dostaje rozkaz pilnowania rannego jeńca. W 2017 roku skłócony z matką Alberto próbuje rozwikłać rodzinną tajemnicę. Trzech mężczyzn, trzy linie czasowe. Ich historie w nieoczywisty sposób splata zaginiony rękopis Federica Garcíi Lorki. Razem tworzą przejmującą opowieść o tęsknocie, bliskości i życiu, którego nie wolno było przeżyć.",
-        "poster": "media/posters/d732d338efb3ca3e6d1c.webp"
+        "poster": "media/posters/0d5daf286abc1c6ab244.webp"
       },
       {
         "hour": "17:45",
@@ -385,7 +385,7 @@
               "Psychologiczny"
             ],
             "rating": 7.6,
-            "votes": 929
+            "votes": 931
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/josephine",
@@ -451,7 +451,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 2801
+            "votes": 2833
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -516,7 +516,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1227
+            "votes": 1240
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -526,7 +526,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 195,
+            "criticsVotes": 206,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -593,7 +593,7 @@
               "Danny Boyle"
             ],
             "criticsRating": null,
-            "criticsVotes": 127,
+            "criticsVotes": 128,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -648,7 +648,7 @@
               "Dramat"
             ],
             "rating": 7.8,
-            "votes": 195
+            "votes": 196
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/elsinore",
@@ -658,7 +658,7 @@
               "Simon Stone"
             ],
             "criticsRating": null,
-            "criticsVotes": 173,
+            "criticsVotes": 174,
             "audienceRating": null,
             "audienceVotes": null
           }

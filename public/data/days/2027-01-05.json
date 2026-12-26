@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-05",
-  "updatedAt": "2026-12-25T17:13:14.981Z",
+  "updatedAt": "2026-12-26T16:19:12.156Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "11",
+    "id": "10",
     "date": "05.01",
-    "now": "2026-12-25 18:12:34",
+    "now": "2026-12-26 17:18:10",
     "info": [],
     "repertoire": [
       {
@@ -40,22 +40,22 @@
         "description": "W zamierzchłych czasach, kiedy światem rządziły pradawne bóstwa, dzielny Ator miał jedno przyziemne marzenie – poślubić własną siostrę. Ojciec szczęśliwie wyjawia mu, że jest adoptowany, można więc wyprawić wesele. Sielankę przerywają jednak wyznawcy kultu pająka, którzy porywają pannę młodą.",
         "shortDescription": "W zamierzchłych czasach, kiedy światem rządziły pradawne bóstwa, dzielny Ator miał jedno przyziemne marzenie – poślubić własną siostrę. Ojciec szczęśliwie wyjawia mu, że jest adoptowany, można więc wyprawić wesele. Sielankę przerywają jednak wyznawcy kultu pająka, którzy porywają pannę młodą.",
         "genres": [
-          "Fantasy",
-          "Przygodowy"
+          "Przygodowy",
+          "Fantasy"
         ],
         "external": {
           "imdb": {
             "id": "tt0085183",
             "url": "https://www.imdb.com/title/tt0085183/",
             "rating": 3.3,
-            "votes": 3340
+            "votes": 3342
           },
           "filmweb": {
             "id": "94534",
             "url": "https://www.filmweb.pl/film/Ator+-+Walcz%C4%85cy+Orze%C5%82-1982-94534",
             "genres": [
-              "Fantasy",
-              "Przygodowy"
+              "Przygodowy",
+              "Fantasy"
             ],
             "rating": 3.8,
             "votes": 140

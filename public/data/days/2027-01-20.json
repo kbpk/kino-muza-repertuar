@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-20",
-  "updatedAt": "2026-12-25T17:13:14.981Z",
+  "updatedAt": "2026-12-26T16:19:12.156Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "26",
+    "id": "25",
     "date": "20.01",
-    "now": "2026-12-25 18:12:52",
+    "now": "2026-12-26 17:18:39",
     "info": [],
     "repertoire": [
       {
@@ -48,7 +48,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 20728
+            "votes": 21223
           },
           "filmweb": {
             "id": "10108008",
@@ -58,7 +58,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 2833
+            "votes": 2883
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -115,7 +115,7 @@
             "id": "tt32433627",
             "url": "https://www.imdb.com/title/tt32433627/",
             "rating": 6.8,
-            "votes": 1779
+            "votes": 1782
           },
           "filmweb": {
             "id": "10093251",
@@ -173,7 +173,7 @@
               "Robert Eggers"
             ],
             "criticsRating": null,
-            "criticsVotes": 141,
+            "criticsVotes": 146,
             "audienceRating": null,
             "audienceVotes": null
           }

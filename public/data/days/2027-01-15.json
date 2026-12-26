@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-15",
-  "updatedAt": "2026-12-25T17:13:14.981Z",
+  "updatedAt": "2026-12-26T16:19:12.156Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "21",
+    "id": "20",
     "date": "15.01",
-    "now": "2026-12-25 18:12:46",
+    "now": "2026-12-26 17:18:28",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt38805050",
             "url": "https://www.imdb.com/title/tt38805050/",
             "rating": 6.5,
-            "votes": 477
+            "votes": 483
           },
           "filmweb": {
             "id": "10120979",
@@ -105,7 +105,7 @@
               "Robert Eggers"
             ],
             "criticsRating": null,
-            "criticsVotes": 141,
+            "criticsVotes": 146,
             "audienceRating": null,
             "audienceVotes": null
           }

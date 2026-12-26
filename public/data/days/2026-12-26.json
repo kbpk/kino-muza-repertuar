@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-26",
-  "updatedAt": "2026-12-25T17:13:14.981Z",
+  "updatedAt": "2026-12-26T16:19:12.156Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "01",
+    "id": "00",
     "date": "26.12",
-    "now": "2026-12-25 18:12:29",
+    "now": "2026-12-26 17:17:57",
     "info": [],
     "repertoire": [
       {
@@ -358,7 +358,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 20728
+            "votes": 21223
           },
           "filmweb": {
             "id": "10108008",
@@ -368,7 +368,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 2833
+            "votes": 2883
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -424,7 +424,7 @@
             "id": "tt35410859",
             "url": "https://www.imdb.com/title/tt35410859/",
             "rating": 7.4,
-            "votes": 16330
+            "votes": 16781
           },
           "filmweb": {
             "id": "10100686",
@@ -433,7 +433,7 @@
               "Dramat"
             ],
             "rating": 7.2,
-            "votes": 1854
+            "votes": 1878
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/fjord",
@@ -488,7 +488,7 @@
             "id": "tt31434030",
             "url": "https://www.imdb.com/title/tt31434030/",
             "rating": 6.2,
-            "votes": 50548
+            "votes": 50644
           },
           "filmweb": {
             "id": "10069663",
@@ -497,7 +497,7 @@
               "Komedia"
             ],
             "rating": 5.6,
-            "votes": 388
+            "votes": 391
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dracula_2025",
@@ -552,7 +552,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.7,
-            "votes": 2164
+            "votes": 2552
           },
           "filmweb": {
             "id": "10127603",
@@ -561,7 +561,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1240
+            "votes": 1342
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -571,7 +571,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 206,
+            "criticsVotes": 207,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -616,7 +616,7 @@
             "id": "tt31378509",
             "url": "https://www.imdb.com/title/tt31378509/",
             "rating": 7.8,
-            "votes": 88665
+            "votes": 105188
           },
           "filmweb": {
             "id": "10068059",
@@ -625,7 +625,7 @@
               "Sci-Fi"
             ],
             "rating": 7.1,
-            "votes": 19386
+            "votes": 20355
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -680,7 +680,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.7,
-            "votes": 2164
+            "votes": 2552
           },
           "filmweb": {
             "id": "10127603",
@@ -689,7 +689,7 @@
               "Komedia"
             ],
             "rating": 7.1,
-            "votes": 1240
+            "votes": 1342
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -699,7 +699,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 206,
+            "criticsVotes": 207,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -745,7 +745,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 38050
+            "votes": 38516
           },
           "filmweb": {
             "id": "10075493",
@@ -755,7 +755,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 9795
+            "votes": 9835
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",

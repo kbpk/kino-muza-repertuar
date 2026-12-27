@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-16",
-  "updatedAt": "2026-12-26T20:30:22.885Z",
+  "updatedAt": "2026-12-27T16:56:43.771Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "21",
+    "id": "20",
     "date": "16.01",
-    "now": "2026-12-26 21:29:04",
+    "now": "2026-12-27 17:56:07",
     "info": [],
     "repertoire": [
       {
@@ -50,7 +50,7 @@
               "Robert Eggers"
             ],
             "criticsRating": null,
-            "criticsVotes": 146,
+            "criticsVotes": 151,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -92,8 +92,8 @@
           "imdb": {
             "id": "tt43548654",
             "url": "https://www.imdb.com/title/tt43548654/",
-            "rating": 6.4,
-            "votes": 38
+            "rating": 6.5,
+            "votes": 39
           },
           "filmweb": null,
           "rottenTomatoes": null

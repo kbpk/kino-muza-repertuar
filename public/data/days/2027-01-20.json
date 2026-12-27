@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-20",
-  "updatedAt": "2026-12-26T20:30:22.885Z",
+  "updatedAt": "2026-12-27T16:56:43.771Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "25",
+    "id": "24",
     "date": "20.01",
-    "now": "2026-12-26 21:30:21",
+    "now": "2026-12-27 17:56:14",
     "info": [],
     "repertoire": [
       {
@@ -48,7 +48,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 21223
+            "votes": 21508
           },
           "filmweb": {
             "id": "10108008",
@@ -58,7 +58,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 2883
+            "votes": 2946
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -107,22 +107,22 @@
         "description": "Żyjąc w ciągłej niepewności, uzdolniona Tilda musi podjąć trudną decyzję: czy ubiegać się o miejsce na studiach doktoranckich w Berlinie? Decyzję tę podejmuje nie tylko jako młoda studentka, ale także jedyna osoba, na której może polegać jej młodsza siostra.",
         "shortDescription": "Żyjąc w ciągłej niepewności, uzdolniona Tilda musi podjąć trudną decyzję: czy ubiegać się o miejsce na studiach doktoranckich w Berlinie? Decyzję tę podejmuje nie tylko jako młoda studentka, ale także jedyna osoba, na której może polegać jej młodsza siostra.",
         "genres": [
-          "Dramat",
-          "Komedia"
+          "Komedia",
+          "Dramat"
         ],
         "external": {
           "imdb": {
             "id": "tt32433627",
             "url": "https://www.imdb.com/title/tt32433627/",
             "rating": 6.8,
-            "votes": 1782
+            "votes": 1786
           },
           "filmweb": {
             "id": "10093251",
             "url": "https://www.filmweb.pl/film/22+d%C5%82ugo%C5%9Bci-2025-10093251",
             "genres": [
-              "Dramat",
-              "Komedia"
+              "Komedia",
+              "Dramat"
             ],
             "rating": 6.8,
             "votes": 26
@@ -173,7 +173,7 @@
               "Robert Eggers"
             ],
             "criticsRating": null,
-            "criticsVotes": 146,
+            "criticsVotes": 151,
             "audienceRating": null,
             "audienceVotes": null
           }

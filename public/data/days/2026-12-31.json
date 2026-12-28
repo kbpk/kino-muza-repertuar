@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "updatedAt": "2026-12-27T21:25:58.916Z",
+  "updatedAt": "2026-12-28T20:47:13.554Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "04",
+    "id": "03",
     "date": "31.12",
-    "now": "2026-12-27 22:25:24",
+    "now": "2026-12-28 21:46:17",
     "info": [],
     "repertoire": [
       {
@@ -46,7 +46,7 @@
             "id": "tt39150043",
             "url": "https://www.imdb.com/title/tt39150043/",
             "rating": 7.6,
-            "votes": 238
+            "votes": 242
           },
           "filmweb": {
             "id": "10111401",
@@ -55,7 +55,7 @@
               "Dokumentalny"
             ],
             "rating": 7.5,
-            "votes": 268
+            "votes": 282
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/to_hold_a_mountain",
@@ -111,7 +111,7 @@
             "id": "tt35410859",
             "url": "https://www.imdb.com/title/tt35410859/",
             "rating": 7.4,
-            "votes": 17033
+            "votes": 17281
           },
           "filmweb": {
             "id": "10100686",
@@ -120,7 +120,7 @@
               "Dramat"
             ],
             "rating": 7.2,
-            "votes": 1914
+            "votes": 1985
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/fjord",
@@ -168,27 +168,27 @@
         "description": "Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.",
         "shortDescription": "Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.",
         "genres": [
-          "Świąteczny",
+          "Komedia",
           "Dramat",
-          "Komedia"
+          "Świąteczny"
         ],
         "external": {
           "imdb": {
             "id": "tt14849194",
             "url": "https://www.imdb.com/title/tt14849194/",
             "rating": 7.9,
-            "votes": 281834
+            "votes": 282238
           },
           "filmweb": {
             "id": "10032689",
             "url": "https://www.filmweb.pl/film/Przesilenie+zimowe-2023-10032689",
             "genres": [
-              "Świąteczny",
+              "Komedia",
               "Dramat",
-              "Komedia"
+              "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 70380
+            "votes": 70508
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -242,8 +242,8 @@
           "imdb": {
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
-            "rating": 7.8,
-            "votes": 3059
+            "rating": 7.7,
+            "votes": 3720
           },
           "filmweb": {
             "id": "10127603",
@@ -251,8 +251,8 @@
             "genres": [
               "Komedia"
             ],
-            "rating": 7.1,
-            "votes": 1589
+            "rating": 7,
+            "votes": 1981
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -262,7 +262,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 209,
+            "criticsVotes": 212,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -308,7 +308,7 @@
             "id": "tt35511966",
             "url": "https://www.imdb.com/title/tt35511966/",
             "rating": 8,
-            "votes": 26416
+            "votes": 26786
           },
           "filmweb": {
             "id": "10099866",
@@ -317,7 +317,7 @@
               "Dramat historyczny"
             ],
             "rating": 7.7,
-            "votes": 1590
+            "votes": 1613
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/la_bola_negra",
@@ -328,7 +328,7 @@
               "Javier Calvo"
             ],
             "criticsRating": null,
-            "criticsVotes": 217,
+            "criticsVotes": 218,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -375,7 +375,7 @@
             "id": "tt32321285",
             "url": "https://www.imdb.com/title/tt32321285/",
             "rating": 8,
-            "votes": 2917
+            "votes": 2935
           },
           "filmweb": {
             "id": "10108035",
@@ -385,7 +385,7 @@
               "Psychologiczny"
             ],
             "rating": 7.6,
-            "votes": 933
+            "votes": 934
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/josephine",
@@ -433,25 +433,25 @@
         "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "genres": [
-          "Fantasy",
-          "Komedia rom."
+          "Komedia rom.",
+          "Fantasy"
         ],
         "external": {
           "imdb": {
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 21508
+            "votes": 21812
           },
           "filmweb": {
             "id": "10108008",
             "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
             "genres": [
-              "Fantasy",
-              "Komedia rom."
+              "Komedia rom.",
+              "Fantasy"
             ],
             "rating": 6.9,
-            "votes": 2946
+            "votes": 3024
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -506,8 +506,8 @@
           "imdb": {
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
-            "rating": 7.8,
-            "votes": 3059
+            "rating": 7.7,
+            "votes": 3720
           },
           "filmweb": {
             "id": "10127603",
@@ -515,8 +515,8 @@
             "genres": [
               "Komedia"
             ],
-            "rating": 7.1,
-            "votes": 1589
+            "rating": 7,
+            "votes": 1981
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -526,7 +526,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 209,
+            "criticsVotes": 212,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -573,7 +573,7 @@
             "id": "tt37967547",
             "url": "https://www.imdb.com/title/tt37967547/",
             "rating": 6.9,
-            "votes": 1554
+            "votes": 1563
           },
           "filmweb": {
             "id": "10100972",
@@ -583,7 +583,7 @@
               "Biograficzny"
             ],
             "rating": 6.5,
-            "votes": 232
+            "votes": 247
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/ink_2026",
@@ -593,7 +593,7 @@
               "Danny Boyle"
             ],
             "criticsRating": null,
-            "criticsVotes": 128,
+            "criticsVotes": 129,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -639,7 +639,7 @@
             "id": "tt37363222",
             "url": "https://www.imdb.com/title/tt37363222/",
             "rating": 7.8,
-            "votes": 3053
+            "votes": 3084
           },
           "filmweb": {
             "id": "10112663",
@@ -648,7 +648,7 @@
               "Dramat"
             ],
             "rating": 7.8,
-            "votes": 395
+            "votes": 488
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/elsinore",

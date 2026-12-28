@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-18",
-  "updatedAt": "2026-12-27T21:25:58.916Z",
+  "updatedAt": "2026-12-28T20:47:13.554Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "22",
+    "id": "21",
     "date": "18.01",
-    "now": "2026-12-27 22:25:55",
+    "now": "2026-12-28 21:46:38",
     "info": [],
     "repertoire": [
       {
@@ -39,22 +39,22 @@
         "description": "Oparty na bestsellerowej powieści Joachima Meyerhoffa pod tym samym tytułem film opowiada historię dwudziestoletniego Joachima.",
         "shortDescription": "Oparty na bestsellerowej powieści Joachima Meyerhoffa pod tym samym tytułem film opowiada historię dwudziestoletniego Joachima.",
         "genres": [
-          "Komedia",
-          "Dramat"
+          "Dramat",
+          "Komedia"
         ],
         "external": {
           "imdb": {
             "id": "tt33888334",
             "url": "https://www.imdb.com/title/tt33888334/",
             "rating": 7.5,
-            "votes": 1745
+            "votes": 1751
           },
           "filmweb": {
             "id": "332273",
             "url": "https://www.filmweb.pl/film/O%2C+jak%C5%BCe+straszna+jest+pustka-2026-332273",
             "genres": [
-              "Komedia",
-              "Dramat"
+              "Dramat",
+              "Komedia"
             ],
             "rating": 7.3,
             "votes": 25

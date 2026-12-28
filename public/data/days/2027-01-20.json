@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-20",
-  "updatedAt": "2026-12-27T21:25:58.916Z",
+  "updatedAt": "2026-12-28T20:47:13.554Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "24",
+    "id": "23",
     "date": "20.01",
-    "now": "2026-12-27 22:25:57",
+    "now": "2026-12-28 21:46:42",
     "info": [],
     "repertoire": [
       {
@@ -40,25 +40,25 @@
         "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
         "genres": [
-          "Fantasy",
-          "Komedia rom."
+          "Komedia rom.",
+          "Fantasy"
         ],
         "external": {
           "imdb": {
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 21508
+            "votes": 21812
           },
           "filmweb": {
             "id": "10108008",
             "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
             "genres": [
-              "Fantasy",
-              "Komedia rom."
+              "Komedia rom.",
+              "Fantasy"
             ],
             "rating": 6.9,
-            "votes": 2946
+            "votes": 3024
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -107,22 +107,22 @@
         "description": "Żyjąc w ciągłej niepewności, uzdolniona Tilda musi podjąć trudną decyzję: czy ubiegać się o miejsce na studiach doktoranckich w Berlinie? Decyzję tę podejmuje nie tylko jako młoda studentka, ale także jedyna osoba, na której może polegać jej młodsza siostra.",
         "shortDescription": "Żyjąc w ciągłej niepewności, uzdolniona Tilda musi podjąć trudną decyzję: czy ubiegać się o miejsce na studiach doktoranckich w Berlinie? Decyzję tę podejmuje nie tylko jako młoda studentka, ale także jedyna osoba, na której może polegać jej młodsza siostra.",
         "genres": [
-          "Komedia",
-          "Dramat"
+          "Dramat",
+          "Komedia"
         ],
         "external": {
           "imdb": {
             "id": "tt32433627",
             "url": "https://www.imdb.com/title/tt32433627/",
             "rating": 6.8,
-            "votes": 1786
+            "votes": 1787
           },
           "filmweb": {
             "id": "10093251",
             "url": "https://www.filmweb.pl/film/22+d%C5%82ugo%C5%9Bci-2025-10093251",
             "genres": [
-              "Komedia",
-              "Dramat"
+              "Dramat",
+              "Komedia"
             ],
             "rating": 6.8,
             "votes": 26
@@ -173,7 +173,7 @@
               "Robert Eggers"
             ],
             "criticsRating": null,
-            "criticsVotes": 151,
+            "criticsVotes": 166,
             "audienceRating": null,
             "audienceVotes": null
           }

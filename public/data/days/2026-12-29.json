@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "updatedAt": "2026-12-28T20:47:13.554Z",
+  "updatedAt": "2026-12-29T17:56:07.428Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "01",
+    "id": "00",
     "date": "29.12",
-    "now": "2026-12-28 21:46:17",
+    "now": "2026-12-29 18:55:20",
     "info": [],
     "repertoire": [
       {
@@ -504,7 +504,7 @@
               "Komedia"
             ],
             "rating": 7,
-            "votes": 1981
+            "votes": 2275
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -514,7 +514,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 212,
+            "criticsVotes": 215,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -571,7 +571,7 @@
               "Komedia"
             ],
             "rating": 7.5,
-            "votes": 18145
+            "votes": 18147
           },
           "rottenTomatoes": null
         },
@@ -624,7 +624,7 @@
               "Komedia"
             ],
             "rating": 5.6,
-            "votes": 401
+            "votes": 418
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dracula_2025",
@@ -690,7 +690,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 9997
+            "votes": 10130
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -700,7 +700,7 @@
               "Martin McDonagh"
             ],
             "criticsRating": null,
-            "criticsVotes": 288,
+            "criticsVotes": 289,
             "audienceRating": null,
             "audienceVotes": null
           }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "updatedAt": "2026-12-29T17:56:07.428Z",
+  "updatedAt": "2026-12-30T17:41:57.834Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "01",
+    "id": "00",
     "date": "30.12",
-    "now": "2026-12-29 18:55:22",
+    "now": "2026-12-30 18:38:35",
     "info": [],
     "repertoire": [
       {
@@ -443,7 +443,7 @@
             "id": "tt0117589",
             "url": "https://www.imdb.com/title/tt0117589/",
             "rating": 8,
-            "votes": 51428
+            "votes": 51442
           },
           "filmweb": {
             "id": "701",
@@ -453,7 +453,7 @@
               "Komedia obycz."
             ],
             "rating": 7.8,
-            "votes": 10127
+            "votes": 10135
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/secrets_and_lies",
@@ -507,8 +507,8 @@
           "imdb": {
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
-            "rating": 7.7,
-            "votes": 3720
+            "rating": 7.8,
+            "votes": 4898
           },
           "filmweb": {
             "id": "10127603",
@@ -517,7 +517,7 @@
               "Komedia"
             ],
             "rating": 7,
-            "votes": 2275
+            "votes": 2646
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -527,7 +527,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 215,
+            "criticsVotes": 221,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -571,8 +571,8 @@
           "imdb": {
             "id": "tt31378509",
             "url": "https://www.imdb.com/title/tt31378509/",
-            "rating": 7.8,
-            "votes": 118646
+            "rating": 7.7,
+            "votes": 132545
           },
           "filmweb": {
             "id": "10068059",
@@ -581,7 +581,7 @@
               "Sci-Fi"
             ],
             "rating": 7,
-            "votes": 25612
+            "votes": 27448
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/dune_part_three",
@@ -591,7 +591,7 @@
               "Denis Villeneuve"
             ],
             "criticsRating": null,
-            "criticsVotes": 361,
+            "criticsVotes": 365,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -635,8 +635,8 @@
           "imdb": {
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
-            "rating": 7.7,
-            "votes": 3720
+            "rating": 7.8,
+            "votes": 4898
           },
           "filmweb": {
             "id": "10127603",
@@ -645,7 +645,7 @@
               "Komedia"
             ],
             "rating": 7,
-            "votes": 2275
+            "votes": 2646
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -655,7 +655,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 215,
+            "criticsVotes": 221,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -699,8 +699,8 @@
           "imdb": {
             "id": "tt39150043",
             "url": "https://www.imdb.com/title/tt39150043/",
-            "rating": 7.6,
-            "votes": 242
+            "rating": 7.5,
+            "votes": 250
           },
           "filmweb": {
             "id": "10111401",
@@ -709,7 +709,7 @@
               "Dokumentalny"
             ],
             "rating": 7.5,
-            "votes": 300
+            "votes": 322
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/to_hold_a_mountain",

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "updatedAt": "2026-12-29T17:56:07.428Z",
+  "updatedAt": "2026-12-30T17:41:57.834Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "02",
+    "id": "01",
     "date": "31.12",
-    "now": "2026-12-29 18:55:22",
+    "now": "2026-12-30 18:38:42",
     "info": [],
     "repertoire": [
       {
@@ -45,8 +45,8 @@
           "imdb": {
             "id": "tt39150043",
             "url": "https://www.imdb.com/title/tt39150043/",
-            "rating": 7.6,
-            "votes": 242
+            "rating": 7.5,
+            "votes": 250
           },
           "filmweb": {
             "id": "10111401",
@@ -55,7 +55,7 @@
               "Dokumentalny"
             ],
             "rating": 7.5,
-            "votes": 300
+            "votes": 322
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/to_hold_a_mountain",
@@ -111,7 +111,7 @@
             "id": "tt35410859",
             "url": "https://www.imdb.com/title/tt35410859/",
             "rating": 7.4,
-            "votes": 17281
+            "votes": 17763
           },
           "filmweb": {
             "id": "10100686",
@@ -120,7 +120,7 @@
               "Dramat"
             ],
             "rating": 7.2,
-            "votes": 2031
+            "votes": 2285
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/fjord",
@@ -168,8 +168,8 @@
         "description": "Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.",
         "shortDescription": "Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.",
         "genres": [
-          "Komedia",
           "Dramat",
+          "Komedia",
           "Świąteczny"
         ],
         "external": {
@@ -177,18 +177,18 @@
             "id": "tt14849194",
             "url": "https://www.imdb.com/title/tt14849194/",
             "rating": 7.9,
-            "votes": 282238
+            "votes": 282827
           },
           "filmweb": {
             "id": "10032689",
             "url": "https://www.filmweb.pl/film/Przesilenie+zimowe-2023-10032689",
             "genres": [
-              "Komedia",
               "Dramat",
+              "Komedia",
               "Świąteczny"
             ],
             "rating": 7.6,
-            "votes": 70601
+            "votes": 70675
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_holdovers",
@@ -242,8 +242,8 @@
           "imdb": {
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
-            "rating": 7.7,
-            "votes": 3720
+            "rating": 7.8,
+            "votes": 4898
           },
           "filmweb": {
             "id": "10127603",
@@ -252,7 +252,7 @@
               "Komedia"
             ],
             "rating": 7,
-            "votes": 2275
+            "votes": 2646
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -262,7 +262,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 215,
+            "criticsVotes": 221,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -308,7 +308,7 @@
             "id": "tt35511966",
             "url": "https://www.imdb.com/title/tt35511966/",
             "rating": 8,
-            "votes": 26786
+            "votes": 27492
           },
           "filmweb": {
             "id": "10099866",
@@ -317,7 +317,7 @@
               "Dramat historyczny"
             ],
             "rating": 7.7,
-            "votes": 1626
+            "votes": 1634
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/la_bola_negra",
@@ -328,7 +328,7 @@
               "Javier Calvo"
             ],
             "criticsRating": null,
-            "criticsVotes": 219,
+            "criticsVotes": 220,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -367,25 +367,25 @@
         "description": "Ośmioletnia Josephine staje się świadkiem brutalnego przestępstwa. Jej rodzice muszą zdecydować, czy córka powinna zeznawać w procesie sprawcy.",
         "shortDescription": "Ośmioletnia Josephine staje się świadkiem brutalnego przestępstwa. Jej rodzice muszą zdecydować, czy córka powinna zeznawać w procesie sprawcy.",
         "genres": [
-          "Psychologiczny",
-          "Thriller"
+          "Thriller",
+          "Psychologiczny"
         ],
         "external": {
           "imdb": {
             "id": "tt32321285",
             "url": "https://www.imdb.com/title/tt32321285/",
             "rating": 8,
-            "votes": 2935
+            "votes": 2980
           },
           "filmweb": {
             "id": "10108035",
             "url": "https://www.filmweb.pl/film/Josephine-2026-10108035",
             "genres": [
-              "Psychologiczny",
-              "Thriller"
+              "Thriller",
+              "Psychologiczny"
             ],
             "rating": 7.6,
-            "votes": 938
+            "votes": 942
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/josephine",
@@ -395,7 +395,7 @@
               "Beth de Araújo"
             ],
             "criticsRating": null,
-            "criticsVotes": 178,
+            "criticsVotes": 179,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -441,7 +441,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 21812
+            "votes": 22343
           },
           "filmweb": {
             "id": "10108008",
@@ -451,7 +451,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 3105
+            "votes": 3184
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -462,7 +462,7 @@
               "Eleanor Wilson"
             ],
             "criticsRating": null,
-            "criticsVotes": 225,
+            "criticsVotes": 227,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -506,8 +506,8 @@
           "imdb": {
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
-            "rating": 7.7,
-            "votes": 3720
+            "rating": 7.8,
+            "votes": 4898
           },
           "filmweb": {
             "id": "10127603",
@@ -516,7 +516,7 @@
               "Komedia"
             ],
             "rating": 7,
-            "votes": 2275
+            "votes": 2646
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -526,7 +526,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 215,
+            "criticsVotes": 221,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -573,7 +573,7 @@
             "id": "tt37967547",
             "url": "https://www.imdb.com/title/tt37967547/",
             "rating": 6.9,
-            "votes": 1563
+            "votes": 1588
           },
           "filmweb": {
             "id": "10100972",
@@ -583,7 +583,7 @@
               "Dramat"
             ],
             "rating": 6.6,
-            "votes": 262
+            "votes": 269
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/ink_2026",
@@ -639,7 +639,7 @@
             "id": "tt37363222",
             "url": "https://www.imdb.com/title/tt37363222/",
             "rating": 7.8,
-            "votes": 3084
+            "votes": 3150
           },
           "filmweb": {
             "id": "10112663",
@@ -648,7 +648,7 @@
               "Dramat"
             ],
             "rating": 7.8,
-            "votes": 539
+            "votes": 601
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/elsinore",

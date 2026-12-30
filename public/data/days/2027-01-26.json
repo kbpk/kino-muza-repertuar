@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-26",
+  "updatedAt": "2026-12-30T17:41:57.834Z",
+  "source": "https://www.kinomuza.pl/repertoire/day/",
+  "day": {
+    "id": "27",
+    "date": "26.01",
+    "now": "2026-12-30 18:40:45",
+    "info": [],
+    "repertoire": [
+      {
+        "hour": "20:00",
+        "datetime": "2027-01-26 20:00:00",
+        "title": "Donnie Darko",
+        "originalTitle": "",
+        "director": "Richard Kelly",
+        "year": "2001",
+        "premiereDate": "",
+        "duration": "117",
+        "countries": "Kanada, USA, Wielka Brytania",
+        "shortDesc": "<p>Kim jest Donnie Darko? W szkole – nastoletnim outsiderem. W domu – chłopakiem zmagającym się z problemami psychicznymi. W snach – wybrańcem odwiedzanym przez wielkiego, mrocznego królika o imieniu Frank.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Richard Kelly <br>Kanada, USA, Wielka Brytania <br>2001,117’",
+        "desc": "<p>Kim jest Donnie Darko? W szkole – nastoletnim outsiderem. W domu – chłopakiem zmagającym się z problemami psychicznymi. W snach – wybrańcem odwiedzanym przez wielkiego, mrocznego królika o imieniu Frank.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/donnie-darko/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045145#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Donnie Darko",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/Fot-DD2--800x450.jpg",
+        "cycle": "dkf kamera",
+        "description": "Kim jest Donnie Darko? W szkole – nastoletnim outsiderem. W domu – chłopakiem zmagającym się z problemami psychicznymi. W snach – wybrańcem odwiedzanym przez wielkiego, mrocznego królika o imieniu Frank.",
+        "shortDescription": "Kim jest Donnie Darko? W szkole – nastoletnim outsiderem. W domu – chłopakiem zmagającym się z problemami psychicznymi. W snach – wybrańcem odwiedzanym przez wielkiego, mrocznego królika o imieniu Frank.",
+        "genres": [
+          "Dramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt0246578",
+            "url": "https://www.imdb.com/title/tt0246578/",
+            "rating": 8,
+            "votes": 928608
+          },
+          "filmweb": {
+            "id": "5158",
+            "url": "https://www.filmweb.pl/film/Donnie+Darko-2001-5158",
+            "genres": [
+              "Dramat"
+            ],
+            "rating": 7.7,
+            "votes": 219628
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/donnie_darko",
+            "title": "Donnie Darko",
+            "year": "2001",
+            "directors": [
+              "Richard Kelly"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 125,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Po co nosisz ten durny strój człowieka? \n\nKim jest Donnie Darko? W szkole – nastoletnim outsiderem. W domu – chłopakiem zmagającym się z problemami psychicznymi. W snach – wybrańcem odwiedzanym przez wielkiego, mrocznego królika o imieniu Frank. Ten ostatni twierdzi, że świat skończy się już niedługo. A kiedy sny zaczynają wkraczać do rzeczywistości, Donnie staje przed pytaniami większymi niż życie: o czas, przeznaczenie i naturę całego świata.\n\n“Donnie Darko” jest jak skok w głąb króliczej nory. To filmowa układanka, w której mieszczą się podróże w czasie, lynchowskie spojrzenie na amerykańskie przedmieścia, high-school drama , parodia coachingu, fizyka, filozofia, społeczne niepokoje z przełomu tysiącleci i “Alicja w Krainie Czarów”. To zagadka taka sama jak reżyser, Richard Kelly, który po swoim błyskotliwym debiucie nakręcił jeszcze dwa równie dziwne filmy – i zamilkł. To także przełomowa rola dla 20-letniego w momencie kręcenia Jake’a Gyllenhaala, który jako Donnie Darko po raz pierwszy zademonstrował swój talent do kreowania niejednoznacznych, skomplikowanych postaci.",
+        "poster": "media/posters/8f750ba273045a6e0768.webp"
+      }
+    ]
+  }
+}

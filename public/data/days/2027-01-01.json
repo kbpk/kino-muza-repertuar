@@ -1,14 +1,395 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "updatedAt": "2026-12-29T17:56:07.428Z",
+  "updatedAt": "2026-12-30T17:41:57.834Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "03",
+    "id": "02",
     "date": "01.01",
-    "now": "2026-12-29 18:55:23",
+    "now": "2026-12-30 18:38:51",
     "info": [],
     "repertoire": [
+      {
+        "hour": "14:00",
+        "datetime": "2027-01-01 14:00:00",
+        "title": "Przesilenie zimowe",
+        "originalTitle": "HOLDOVERS",
+        "director": "Alexander Payne",
+        "year": "2023",
+        "premiereDate": "2024-01-26",
+        "duration": "133",
+        "countries": "USA",
+        "shortDesc": "<p>Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Alexander Payne <br>USA <br>2023,133’",
+        "desc": "<p>Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/przesilenie-zimowe/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045438#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Przesilenie zimowe",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2023/12/zimowe-przesilenie-2-800x450.jpg",
+        "description": "Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.",
+        "shortDescription": "Zbliża się Boże Narodzenie w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu.",
+        "genres": [
+          "Dramat",
+          "Komedia",
+          "Świąteczny"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt14849194",
+            "url": "https://www.imdb.com/title/tt14849194/",
+            "rating": 7.9,
+            "votes": 282827
+          },
+          "filmweb": {
+            "id": "10032689",
+            "url": "https://www.filmweb.pl/film/Przesilenie+zimowe-2023-10032689",
+            "genres": [
+              "Dramat",
+              "Komedia",
+              "Świąteczny"
+            ],
+            "rating": 7.6,
+            "votes": 70675
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/the_holdovers",
+            "title": "The Holdovers",
+            "year": "2023",
+            "directors": [
+              "Alexander Payne"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 364,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Nominowany do Oscara®, Paul Giamatti w roli nielubianego nauczyciela, Paula. Paul jest postrzegany przez uczniów, nauczycieli oraz dyrektora szkoły jako osoba pompatyczna i irytująca.\n\nZbliżają się święta Bożego Narodzenia w 1970 roku i Paul, nie mając rodziny nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu. Po kilku dniach zostaje tylko jeden uczeń – sprawiający kłopoty 15-latek o imieniu Angus (Dominic Sessa), któremu grozi wydalenie za fatalne zachowanie. Do Paula i Angusa dołącza kucharka Mary (Randolph) , której syn niedawno zginął w Wietnamie.\n\nTych troje bardzo różnych rozbitków tworzy nieprawdopodobną świąteczną rodzinę, która dzieli się komicznymi perypetiami podczas dwóch bardzo śnieżnych tygodni w Nowej Anglii. Prawdziwą podróżą okaże się to, jak pomagają sobie nawzajem zrozumieć, że nie są przywiązani do swojej przeszłości – mogą wybrać własną przyszłość.",
+        "poster": "media/posters/23dc3b4de6ceabcc3721.webp"
+      },
+      {
+        "hour": "14:15",
+        "datetime": "2027-01-01 14:15:00",
+        "title": "Piesiul",
+        "originalTitle": "Mochy, le chien le plus moche du monde",
+        "director": "Yanis Belaid, Jérémie Degruson",
+        "year": "",
+        "premiereDate": "",
+        "duration": "85",
+        "countries": "Belgia",
+        "shortDesc": "<p>Rasowa komedia o wyjątkowym, choć wyjątkowo nieurodziwym kundelku, który pragnie wygrać konkurs piękności i udowadnia, że tak naprawdę liczy się to, co masz w środku.</p>\n",
+        "lang": "",
+        "subtitlesLang": "",
+        "age": "6",
+        "credits": "reż. Yanis Belaid, Jérémie Degruson <br>Belgia <br>85’",
+        "desc": "<p>Rasowa komedia o wyjątkowym, choć wyjątkowo nieurodziwym kundelku, który pragnie wygrać konkurs piękności i udowadnia, że tak naprawdę liczy się to, co masz w środku.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/piesiul/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045473#total",
+        "prePremier": true,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Piesiul",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/6b0444feb8df5ce3012cc7f5_PIESIUL_3-800x450.jpg",
+        "dubbing": true,
+        "cycle": "dzieciaki, do kina!",
+        "description": "Rasowa komedia o wyjątkowym, choć wyjątkowo nieurodziwym kundelku, który pragnie wygrać konkurs piękności i udowadnia, że tak naprawdę liczy się to, co masz w środku.",
+        "shortDescription": "Rasowa komedia o wyjątkowym, choć wyjątkowo nieurodziwym kundelku, który pragnie wygrać konkurs piękności i udowadnia, że tak naprawdę liczy się to, co masz w środku.",
+        "genres": [
+          "Przygodowy",
+          "Animacja"
+        ],
+        "external": {
+          "imdb": null,
+          "filmweb": {
+            "id": "10124738",
+            "url": "https://www.filmweb.pl/film/Piesiul-2026-10124738",
+            "genres": [
+              "Przygodowy",
+              "Animacja"
+            ],
+            "rating": 8.6,
+            "votes": 8
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "Rasowa komedia o wyjątkowym, choć wyjątkowo nieurodziwym kundelku, który pragnie wygrać konkurs piękności i udowadnia, że tak naprawdę liczy się to, co masz w środku. A najważniejsze, by pozostać sobą, są wielkie serce, empatia i odwaga. Bo kiedy świat mówi: „Nie masz szans!”, Piesiul odpowiada: „Tylko patrzcie!”.\n\nMa niepełny uśmiech, odstające uszy, tu i ówdzie przerzedzoną sierść… a do tego wielkie serce pełne marzeń! To najbardziej uroczy pies na świecie, choć nie przypomina rasowych piękności z rodowodem. Piesiul ma jeden cel – chce na przekór wszystkim i wszystkiemu zwyciężyć w prestiżowym Konkursie Pieskości. Wierzy, że jeśli choć raz wszyscy spojrzą na niego nie przez pryzmat wyglądu, lecz tego, kim naprawdę jest, ktoś go dostrzeże, pokocha i podaruje mu prawdziwy dom.",
+        "poster": "media/posters/d09e3d15f5f3ba1e6444.webp"
+      },
+      {
+        "hour": "14:45",
+        "datetime": "2027-01-01 14:45:00",
+        "title": "Natura miłości",
+        "originalTitle": "The Beloved",
+        "director": "Rodrigo Sorogoyen",
+        "year": "2026",
+        "premiereDate": "2027-01-01",
+        "duration": "135",
+        "countries": "Hiszpania",
+        "shortDesc": "<p>Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Rodrigo Sorogoyen <br>Hiszpania <br>2026,135’",
+        "desc": "<p>Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/natura-milosci-2/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045408#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Natura miłości",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/3natura-m-800x450.jpg",
+        "description": "Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.",
+        "shortDescription": "Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.",
+        "genres": [
+          "Dramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt33451014",
+            "url": "https://www.imdb.com/title/tt33451014/",
+            "rating": 7.2,
+            "votes": 5990
+          },
+          "filmweb": {
+            "id": "10084250",
+            "url": "https://www.filmweb.pl/film/Natura+mi%C5%82o%C5%9Bci-2026-10084250",
+            "genres": [
+              "Dramat"
+            ],
+            "rating": 7.2,
+            "votes": 1342
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/the_beloved_2026",
+            "title": "The Beloved (2026)",
+            "year": "",
+            "directors": [
+              "Rodrigo Sorogoyen"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 48,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "„Natura miłości” ma w sobie wszystko, za co kochamy hiszpańskie kino: temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem, każda rozmowa – corridą, a fasada gniewu i dumy kryje zranione uczucia. Nic więc dziwnego, że film Rodriga Sorogoyena (twórcy znakomitych „Bestii”) stał się kasowym przebojem hiszpańskich kin. To także zasługa magnetycznego Javiera Bardema, który ze zręcznością linoskoczka balansuje pomiędzy butą i kruchością. Aktorowi, który w „Naturze miłości” zagrał najlepszą z dotychczasowych ról, śmiało partneruje Victoria Luengo, wschodząca gwiazda hiszpańskiego kina.\n\nLuengo gra dziewczynę, która po latach rozłąki spotyka się z ojcem, uznanym reżyserem (Bardem). On proponuje jej rolę w najnowszym filmie, licząc na odbudowanie zerwanej więzi. Dla niej będzie to jednak nieunikniony powrót do bolesnych wydarzeń z przeszłości. Czy sztuka uleczy rany? A może jest ich źródłem? „Natura miłości” mistrzowsko kreśli psychologiczne portrety bohaterów i pełną napięcia dynamikę ich relacji. Jest opowieścią o granicach i odwadze, by ich bronić. O uśpionym gniewie, który domaga się ujścia. Ale choć u Sorogoyena przeszłość nie uznaje zamkniętych rozdziałów, to pozwala starym ranom stać się nowym początkiem.\n\nPytania, jakie stawia reżyser: o rodzinne więzi, pamięć i bliskość, przywołują skojarzenia z oscarową „Wartością sentymentalną”. Ale w „Naturze miłości” skandynawską precyzję rozsadza hiszpański temperament. Jest więc intensywnie, niepokornie i bardzo, bardzo gorąco.",
+        "poster": "media/posters/9289805201e8e12a2e09.webp"
+      },
+      {
+        "hour": "16:00",
+        "datetime": "2027-01-01 16:00:00",
+        "title": "Debiut",
+        "originalTitle": "The Debut",
+        "director": "Jesse Eisenberg",
+        "year": "2026",
+        "premiereDate": "2026-12-25",
+        "duration": "105",
+        "countries": "USA",
+        "shortDesc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Jesse Eisenberg <br>USA <br>2026,105’",
+        "desc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/debiut/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045371#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Debiut",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/debiut-3-800x450.jpg",
+        "description": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "shortDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "genres": [
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt34718200",
+            "url": "https://www.imdb.com/title/tt34718200/",
+            "rating": 7.8,
+            "votes": 4898
+          },
+          "filmweb": {
+            "id": "10127603",
+            "url": "https://www.filmweb.pl/film/Debiut-2026-10127603",
+            "genres": [
+              "Komedia"
+            ],
+            "rating": 7,
+            "votes": 2646
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/the_debut_2026",
+            "title": "The Debut (2026)",
+            "year": "2026",
+            "directors": [
+              "Jesse Eisenberg"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 221,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.\n\nZdobywczyni Oscara JULIANNE MOORE w porywającej komedii twórcy oscarowego „Prawdziwego bólu” JESSEGO EISENBERGA.\n\nWzruszająca, pełna ciepła komedia o tym, że na nowy początek nigdy nie jest za późno.\n\nMona odkąd pamięta jest panią domu, żoną i matką. Kropka. Na jej własne ambicje, plany i marzenia nigdy nie było miejsca ani czasu. Teraz, gdy dzieci dorosły, a mąż poświęca się karierze, Mona postanawia zaskoczyć wszystkich i zrealizować swoje wielkie marzenie: zagrać w teatrze. Gdy udaje jej się zdobyć rolę w lokalnym teatrze, ekscentryczny reżyser nie ukrywa, że wybrał ją nie ze względu na oszałamiający talent, którego nie posiada, ale dlatego, że była jedyną kandydatką. Mona wpada w szalony wir teatralnego życia, próbując odnaleźć się w tej kolorowej ekipie. Choć wydaje się, że pasuje tu jak pięść do nosa, to wkrótce zacznie traktować teatralną trupę jak własną rodzinę. Ale jak wiadomo z rodziną najlepiej wychodzi się na zdjęciach….",
+        "poster": "media/posters/db574d6a80581a9e05d4.webp"
+      },
+      {
+        "hour": "16:30",
+        "datetime": "2027-01-01 16:30:00",
+        "title": "Club Kid",
+        "originalTitle": "",
+        "director": "Jordan Firstman",
+        "year": "2026",
+        "premiereDate": "2027-01-01",
+        "duration": "126",
+        "countries": "USA",
+        "shortDesc": "<p>Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Jordan Firstman <br>USA <br>2026,126’",
+        "desc": "<p>Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/club-kid/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045463#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Club Kid",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/CLUB-KID_Monolith-Films-14-800x450.jpg",
+        "description": "Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.",
+        "shortDescription": "Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.",
+        "genres": [
+          "Dramat",
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt38058097",
+            "url": "https://www.imdb.com/title/tt38058097/",
+            "rating": 7.9,
+            "votes": 12714
+          },
+          "filmweb": {
+            "id": "10120909",
+            "url": "https://www.filmweb.pl/film/Club+Kid-2026-10120909",
+            "genres": [
+              "Dramat",
+              "Komedia"
+            ],
+            "rating": 7.7,
+            "votes": 1009
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/club_kid",
+            "title": "Club Kid",
+            "year": "2026",
+            "directors": [
+              "Jordan Firstman"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 190,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.\n\nPeter od lat żyje nocnym życiem Nowego Jorku, organizując imprezy, bawiąc się i konsekwentnie unikając odpowiedzialności. Pewnego dnia pod jego drzwiami pojawia się dziesięcioletni Arlo – syn, o którego istnieniu Peter nigdy nie wiedział. Po śmierci matki chłopiec potrzebuje opieki, a jego pojawienie się zmusza beztroskiego klubowego wyjadacza do zmierzenia się z rolą, do której zupełnie nie jest przygotowany. Początkowo Peter próbuje pogodzić ojcostwo z dotychczasowym życiem, jednak relacja z synem stopniowo zaczyna zmieniać jego sposób patrzenia na siebie i własną przyszłość.",
+        "poster": "media/posters/3fa5c3d5a11620c026aa.webp"
+      },
+      {
+        "hour": "17:15",
+        "datetime": "2027-01-01 17:15:00",
+        "title": "Wiklinowy mąż",
+        "originalTitle": "Wicker",
+        "director": "Alex Huston Fischer, Eleanor Wilson",
+        "year": "2026",
+        "premiereDate": "2026-12-11",
+        "duration": "105",
+        "countries": "Australia, USA, Wielka Brytania",
+        "shortDesc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Alex Huston Fischer, Eleanor Wilson <br>Australia, USA, Wielka Brytania <br>2026,105’",
+        "desc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/wiklinowy-maz/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045406#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Wiklinowy mąż",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/maz-2-800x450.jpg",
+        "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "genres": [
+          "Fantasy",
+          "Komedia rom."
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt29611136",
+            "url": "https://www.imdb.com/title/tt29611136/",
+            "rating": 7.2,
+            "votes": 22343
+          },
+          "filmweb": {
+            "id": "10108008",
+            "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
+            "genres": [
+              "Fantasy",
+              "Komedia rom."
+            ],
+            "rating": 6.9,
+            "votes": 3184
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/wicker",
+            "title": "Wicker",
+            "year": "2026",
+            "directors": [
+              "Alex Huston Fischer",
+              "Eleanor Wilson"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 227,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór. W tej wyjątkowej romantycznej opowieści, w której humor spotyka się z magią, a nieoczekiwane uczucie staje się siłą zdolną zmienić cały świat, spotkali się zdobywczyni Oscara za film „Faworyta” Olivia Colman oraz gwiazdy hitowych seriali: Alexander Skarsgård – „Sukcesja”, Peter Dinklage – „Gra o tron” i Elizabeth Debicki – „The Crown”.  Film twórczego duetu Alex Huston Fischer i Eleanor Wilson, oparty na kultowym opowiadaniu Ursuli Wills-Jones, zachwycił publiczność festiwalu w Sundance i oczarował krytyków (94% pozytywnych recenzji w serwisie Rotten Tomatoes).\n\nW niewielkiej nadmorskiej osadzie żyje samotna kobieta (Olivia Coleman), od lat wyśmiewana przez mieszkańców z powodu braku męża. Zmęczona ciągłymi docinkami, pewnego dnia postanawia zrobić wszystkim na przekór i zamawia u lokalnego koszykarza (Peter Dinklage) męża wyplecionego z wikliny. Ku zdumieniu całej społeczności wiklinowy mężczyzna (Aleksander Skarsgård) ożywa i okazuje się kimś znacznie bardziej niezwykłym, niż ktokolwiek mógł przypuszczać. Jego niezwykły urok wywołują wśród mieszkańców falę zazdrości, fascynacji i zamieszania, która zaczyna zagrażać skostniałemu porządkowi. Wkrótce bohaterka odkrywa, że największe cuda zdarzają się wtedy, gdy przestajemy przejmować się tym, czego oczekują od nas inni.",
+        "poster": "media/posters/5952d45dfdddb0d1c992.webp"
+      },
       {
         "hour": "18:00",
         "datetime": "2027-01-01 18:00:00",
@@ -50,13 +431,335 @@
               "Robert Eggers"
             ],
             "criticsRating": null,
-            "criticsVotes": 170,
+            "criticsVotes": 178,
             "audienceRating": null,
             "audienceVotes": null
           }
         },
         "longDescription": "Na początku stycznia do Kina Muza w Poznaniu trafi wyjątkowa kopia „Werwulfa” Roberta Eggersa – analogowa taśma 35 mm sprowadzona do Polski przez Studio Universal i dystrybutora filmu, United International Pictures (UIP).\n\nW XIII-wiecznej Anglii tajemnicza istota przemierza spowite mgłą tereny, a lokalne legendy zaczynają przerażająco urzeczywistniać się na oczach mieszkańców.\n\nNowy film Roberta Eggersa realizowany przez Focus Features.\n\nScenariusz do nowego filmu „Werwulf” Eggers pisze razem z islandzkim poetą i prozaikiem – Sjónem, który również był współautorem scenariusza do „Wikinga”. Akcja horroru będzie się toczyła w XIII Anglii.\n\nW rolach głownych zobaczymy : Aarona Taylora-Johnsona, Willema Daffoe, Lily Rose-Depp.\n\nZarówno Eggers, jak i Sjón będą producentami filmu, a Chris i Eleanor Columbus producentami wykonawczymi.",
         "poster": "media/posters/5bbce23de3c43053ad5a.webp"
+      },
+      {
+        "hour": "18:45",
+        "datetime": "2027-01-01 18:45:00",
+        "title": "Przez ścianę",
+        "originalTitle": "Through the Wall",
+        "director": "Maciej Sobieszczański",
+        "year": "2026",
+        "premiereDate": "2027-01-01",
+        "duration": "115",
+        "countries": "Polska",
+        "shortDesc": "<p>Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.</p>\n",
+        "lang": "pl",
+        "subtitlesLang": "",
+        "age": "16",
+        "credits": "reż. Maciej Sobieszczański <br>Polska <br>2026,115’",
+        "desc": "<p>Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/przez-sciane/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045437#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Przez ścianę",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/przez-sciane-2-800x450.jpg",
+        "description": "Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.",
+        "shortDescription": "Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.",
+        "genres": [
+          "Melodramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt33265399",
+            "url": "https://www.imdb.com/title/tt33265399/",
+            "rating": 6.9,
+            "votes": 38
+          },
+          "filmweb": {
+            "id": "10058563",
+            "url": "https://www.filmweb.pl/film/Przez+%C5%9Bcian%C4%99-2026-10058563",
+            "genres": [
+              "Melodramat"
+            ],
+            "rating": 7.4,
+            "votes": 1239
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/through_the_wall_2",
+            "title": "Through the Wall",
+            "year": "",
+            "directors": [
+              "Maciej Sobieszczanski"
+            ],
+            "criticsRating": null,
+            "criticsVotes": null,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "“Przez ścianę” to historia, która wydarzyła się naprawdę.\n\nW 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej. Kilka dni później do tego samego więzienia trafia 27-letni Jerzy Śmiechowski. Pewnej nocy rozpoczynają rozmowę przez ścianę za pomocą kodu Morse’a. Choć trudno w to uwierzyć, młodzi zakochują się w sobie. Po sześciu latach od poznania, po raz pierwszy widzą się “nażywo” podczas swojego ślubu w więzieniu.\n\nPo wyjściu na wolność żyją razem szczęśliwie przez 55 lat. To opowieść niezwykłego spotkania i miłości, która ocaliła ich oboje.",
+        "poster": "media/posters/502debb3eedbf96b4457.webp"
+      },
+      {
+        "hour": "19:15",
+        "datetime": "2027-01-01 19:15:00",
+        "title": "Debiut",
+        "originalTitle": "The Debut",
+        "director": "Jesse Eisenberg",
+        "year": "2026",
+        "premiereDate": "2026-12-25",
+        "duration": "105",
+        "countries": "USA",
+        "shortDesc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Jesse Eisenberg <br>USA <br>2026,105’",
+        "desc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/debiut/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045407#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Debiut",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/debiut-3-800x450.jpg",
+        "description": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "shortDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "genres": [
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt34718200",
+            "url": "https://www.imdb.com/title/tt34718200/",
+            "rating": 7.8,
+            "votes": 4898
+          },
+          "filmweb": {
+            "id": "10127603",
+            "url": "https://www.filmweb.pl/film/Debiut-2026-10127603",
+            "genres": [
+              "Komedia"
+            ],
+            "rating": 7,
+            "votes": 2646
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/the_debut_2026",
+            "title": "The Debut (2026)",
+            "year": "2026",
+            "directors": [
+              "Jesse Eisenberg"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 221,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.\n\nZdobywczyni Oscara JULIANNE MOORE w porywającej komedii twórcy oscarowego „Prawdziwego bólu” JESSEGO EISENBERGA.\n\nWzruszająca, pełna ciepła komedia o tym, że na nowy początek nigdy nie jest za późno.\n\nMona odkąd pamięta jest panią domu, żoną i matką. Kropka. Na jej własne ambicje, plany i marzenia nigdy nie było miejsca ani czasu. Teraz, gdy dzieci dorosły, a mąż poświęca się karierze, Mona postanawia zaskoczyć wszystkich i zrealizować swoje wielkie marzenie: zagrać w teatrze. Gdy udaje jej się zdobyć rolę w lokalnym teatrze, ekscentryczny reżyser nie ukrywa, że wybrał ją nie ze względu na oszałamiający talent, którego nie posiada, ale dlatego, że była jedyną kandydatką. Mona wpada w szalony wir teatralnego życia, próbując odnaleźć się w tej kolorowej ekipie. Choć wydaje się, że pasuje tu jak pięść do nosa, to wkrótce zacznie traktować teatralną trupę jak własną rodzinę. Ale jak wiadomo z rodziną najlepiej wychodzi się na zdjęciach….",
+        "poster": "media/posters/db574d6a80581a9e05d4.webp"
+      },
+      {
+        "hour": "20:30",
+        "datetime": "2027-01-01 20:30:00",
+        "title": "Fiord",
+        "originalTitle": "Fjord",
+        "director": "Cristian Mungiu",
+        "year": "2026",
+        "premiereDate": "2027-01-29",
+        "duration": "146",
+        "countries": "Francja, Szwecja, Dania, Norwegia, Rumunia",
+        "shortDesc": "<p>Małżeństwo z piątką dzieci przyjeżdża do idyllicznego miasteczka nad norweskim fiordem z nadzieją na nowy początek. Choć szybko zaprzyjaźniają się z sąsiadami, ich surowy, oparty na religii styl życia wzbudza poruszenie wśród lokalnej społeczności.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Cristian Mungiu <br>Francja, Szwecja, Dania, Norwegia, Rumunia <br>2026,146’",
+        "desc": "<p>Małżeństwo z piątką dzieci przyjeżdża do idyllicznego miasteczka nad norweskim fiordem z nadzieją na nowy początek. Choć szybko zaprzyjaźniają się z sąsiadami, ich surowy, oparty na religii styl życia wzbudza poruszenie wśród lokalnej społeczności.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/fiord/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045369#total",
+        "prePremier": true,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Fiord",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/76461_1.11.jpg",
+        "description": "Małżeństwo z piątką dzieci przyjeżdża do idyllicznego miasteczka nad norweskim fiordem z nadzieją na nowy początek. Choć szybko zaprzyjaźniają się z sąsiadami, ich surowy, oparty na religii styl życia wzbudza poruszenie wśród lokalnej społeczności.",
+        "shortDescription": "Małżeństwo z piątką dzieci przyjeżdża do idyllicznego miasteczka nad norweskim fiordem z nadzieją na nowy początek. Choć szybko zaprzyjaźniają się z sąsiadami, ich surowy, oparty na religii styl życia wzbudza poruszenie wśród lokalnej społeczności.",
+        "genres": [
+          "Dramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt35410859",
+            "url": "https://www.imdb.com/title/tt35410859/",
+            "rating": 7.4,
+            "votes": 17763
+          },
+          "filmweb": {
+            "id": "10100686",
+            "url": "https://www.filmweb.pl/film/Fiord-2026-10100686",
+            "genres": [
+              "Dramat"
+            ],
+            "rating": 7.2,
+            "votes": 2285
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/fjord",
+            "title": "Fjord",
+            "year": "2026",
+            "directors": [
+              "Cristian Mungiu"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 182,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Nominowani do Oscara Renate Reinsve („Wartość sentymentalna”, „Backrooms. Bez wyjścia”) i Sebastian Stan („Wybraniec”, seria „Avengers”) w nagrodzonym Złotą Palmą w Cannes, trzymającym w napięciu dramacie o cienkiej granicy między troską a przemocą, rodzicielską miłością a władzą państwa. „Fiord” zelektryzował widzów na całym świecie, wywołując burzę emocji i gorącą debatę.\n\nMałżeństwo z piątką dzieci przyjeżdża do idyllicznego miasteczka nad norweskim fiordem z nadzieją na nowy początek. Choć szybko zaprzyjaźniają się z sąsiadami, ich surowy, oparty na religii styl życia wzbudza poruszenie wśród lokalnej społeczności. Zauważony przez nauczycielkę siniak na ciele jednej z córek uruchamia ciąg dramatycznych zdarzeń. W tej sprawie każdy musi opowiedzieć się po jednej ze stron. Gdzie przebiega granica między wychowaniem a przemocą? Co rzeczywiście jest najlepsze dla dzieci? Czy możliwe jest pogodzenie skrajnie różnych systemów wartości?\n\nReżyser Cristian Mungiu („4 miesiące, 3 tygodnie i 2 dni”) misternie łączy niepokojący thriller z pasjonującym dramatem sądowym i bierze na warsztat jeden z najbardziej zapalnych tematów dzisiejszej Europy: konflikt między państwem a rodziną. „Fiord” z niezwykłą precyzją odsłania kolejne warstwy sporu i każe widzom nieustannie kwestionować własne osądy. Nie ma tu prostego podziału na dobrych i złych, a racje każdej ze stron okazują się bardziej skomplikowane, niż mogłoby się wydawać. Stawiane przez reżysera pytania o wolność, odpowiedzialność i granice władzy dotyczą nas wszystkich. Bo kto ma decydować, według jakich zasad wolno nam żyć?",
+        "poster": "media/posters/747030e4a94ece09556b.webp"
+      },
+      {
+        "hour": "21:00",
+        "datetime": "2027-01-01 21:00:00",
+        "title": "Natura miłości",
+        "originalTitle": "The Beloved",
+        "director": "Rodrigo Sorogoyen",
+        "year": "2026",
+        "premiereDate": "2027-01-01",
+        "duration": "135",
+        "countries": "Hiszpania",
+        "shortDesc": "<p>Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Rodrigo Sorogoyen <br>Hiszpania <br>2026,135’",
+        "desc": "<p>Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/natura-milosci-2/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045436#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Natura miłości",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/3natura-m-800x450.jpg",
+        "description": "Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.",
+        "shortDescription": "Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.",
+        "genres": [
+          "Dramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt33451014",
+            "url": "https://www.imdb.com/title/tt33451014/",
+            "rating": 7.2,
+            "votes": 5990
+          },
+          "filmweb": {
+            "id": "10084250",
+            "url": "https://www.filmweb.pl/film/Natura+mi%C5%82o%C5%9Bci-2026-10084250",
+            "genres": [
+              "Dramat"
+            ],
+            "rating": 7.2,
+            "votes": 1342
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/the_beloved_2026",
+            "title": "The Beloved (2026)",
+            "year": "",
+            "directors": [
+              "Rodrigo Sorogoyen"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 48,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "„Natura miłości” ma w sobie wszystko, za co kochamy hiszpańskie kino: temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem, każda rozmowa – corridą, a fasada gniewu i dumy kryje zranione uczucia. Nic więc dziwnego, że film Rodriga Sorogoyena (twórcy znakomitych „Bestii”) stał się kasowym przebojem hiszpańskich kin. To także zasługa magnetycznego Javiera Bardema, który ze zręcznością linoskoczka balansuje pomiędzy butą i kruchością. Aktorowi, który w „Naturze miłości” zagrał najlepszą z dotychczasowych ról, śmiało partneruje Victoria Luengo, wschodząca gwiazda hiszpańskiego kina.\n\nLuengo gra dziewczynę, która po latach rozłąki spotyka się z ojcem, uznanym reżyserem (Bardem). On proponuje jej rolę w najnowszym filmie, licząc na odbudowanie zerwanej więzi. Dla niej będzie to jednak nieunikniony powrót do bolesnych wydarzeń z przeszłości. Czy sztuka uleczy rany? A może jest ich źródłem? „Natura miłości” mistrzowsko kreśli psychologiczne portrety bohaterów i pełną napięcia dynamikę ich relacji. Jest opowieścią o granicach i odwadze, by ich bronić. O uśpionym gniewie, który domaga się ujścia. Ale choć u Sorogoyena przeszłość nie uznaje zamkniętych rozdziałów, to pozwala starym ranom stać się nowym początkiem.\n\nPytania, jakie stawia reżyser: o rodzinne więzi, pamięć i bliskość, przywołują skojarzenia z oscarową „Wartością sentymentalną”. Ale w „Naturze miłości” skandynawską precyzję rozsadza hiszpański temperament. Jest więc intensywnie, niepokornie i bardzo, bardzo gorąco.",
+        "poster": "media/posters/9289805201e8e12a2e09.webp"
+      },
+      {
+        "hour": "21:15",
+        "datetime": "2027-01-01 21:15:00",
+        "title": "Club Kid",
+        "originalTitle": "",
+        "director": "Jordan Firstman",
+        "year": "2026",
+        "premiereDate": "2027-01-01",
+        "duration": "126",
+        "countries": "USA",
+        "shortDesc": "<p>Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Jordan Firstman <br>USA <br>2026,126’",
+        "desc": "<p>Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/club-kid/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045409#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Club Kid",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/CLUB-KID_Monolith-Films-14-800x450.jpg",
+        "description": "Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.",
+        "shortDescription": "Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.",
+        "genres": [
+          "Dramat",
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt38058097",
+            "url": "https://www.imdb.com/title/tt38058097/",
+            "rating": 7.9,
+            "votes": 12714
+          },
+          "filmweb": {
+            "id": "10120909",
+            "url": "https://www.filmweb.pl/film/Club+Kid-2026-10120909",
+            "genres": [
+              "Dramat",
+              "Komedia"
+            ],
+            "rating": 7.7,
+            "votes": 1009
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/club_kid",
+            "title": "Club Kid",
+            "year": "2026",
+            "directors": [
+              "Jordan Firstman"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 190,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.\n\nPeter od lat żyje nocnym życiem Nowego Jorku, organizując imprezy, bawiąc się i konsekwentnie unikając odpowiedzialności. Pewnego dnia pod jego drzwiami pojawia się dziesięcioletni Arlo – syn, o którego istnieniu Peter nigdy nie wiedział. Po śmierci matki chłopiec potrzebuje opieki, a jego pojawienie się zmusza beztroskiego klubowego wyjadacza do zmierzenia się z rolą, do której zupełnie nie jest przygotowany. Początkowo Peter próbuje pogodzić ojcostwo z dotychczasowym życiem, jednak relacja z synem stopniowo zaczyna zmieniać jego sposób patrzenia na siebie i własną przyszłość.",
+        "poster": "media/posters/3fa5c3d5a11620c026aa.webp"
       }
     ]
   }

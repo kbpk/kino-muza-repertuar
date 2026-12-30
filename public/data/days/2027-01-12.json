@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-12",
+  "updatedAt": "2026-12-30T17:41:57.834Z",
+  "source": "https://www.kinomuza.pl/repertoire/day/",
+  "day": {
+    "id": "13",
+    "date": "12.01",
+    "now": "2026-12-30 18:39:34",
+    "info": [],
+    "repertoire": [
+      {
+        "hour": "20:00",
+        "datetime": "2027-01-12 20:00:00",
+        "title": "Gabinet Doktora Caligari",
+        "originalTitle": "The Cabinet of Dr. Caligari",
+        "director": "Robert Wiene",
+        "year": "1919",
+        "premiereDate": "",
+        "duration": "77",
+        "countries": "Niemcy",
+        "shortDesc": "<p><span style=\"font-weight: 400;\">Do niewielkiego miasteczka przybywa tajemniczy doktor Caligari, któremu towarzyszy lunatyk mający dar przewidywania przyszłości. Wkrótce okolicą wstrząsa seria zagadkowych morderstw.</span></p>\n",
+        "lang": "",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Robert Wiene <br>Niemcy <br>1919,77’",
+        "desc": "<p><span style=\"font-weight: 400;\">Do niewielkiego miasteczka przybywa tajemniczy doktor Caligari, któremu towarzyszy lunatyk mający dar przewidywania przyszłości. Wkrótce okolicą wstrząsa seria zagadkowych morderstw.</span></p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/gabinet-doktora-caligari/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045167#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Gabinet Doktora Caligari",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/07/gabinet-doktora-4-800x450.jpg",
+        "cycle": "dkf kamera",
+        "description": "Do niewielkiego miasteczka przybywa tajemniczy doktor Caligari, któremu towarzyszy lunatyk mający dar przewidywania przyszłości. Wkrótce okolicą wstrząsa seria zagadkowych morderstw.",
+        "shortDescription": "Do niewielkiego miasteczka przybywa tajemniczy doktor Caligari, któremu towarzyszy lunatyk mający dar przewidywania przyszłości. Wkrótce okolicą wstrząsa seria zagadkowych morderstw.",
+        "genres": [
+          "Niemy",
+          "Horror"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt0010323",
+            "url": "https://www.imdb.com/title/tt0010323/",
+            "rating": 8,
+            "votes": 77860
+          },
+          "filmweb": {
+            "id": "30689",
+            "url": "https://www.filmweb.pl/film/Gabinet+doktora+Caligari-1920-30689",
+            "genres": [
+              "Niemy",
+              "Horror"
+            ],
+            "rating": 7.8,
+            "votes": 23108
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/the_cabinet_of_dr_caligari",
+            "title": "The Cabinet of Dr. Caligari",
+            "year": "1919",
+            "directors": [
+              "Robert Wiene"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 83,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Do niewielkiego miasteczka przybywa tajemniczy doktor Caligari, któremu towarzyszy lunatyk mający dar przewidywania przyszłości. Wkrótce okolicą wstrząsa seria zagadkowych morderstw. Wyreżyserowany przez Roberta Wiene „Gabinet doktora Caligari” to arcydzieło niemieckiego ekspresjonizmu, które do dziś zachwyca niezwykłą scenografią, oniryczną atmosferą i nowatorską formą, odciskającą trwałe piętno na historii kina. Wyjątkowym dopełnieniem seansu będzie autorska muzyka na żywo Cezarego Zielińskiego (Spopielony) z kolektywu Opus Elefantum – twórcy ambientowych i eksperymentalnych pejzaży dźwiękowych, doskonale współgrających z hipnotycznym światem filmu.",
+        "poster": "media/posters/4a30fe67c798b32dc432.webp"
+      }
+    ]
+  }
+}

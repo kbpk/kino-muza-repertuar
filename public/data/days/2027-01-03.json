@@ -1,14 +1,566 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-03",
-  "updatedAt": "2026-12-29T17:56:07.428Z",
+  "updatedAt": "2026-12-30T17:41:57.834Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "05",
+    "id": "04",
     "date": "03.01",
-    "now": "2026-12-29 18:55:23",
+    "now": "2026-12-30 18:38:43",
     "info": [],
     "repertoire": [
+      {
+        "hour": "12:00",
+        "datetime": "2027-01-03 12:00:00",
+        "title": "Niesamowite przygody skarpetek 4. Do roboty!",
+        "originalTitle": "",
+        "director": "",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "55",
+        "countries": "Polska, Portugalia",
+        "shortDesc": "<p>Skarpetki znów biorą się do roboty! Nie ma co liczyć na nudę – odlotowi bohaterowie będą mieć niezłe urwanie głowy. Koncerty na żywo, konkursy kulinarne, budowanie robotów, a nawet… pomaganie Świętemu Mikołajowi!</p>\n",
+        "lang": "",
+        "subtitlesLang": "",
+        "age": "3",
+        "credits": "Polska, Portugalia <br>2026,55’",
+        "desc": "<p>Skarpetki znów biorą się do roboty! Nie ma co liczyć na nudę – odlotowi bohaterowie będą mieć niezłe urwanie głowy. Koncerty na żywo, konkursy kulinarne, budowanie robotów, a nawet… pomaganie Świętemu Mikołajowi!</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/niesamowite-przygody-skarpetek-4-do-roboty/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045376#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Niesamowite przygody skarpetek 4. Do roboty!",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/Niesamowite-przygody-skarpetek-4.-Do-roboty-4-1200x675-1-800x450.png",
+        "dubbing": true,
+        "cycle": "dzieciaki, do kina!",
+        "description": "Skarpetki znów biorą się do roboty! Nie ma co liczyć na nudę – odlotowi bohaterowie będą mieć niezłe urwanie głowy. Koncerty na żywo, konkursy kulinarne, budowanie robotów, a nawet… pomaganie Świętemu Mikołajowi!",
+        "shortDescription": "Skarpetki znów biorą się do roboty! Nie ma co liczyć na nudę – odlotowi bohaterowie będą mieć niezłe urwanie głowy. Koncerty na żywo, konkursy kulinarne, budowanie robotów, a nawet… pomaganie Świętemu Mikołajowi!",
+        "genres": [],
+        "external": {
+          "imdb": {
+            "id": "tt52455221",
+            "url": "https://www.imdb.com/title/tt52455221/",
+            "rating": null,
+            "votes": null
+          },
+          "filmweb": null,
+          "rottenTomatoes": null
+        },
+        "longDescription": "Skarpetki znów biorą się do roboty! Nie ma co liczyć na nudę – odlotowi bohaterowie będą mieć niezłe urwanie głowy. Koncerty na żywo, konkursy kulinarne, budowanie robotów, a nawet… pomaganie Świętemu Mikołajowi!\n\nIść za głosem serca i robić to, co się kocha – tymi mądrymi słowami kierują się wszystkie skarpetki! Dzięki odwadze w próbowaniu nowych rzeczy oraz dzięki wrodzonemu entuzjazmowi nietypowi bohaterowie ruszają w świat, gotowi na nowe przygody. Kto powiedział, że skarpetka nie może zostać kulinarną celebrytką, odkrywcą żeglującym dookoła świata czy pomocnikiem Świętego Mikołaja? Skarpetki są zawsze chętne do roboty i wciąż zaskakują! Trzymajcie się mocno kinowych foteli, bo będzie się działo!\n\nFilm oparty na kultowej lekturze szkolnej oraz na pozostałych książkach bestsellerowej serii Justyny Bednarek i Daniela de Latoura, którą pokochały miliony młodych czytelników.\n\nW tym zestawie przygód czekają na was następujące opowieści:\n\n• O skarpetce, której słuchają się roboty – reż. Mateusz Kmieć\n\n• O skarpetce, która została muzykiem – reż. Mateusz Kmieć\n\n• O skarpetce, która odnalazła nieznany ląd – reż. Natalia Bartska-Kmieć\n\n• O skarpetce, która została pomocnikiem lekarza – reż. Małgorzata Mianowska\n\n• O skarpetce smakoszce – reż. Mateusz Kmieć\n\n• O skarpetce, która została pomocnikiem Mikołaja – reż. Anna Jadwiszczak",
+        "poster": "media/posters/bf025660e4ae028e40ee.webp"
+      },
+      {
+        "hour": "12:15",
+        "datetime": "2027-01-03 12:15:00",
+        "title": "Violetta Villas",
+        "originalTitle": "",
+        "director": "Karolina Bielawska",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "126",
+        "countries": "Polska",
+        "shortDesc": "<p>Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.</p>\n",
+        "lang": "pl",
+        "subtitlesLang": "",
+        "age": "16",
+        "credits": "reż. Karolina Bielawska <br>Polska <br>2026,126’",
+        "desc": "<p>Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/violetta-villas/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045415#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Violetta Villas",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/violeta-2-800x450.jpg",
+        "description": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.",
+        "shortDescription": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy.",
+        "genres": [
+          "Biograficzny",
+          "Dramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt21151342",
+            "url": "https://www.imdb.com/title/tt21151342/",
+            "rating": 5.6,
+            "votes": 126
+          },
+          "filmweb": {
+            "id": "10015384",
+            "url": "https://www.filmweb.pl/film/Violetta+Villas-2026-10015384",
+            "genres": [
+              "Biograficzny",
+              "Dramat"
+            ],
+            "rating": 6,
+            "votes": 3703
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy. Za reżyserię odpowiada Karolina Bielawska – autorka nagradzanego dokumentu „Mów mi Marianna”, uhonorowanego m.in. Złotym Rogiem na Krakowskim Festiwalu Filmowym oraz wyróżnieniami w Locarno, Lizbonie i Sankt Petersburgu. Reżyserka została również nominowana również do Paszportu „Polityki”. Jest ona też współautorką scenariusza, który stworzyła wspólnie z Małgorzatą Gospodarek. Za charakteryzację Sandry Drzymalskiej odpowiada zespół nominowany do tegorocznych Oscarów za Najlepszą Charakteryzację w filmie „Brzydka siostra” – Anne Cathrine Sauerberg i Thomas Foldberg.",
+        "poster": "media/posters/82f380ac9eac61607781.webp"
+      },
+      {
+        "hour": "12:30",
+        "datetime": "2027-01-03 12:30:00",
+        "title": "Asteriks i Obeliks: Królestwo Nubii",
+        "originalTitle": "",
+        "director": "Alexandre Heboyan",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "86",
+        "countries": "Francja",
+        "shortDesc": "<p>Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata.</p>\n",
+        "lang": "",
+        "subtitlesLang": "",
+        "age": "9",
+        "credits": "reż. Alexandre Heboyan <br>Francja <br>2026,86’",
+        "desc": "<p>Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/asteriks-i-obeliks-krolestwo-nubii/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045444#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Asteriks i Obeliks: Królestwo Nubii",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/obelix-3-800x450.jpg",
+        "dubbing": true,
+        "cycle": "dzieciaki, do kina!",
+        "description": "Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata.",
+        "shortDescription": "Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata.",
+        "genres": [
+          "Przygodowy",
+          "Komedia",
+          "Animacja",
+          "Familijny"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt32243339",
+            "url": "https://www.imdb.com/title/tt32243339/",
+            "rating": 6.5,
+            "votes": 669
+          },
+          "filmweb": {
+            "id": "10053410",
+            "url": "https://www.filmweb.pl/film/Asteriks+i+Obeliks%3A+Kr%C3%B3lestwo+Nubii-2026-10053410",
+            "genres": [
+              "Przygodowy",
+              "Komedia",
+              "Animacja",
+              "Familijny"
+            ],
+            "rating": 6.5,
+            "votes": 845
+          },
+          "rottenTomatoes": null
+        },
+        "longDescription": "Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata. Nowa animowana komedia wyprodukowana przez Philippe Bony’ego („Asteriks i Obeliks. Tajemnica magicznego wywaru”, „Asteriks i Obeliks: Osiedle Bogów”) i wyreżyserowana przez Alexandre’a Heboyana – twórcę „Munio: Strażnika Księżyca”, który doświadczenie w kinowej animacji zdobywał pracując także przy hitach: „Kung Fu Panda” oraz „Potwory kontra Obcy”.\n\nNa terenach zajmowanych przez Rzymian ostała się jedna waleczna wioska – to Galowie. Sekretem ich oporu jest magiczny wywar przygotowywany przez Panoramiksa. Pewnego dnia przypadkowo do kociołka z cennym napojem wlewa się eliksir młodości, a Galowie przemieniają się w nieszkodliwe dzieci. Aby uratować swoją wioskę, teraz narażoną bardziej niż kiedykolwiek na ataki Rzymian, Asteriks i Obeliks wyruszają w długą i szaloną podróż do odległego królestwa Nubii w poszukiwaniu cennego nasiona baobabu, niezbędnego do przygotowania antidotum.",
+        "poster": "media/posters/8bd8405180bc6658c4e3.webp"
+      },
+      {
+        "hour": "13:15",
+        "datetime": "2027-01-03 13:15:00",
+        "title": "Natura miłości",
+        "originalTitle": "The Beloved",
+        "director": "Rodrigo Sorogoyen",
+        "year": "2026",
+        "premiereDate": "2027-01-01",
+        "duration": "135",
+        "countries": "Hiszpania",
+        "shortDesc": "<p>Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Rodrigo Sorogoyen <br>Hiszpania <br>2026,135’",
+        "desc": "<p>Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/natura-milosci-2/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045377#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Natura miłości",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/3natura-m-800x450.jpg",
+        "description": "Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.",
+        "shortDescription": "Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.",
+        "genres": [
+          "Dramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt33451014",
+            "url": "https://www.imdb.com/title/tt33451014/",
+            "rating": 7.2,
+            "votes": 5990
+          },
+          "filmweb": {
+            "id": "10084250",
+            "url": "https://www.filmweb.pl/film/Natura+mi%C5%82o%C5%9Bci-2026-10084250",
+            "genres": [
+              "Dramat"
+            ],
+            "rating": 7.2,
+            "votes": 1342
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/the_beloved_2026",
+            "title": "The Beloved (2026)",
+            "year": "",
+            "directors": [
+              "Rodrigo Sorogoyen"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 48,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "„Natura miłości” ma w sobie wszystko, za co kochamy hiszpańskie kino: temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem, każda rozmowa – corridą, a fasada gniewu i dumy kryje zranione uczucia. Nic więc dziwnego, że film Rodriga Sorogoyena (twórcy znakomitych „Bestii”) stał się kasowym przebojem hiszpańskich kin. To także zasługa magnetycznego Javiera Bardema, który ze zręcznością linoskoczka balansuje pomiędzy butą i kruchością. Aktorowi, który w „Naturze miłości” zagrał najlepszą z dotychczasowych ról, śmiało partneruje Victoria Luengo, wschodząca gwiazda hiszpańskiego kina.\n\nLuengo gra dziewczynę, która po latach rozłąki spotyka się z ojcem, uznanym reżyserem (Bardem). On proponuje jej rolę w najnowszym filmie, licząc na odbudowanie zerwanej więzi. Dla niej będzie to jednak nieunikniony powrót do bolesnych wydarzeń z przeszłości. Czy sztuka uleczy rany? A może jest ich źródłem? „Natura miłości” mistrzowsko kreśli psychologiczne portrety bohaterów i pełną napięcia dynamikę ich relacji. Jest opowieścią o granicach i odwadze, by ich bronić. O uśpionym gniewie, który domaga się ujścia. Ale choć u Sorogoyena przeszłość nie uznaje zamkniętych rozdziałów, to pozwala starym ranom stać się nowym początkiem.\n\nPytania, jakie stawia reżyser: o rodzinne więzi, pamięć i bliskość, przywołują skojarzenia z oscarową „Wartością sentymentalną”. Ale w „Naturze miłości” skandynawską precyzję rozsadza hiszpański temperament. Jest więc intensywnie, niepokornie i bardzo, bardzo gorąco.",
+        "poster": "media/posters/9289805201e8e12a2e09.webp"
+      },
+      {
+        "hour": "14:15",
+        "datetime": "2027-01-03 14:15:00",
+        "title": "Wiklinowy mąż",
+        "originalTitle": "Wicker",
+        "director": "Alex Huston Fischer, Eleanor Wilson",
+        "year": "2026",
+        "premiereDate": "2026-12-11",
+        "duration": "105",
+        "countries": "Australia, USA, Wielka Brytania",
+        "shortDesc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Alex Huston Fischer, Eleanor Wilson <br>Australia, USA, Wielka Brytania <br>2026,105’",
+        "desc": "<p>Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/wiklinowy-maz/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045445#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Wiklinowy mąż",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/maz-2-800x450.jpg",
+        "description": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "shortDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór.",
+        "genres": [
+          "Fantasy",
+          "Komedia rom."
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt29611136",
+            "url": "https://www.imdb.com/title/tt29611136/",
+            "rating": 7.2,
+            "votes": 22343
+          },
+          "filmweb": {
+            "id": "10108008",
+            "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
+            "genres": [
+              "Fantasy",
+              "Komedia rom."
+            ],
+            "rating": 6.9,
+            "votes": 3184
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/wicker",
+            "title": "Wicker",
+            "year": "2026",
+            "directors": [
+              "Alex Huston Fischer",
+              "Eleanor Wilson"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 227,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Zdecydowanie jedna z najbardziej oryginalnych filmowych historii ostatnich lat – przewrotna, wzruszająca baśń o miłości, która społecznym normom idzie na przekór. W tej wyjątkowej romantycznej opowieści, w której humor spotyka się z magią, a nieoczekiwane uczucie staje się siłą zdolną zmienić cały świat, spotkali się zdobywczyni Oscara za film „Faworyta” Olivia Colman oraz gwiazdy hitowych seriali: Alexander Skarsgård – „Sukcesja”, Peter Dinklage – „Gra o tron” i Elizabeth Debicki – „The Crown”.  Film twórczego duetu Alex Huston Fischer i Eleanor Wilson, oparty na kultowym opowiadaniu Ursuli Wills-Jones, zachwycił publiczność festiwalu w Sundance i oczarował krytyków (94% pozytywnych recenzji w serwisie Rotten Tomatoes).\n\nW niewielkiej nadmorskiej osadzie żyje samotna kobieta (Olivia Coleman), od lat wyśmiewana przez mieszkańców z powodu braku męża. Zmęczona ciągłymi docinkami, pewnego dnia postanawia zrobić wszystkim na przekór i zamawia u lokalnego koszykarza (Peter Dinklage) męża wyplecionego z wikliny. Ku zdumieniu całej społeczności wiklinowy mężczyzna (Aleksander Skarsgård) ożywa i okazuje się kimś znacznie bardziej niezwykłym, niż ktokolwiek mógł przypuszczać. Jego niezwykły urok wywołują wśród mieszkańców falę zazdrości, fascynacji i zamieszania, która zaczyna zagrażać skostniałemu porządkowi. Wkrótce bohaterka odkrywa, że największe cuda zdarzają się wtedy, gdy przestajemy przejmować się tym, czego oczekują od nas inni.",
+        "poster": "media/posters/5952d45dfdddb0d1c992.webp"
+      },
+      {
+        "hour": "14:45",
+        "datetime": "2027-01-03 14:45:00",
+        "title": "Córki góry",
+        "originalTitle": "To Hold a Mountain",
+        "director": "Biljana Tutorov, Petar Glomazić",
+        "year": "2026",
+        "premiereDate": "",
+        "duration": "105",
+        "countries": "Serbia, Francja, Czarnogóra, Słowenia, Chorwacja ",
+        "shortDesc": "<p>Gara i jej córka Nada żyją w rytmie natury, podtrzymując pasterską tradycję w Czarnogórze. Gdy rząd planuje utworzyć w pobliżu ich góry poligon wojskowy, kobiety stają wobec zagrożenia utraty ziemi. To intymna opowieść o oporze, więzi i kobiecej sile.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl+en",
+        "age": "16",
+        "credits": "reż. Biljana Tutorov, Petar Glomazić  <br>Serbia, Francja, Czarnogóra, Słowenia, Chorwacja  <br>2026,105’",
+        "desc": "<p>Gara i jej córka Nada żyją w rytmie natury, podtrzymując pasterską tradycję w Czarnogórze. Gdy rząd planuje utworzyć w pobliżu ich góry poligon wojskowy, kobiety stają wobec zagrożenia utraty ziemi. To intymna opowieść o oporze, więzi i kobiecej sile.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/corki-gory/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045416#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Córki góry",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/03/to-hold-a-mountain-stills-0-2868487-800x450.png",
+        "description": "Gara i jej córka Nada żyją w rytmie natury, podtrzymując pasterską tradycję w Czarnogórze. Gdy rząd planuje utworzyć w pobliżu ich góry poligon wojskowy, kobiety stają wobec zagrożenia utraty ziemi. To intymna opowieść o oporze, więzi i kobiecej sile.",
+        "shortDescription": "Gara i jej córka Nada żyją w rytmie natury, podtrzymując pasterską tradycję w Czarnogórze. Gdy rząd planuje utworzyć w pobliżu ich góry poligon wojskowy, kobiety stają wobec zagrożenia utraty ziemi. To intymna opowieść o oporze, więzi i kobiecej sile.",
+        "genres": [
+          "Dokumentalny"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt39150043",
+            "url": "https://www.imdb.com/title/tt39150043/",
+            "rating": 7.5,
+            "votes": 250
+          },
+          "filmweb": {
+            "id": "10111401",
+            "url": "https://www.filmweb.pl/film/C%C3%B3rki+g%C3%B3ry-2026-10111401",
+            "genres": [
+              "Dokumentalny"
+            ],
+            "rating": 7.5,
+            "votes": 322
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/to_hold_a_mountain",
+            "title": "To Hold a Mountain",
+            "year": "2026",
+            "directors": [
+              "Biljana Tutorov",
+              "Petar Glomazić"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 29,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "W najwyższych partiach płaskowyżu Sinjajevina w Czarnogórze Gara i jej trzynastoletnia córka Nada co roku powracają na rodzinne pastwiska. W rytmie wyznaczanym przez naturę podtrzymują kruchą ciągłość tradycji i pamięci. Wypasają zwierzęta, zbierają zioła i żyją w bliskości z górą, którą nazywają „Matką”. Ten porządek zostaje zachwiany, gdy rząd ogłasza plany utworzenia na tym terenie poligonu wojskowego wspieranego przez NATO. W obliczu zagrożenia Gara wyrasta na liderkę lokalnej społeczności, stając się twarzą oporu wobec militaryzacji krajobrazu. Film splata perspektywę ekologicznej refleksji z intymnym portretem relacji matki i córki. Dzięki uważnej obserwacji tworzy opowieść o więzi z miejscem, kobiecej sile i wytrwałości wobec współczesnych form dominacji.",
+        "poster": "media/posters/e74de628ea5bef4ebc01.webp"
+      },
+      {
+        "hour": "15:45",
+        "datetime": "2027-01-03 15:45:00",
+        "title": "Czarna kula",
+        "originalTitle": "La bola negra",
+        "director": "Javier Calvo, Javier Ambrossi",
+        "year": "2026",
+        "premiereDate": "2027-02-19",
+        "duration": "155",
+        "countries": "Francja, Hiszpania",
+        "shortDesc": "<p>Prowadzona w trzech planach czasowych opowieść — od republikańskiej Hiszpanii lat 30., przez okres wojny domowej w 1937 roku, po współczesną Hiszpanię roku 2017 — splata losy trzech bohaterów w refleksję nad miłością, tożsamością i pamięcią.</p>\n",
+        "lang": "es",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Javier Calvo, Javier Ambrossi <br>Francja, Hiszpania <br>2026,155’",
+        "desc": "<p>Prowadzona w trzech planach czasowych opowieść — od republikańskiej Hiszpanii lat 30., przez okres wojny domowej w 1937 roku, po współczesną Hiszpanię roku 2017 — splata losy trzech bohaterów w refleksję nad miłością, tożsamością i pamięcią.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/czarna-kula/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045379#total",
+        "prePremier": true,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Czarna kula",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/Czarna-kula_04-800x450.jpg",
+        "description": "Prowadzona w trzech planach czasowych opowieść — od republikańskiej Hiszpanii lat 30., przez okres wojny domowej w 1937 roku, po współczesną Hiszpanię roku 2017 — splata losy trzech bohaterów w refleksję nad miłością, tożsamością i pamięcią.",
+        "shortDescription": "Prowadzona w trzech planach czasowych opowieść — od republikańskiej Hiszpanii lat 30., przez okres wojny domowej w 1937 roku, po współczesną Hiszpanię roku 2017 — splata losy trzech bohaterów w refleksję nad miłością, tożsamością i pamięcią.",
+        "genres": [
+          "Dramat historyczny"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt35511966",
+            "url": "https://www.imdb.com/title/tt35511966/",
+            "rating": 8,
+            "votes": 27492
+          },
+          "filmweb": {
+            "id": "10099866",
+            "url": "https://www.filmweb.pl/film/Czarna+kula-2026-10099866",
+            "genres": [
+              "Dramat historyczny"
+            ],
+            "rating": 7.7,
+            "votes": 1634
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/la_bola_negra",
+            "title": "La Bola Negra",
+            "year": "2026",
+            "directors": [
+              "Javier Ambrossi",
+              "Javier Calvo"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 220,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "W 1932 roku Carlos pragnie znaleźć swoje miejsce w męskim świecie i sprawić, by surowy ojciec był z niego dumny. W 1937 roku, w ogniu hiszpańskiej wojny domowej, młody żołnierz Sebastián dostaje rozkaz pilnowania rannego jeńca. W 2017 roku skłócony z matką Alberto próbuje rozwikłać rodzinną tajemnicę. Trzech mężczyzn, trzy linie czasowe. Ich historie w nieoczywisty sposób splata zaginiony rękopis Federica Garcíi Lorki. Razem tworzą przejmującą opowieść o tęsknocie, bliskości i życiu, którego nie wolno było przeżyć.",
+        "poster": "media/posters/0d5daf286abc1c6ab244.webp"
+      },
+      {
+        "hour": "16:15",
+        "datetime": "2027-01-03 16:15:00",
+        "title": "Natura miłości",
+        "originalTitle": "The Beloved",
+        "director": "Rodrigo Sorogoyen",
+        "year": "2026",
+        "premiereDate": "2027-01-01",
+        "duration": "135",
+        "countries": "Hiszpania",
+        "shortDesc": "<p>Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.</p>\n",
+        "lang": "",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Rodrigo Sorogoyen <br>Hiszpania <br>2026,135’",
+        "desc": "<p>Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/natura-milosci-2/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045446#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Natura miłości",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/3natura-m-800x450.jpg",
+        "description": "Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.",
+        "shortDescription": "Temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem.",
+        "genres": [
+          "Dramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt33451014",
+            "url": "https://www.imdb.com/title/tt33451014/",
+            "rating": 7.2,
+            "votes": 5990
+          },
+          "filmweb": {
+            "id": "10084250",
+            "url": "https://www.filmweb.pl/film/Natura+mi%C5%82o%C5%9Bci-2026-10084250",
+            "genres": [
+              "Dramat"
+            ],
+            "rating": 7.2,
+            "votes": 1342
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/the_beloved_2026",
+            "title": "The Beloved (2026)",
+            "year": "",
+            "directors": [
+              "Rodrigo Sorogoyen"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 48,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "„Natura miłości” ma w sobie wszystko, za co kochamy hiszpańskie kino: temperament, skomplikowane relacje i emocje, które nie uznają półśrodków. Tu każde spojrzenie może okazać się wyzwaniem, każda rozmowa – corridą, a fasada gniewu i dumy kryje zranione uczucia. Nic więc dziwnego, że film Rodriga Sorogoyena (twórcy znakomitych „Bestii”) stał się kasowym przebojem hiszpańskich kin. To także zasługa magnetycznego Javiera Bardema, który ze zręcznością linoskoczka balansuje pomiędzy butą i kruchością. Aktorowi, który w „Naturze miłości” zagrał najlepszą z dotychczasowych ról, śmiało partneruje Victoria Luengo, wschodząca gwiazda hiszpańskiego kina.\n\nLuengo gra dziewczynę, która po latach rozłąki spotyka się z ojcem, uznanym reżyserem (Bardem). On proponuje jej rolę w najnowszym filmie, licząc na odbudowanie zerwanej więzi. Dla niej będzie to jednak nieunikniony powrót do bolesnych wydarzeń z przeszłości. Czy sztuka uleczy rany? A może jest ich źródłem? „Natura miłości” mistrzowsko kreśli psychologiczne portrety bohaterów i pełną napięcia dynamikę ich relacji. Jest opowieścią o granicach i odwadze, by ich bronić. O uśpionym gniewie, który domaga się ujścia. Ale choć u Sorogoyena przeszłość nie uznaje zamkniętych rozdziałów, to pozwala starym ranom stać się nowym początkiem.\n\nPytania, jakie stawia reżyser: o rodzinne więzi, pamięć i bliskość, przywołują skojarzenia z oscarową „Wartością sentymentalną”. Ale w „Naturze miłości” skandynawską precyzję rozsadza hiszpański temperament. Jest więc intensywnie, niepokornie i bardzo, bardzo gorąco.",
+        "poster": "media/posters/9289805201e8e12a2e09.webp"
+      },
+      {
+        "hour": "16:45",
+        "datetime": "2027-01-03 16:45:00",
+        "title": "Club Kid",
+        "originalTitle": "",
+        "director": "Jordan Firstman",
+        "year": "2026",
+        "premiereDate": "2027-01-01",
+        "duration": "126",
+        "countries": "USA",
+        "shortDesc": "<p>Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Jordan Firstman <br>USA <br>2026,126’",
+        "desc": "<p>Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/club-kid/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045417#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Club Kid",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/CLUB-KID_Monolith-Films-14-800x450.jpg",
+        "description": "Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.",
+        "shortDescription": "Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.",
+        "genres": [
+          "Dramat",
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt38058097",
+            "url": "https://www.imdb.com/title/tt38058097/",
+            "rating": 7.9,
+            "votes": 12714
+          },
+          "filmweb": {
+            "id": "10120909",
+            "url": "https://www.filmweb.pl/film/Club+Kid-2026-10120909",
+            "genres": [
+              "Dramat",
+              "Komedia"
+            ],
+            "rating": 7.7,
+            "votes": 1009
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/club_kid",
+            "title": "Club Kid",
+            "year": "2026",
+            "directors": [
+              "Jordan Firstman"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 190,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.\n\nPeter od lat żyje nocnym życiem Nowego Jorku, organizując imprezy, bawiąc się i konsekwentnie unikając odpowiedzialności. Pewnego dnia pod jego drzwiami pojawia się dziesięcioletni Arlo – syn, o którego istnieniu Peter nigdy nie wiedział. Po śmierci matki chłopiec potrzebuje opieki, a jego pojawienie się zmusza beztroskiego klubowego wyjadacza do zmierzenia się z rolą, do której zupełnie nie jest przygotowany. Początkowo Peter próbuje pogodzić ojcostwo z dotychczasowym życiem, jednak relacja z synem stopniowo zaczyna zmieniać jego sposób patrzenia na siebie i własną przyszłość.",
+        "poster": "media/posters/3fa5c3d5a11620c026aa.webp"
+      },
       {
         "hour": "18:30",
         "datetime": "2027-01-03 18:30:00",
@@ -50,13 +602,335 @@
               "Robert Eggers"
             ],
             "criticsRating": null,
-            "criticsVotes": 170,
+            "criticsVotes": 178,
             "audienceRating": null,
             "audienceVotes": null
           }
         },
         "longDescription": "Na początku stycznia do Kina Muza w Poznaniu trafi wyjątkowa kopia „Werwulfa” Roberta Eggersa – analogowa taśma 35 mm sprowadzona do Polski przez Studio Universal i dystrybutora filmu, United International Pictures (UIP).\n\nW XIII-wiecznej Anglii tajemnicza istota przemierza spowite mgłą tereny, a lokalne legendy zaczynają przerażająco urzeczywistniać się na oczach mieszkańców.\n\nNowy film Roberta Eggersa realizowany przez Focus Features.\n\nScenariusz do nowego filmu „Werwulf” Eggers pisze razem z islandzkim poetą i prozaikiem – Sjónem, który również był współautorem scenariusza do „Wikinga”. Akcja horroru będzie się toczyła w XIII Anglii.\n\nW rolach głownych zobaczymy : Aarona Taylora-Johnsona, Willema Daffoe, Lily Rose-Depp.\n\nZarówno Eggers, jak i Sjón będą producentami filmu, a Chris i Eleanor Columbus producentami wykonawczymi.",
         "poster": "media/posters/5bbce23de3c43053ad5a.webp"
+      },
+      {
+        "hour": "18:45",
+        "datetime": "2027-01-03 18:45:00",
+        "title": "Przez ścianę",
+        "originalTitle": "Through the Wall",
+        "director": "Maciej Sobieszczański",
+        "year": "2026",
+        "premiereDate": "2027-01-01",
+        "duration": "115",
+        "countries": "Polska",
+        "shortDesc": "<p>Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.</p>\n",
+        "lang": "pl",
+        "subtitlesLang": "",
+        "age": "16",
+        "credits": "reż. Maciej Sobieszczański <br>Polska <br>2026,115’",
+        "desc": "<p>Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/przez-sciane/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045447#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Przez ścianę",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/przez-sciane-2-800x450.jpg",
+        "description": "Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.",
+        "shortDescription": "Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.",
+        "genres": [
+          "Melodramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt33265399",
+            "url": "https://www.imdb.com/title/tt33265399/",
+            "rating": 6.9,
+            "votes": 38
+          },
+          "filmweb": {
+            "id": "10058563",
+            "url": "https://www.filmweb.pl/film/Przez+%C5%9Bcian%C4%99-2026-10058563",
+            "genres": [
+              "Melodramat"
+            ],
+            "rating": 7.4,
+            "votes": 1239
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/through_the_wall_2",
+            "title": "Through the Wall",
+            "year": "",
+            "directors": [
+              "Maciej Sobieszczanski"
+            ],
+            "criticsRating": null,
+            "criticsVotes": null,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "“Przez ścianę” to historia, która wydarzyła się naprawdę.\n\nW 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej. Kilka dni później do tego samego więzienia trafia 27-letni Jerzy Śmiechowski. Pewnej nocy rozpoczynają rozmowę przez ścianę za pomocą kodu Morse’a. Choć trudno w to uwierzyć, młodzi zakochują się w sobie. Po sześciu latach od poznania, po raz pierwszy widzą się “nażywo” podczas swojego ślubu w więzieniu.\n\nPo wyjściu na wolność żyją razem szczęśliwie przez 55 lat. To opowieść niezwykłego spotkania i miłości, która ocaliła ich oboje.",
+        "poster": "media/posters/502debb3eedbf96b4457.webp"
+      },
+      {
+        "hour": "19:00",
+        "datetime": "2027-01-03 19:00:00",
+        "title": "Debiut",
+        "originalTitle": "The Debut",
+        "director": "Jesse Eisenberg",
+        "year": "2026",
+        "premiereDate": "2026-12-25",
+        "duration": "105",
+        "countries": "USA",
+        "shortDesc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Jesse Eisenberg <br>USA <br>2026,105’",
+        "desc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/debiut/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045418#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Debiut",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/debiut-3-800x450.jpg",
+        "description": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "shortDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "genres": [
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt34718200",
+            "url": "https://www.imdb.com/title/tt34718200/",
+            "rating": 7.8,
+            "votes": 4898
+          },
+          "filmweb": {
+            "id": "10127603",
+            "url": "https://www.filmweb.pl/film/Debiut-2026-10127603",
+            "genres": [
+              "Komedia"
+            ],
+            "rating": 7,
+            "votes": 2646
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/the_debut_2026",
+            "title": "The Debut (2026)",
+            "year": "2026",
+            "directors": [
+              "Jesse Eisenberg"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 221,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.\n\nZdobywczyni Oscara JULIANNE MOORE w porywającej komedii twórcy oscarowego „Prawdziwego bólu” JESSEGO EISENBERGA.\n\nWzruszająca, pełna ciepła komedia o tym, że na nowy początek nigdy nie jest za późno.\n\nMona odkąd pamięta jest panią domu, żoną i matką. Kropka. Na jej własne ambicje, plany i marzenia nigdy nie było miejsca ani czasu. Teraz, gdy dzieci dorosły, a mąż poświęca się karierze, Mona postanawia zaskoczyć wszystkich i zrealizować swoje wielkie marzenie: zagrać w teatrze. Gdy udaje jej się zdobyć rolę w lokalnym teatrze, ekscentryczny reżyser nie ukrywa, że wybrał ją nie ze względu na oszałamiający talent, którego nie posiada, ale dlatego, że była jedyną kandydatką. Mona wpada w szalony wir teatralnego życia, próbując odnaleźć się w tej kolorowej ekipie. Choć wydaje się, że pasuje tu jak pięść do nosa, to wkrótce zacznie traktować teatralną trupę jak własną rodzinę. Ale jak wiadomo z rodziną najlepiej wychodzi się na zdjęciach….",
+        "poster": "media/posters/db574d6a80581a9e05d4.webp"
+      },
+      {
+        "hour": "20:45",
+        "datetime": "2027-01-03 20:45:00",
+        "title": "Club Kid",
+        "originalTitle": "",
+        "director": "Jordan Firstman",
+        "year": "2026",
+        "premiereDate": "2027-01-01",
+        "duration": "126",
+        "countries": "USA",
+        "shortDesc": "<p>Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Jordan Firstman <br>USA <br>2026,126’",
+        "desc": "<p>Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.</p>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/club-kid/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045470#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Club Kid",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/CLUB-KID_Monolith-Films-14-800x450.jpg",
+        "description": "Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.",
+        "shortDescription": "Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.",
+        "genres": [
+          "Dramat",
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt38058097",
+            "url": "https://www.imdb.com/title/tt38058097/",
+            "rating": 7.9,
+            "votes": 12714
+          },
+          "filmweb": {
+            "id": "10120909",
+            "url": "https://www.filmweb.pl/film/Club+Kid-2026-10120909",
+            "genres": [
+              "Dramat",
+              "Komedia"
+            ],
+            "rating": 7.7,
+            "votes": 1009
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/club_kid",
+            "title": "Club Kid",
+            "year": "2026",
+            "directors": [
+              "Jordan Firstman"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 190,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.\n\nPeter od lat żyje nocnym życiem Nowego Jorku, organizując imprezy, bawiąc się i konsekwentnie unikając odpowiedzialności. Pewnego dnia pod jego drzwiami pojawia się dziesięcioletni Arlo – syn, o którego istnieniu Peter nigdy nie wiedział. Po śmierci matki chłopiec potrzebuje opieki, a jego pojawienie się zmusza beztroskiego klubowego wyjadacza do zmierzenia się z rolą, do której zupełnie nie jest przygotowany. Początkowo Peter próbuje pogodzić ojcostwo z dotychczasowym życiem, jednak relacja z synem stopniowo zaczyna zmieniać jego sposób patrzenia na siebie i własną przyszłość.",
+        "poster": "media/posters/3fa5c3d5a11620c026aa.webp"
+      },
+      {
+        "hour": "21:00",
+        "datetime": "2027-01-03 21:00:00",
+        "title": "Debiut",
+        "originalTitle": "The Debut",
+        "director": "Jesse Eisenberg",
+        "year": "2026",
+        "premiereDate": "2026-12-25",
+        "duration": "105",
+        "countries": "USA",
+        "shortDesc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Jesse Eisenberg <br>USA <br>2026,105’",
+        "desc": "<p>Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.</p>\n",
+        "hall": "2",
+        "movieLink": "https://www.kinomuza.pl/movie/debiut/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045448#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Debiut",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/10/debiut-3-800x450.jpg",
+        "description": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "shortDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+        "genres": [
+          "Komedia"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt34718200",
+            "url": "https://www.imdb.com/title/tt34718200/",
+            "rating": 7.8,
+            "votes": 4898
+          },
+          "filmweb": {
+            "id": "10127603",
+            "url": "https://www.filmweb.pl/film/Debiut-2026-10127603",
+            "genres": [
+              "Komedia"
+            ],
+            "rating": 7,
+            "votes": 2646
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/the_debut_2026",
+            "title": "The Debut (2026)",
+            "year": "2026",
+            "directors": [
+              "Jesse Eisenberg"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 221,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.\n\nZdobywczyni Oscara JULIANNE MOORE w porywającej komedii twórcy oscarowego „Prawdziwego bólu” JESSEGO EISENBERGA.\n\nWzruszająca, pełna ciepła komedia o tym, że na nowy początek nigdy nie jest za późno.\n\nMona odkąd pamięta jest panią domu, żoną i matką. Kropka. Na jej własne ambicje, plany i marzenia nigdy nie było miejsca ani czasu. Teraz, gdy dzieci dorosły, a mąż poświęca się karierze, Mona postanawia zaskoczyć wszystkich i zrealizować swoje wielkie marzenie: zagrać w teatrze. Gdy udaje jej się zdobyć rolę w lokalnym teatrze, ekscentryczny reżyser nie ukrywa, że wybrał ją nie ze względu na oszałamiający talent, którego nie posiada, ale dlatego, że była jedyną kandydatką. Mona wpada w szalony wir teatralnego życia, próbując odnaleźć się w tej kolorowej ekipie. Choć wydaje się, że pasuje tu jak pięść do nosa, to wkrótce zacznie traktować teatralną trupę jak własną rodzinę. Ale jak wiadomo z rodziną najlepiej wychodzi się na zdjęciach….",
+        "poster": "media/posters/db574d6a80581a9e05d4.webp"
+      },
+      {
+        "hour": "21:00",
+        "datetime": "2027-01-03 21:00:00",
+        "title": "Przez ścianę",
+        "originalTitle": "Through the Wall",
+        "director": "Maciej Sobieszczański",
+        "year": "2026",
+        "premiereDate": "2027-01-01",
+        "duration": "115",
+        "countries": "Polska",
+        "shortDesc": "<p>Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.</p>\n",
+        "lang": "pl",
+        "subtitlesLang": "",
+        "age": "16",
+        "credits": "reż. Maciej Sobieszczański <br>Polska <br>2026,115’",
+        "desc": "<p>Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.</p>\n",
+        "hall": "3",
+        "movieLink": "https://www.kinomuza.pl/movie/przez-sciane/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045419#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Przez ścianę",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/12/przez-sciane-2-800x450.jpg",
+        "description": "Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.",
+        "shortDescription": "Historia, która wydarzyła się naprawdę. W 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej.",
+        "genres": [
+          "Melodramat"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt33265399",
+            "url": "https://www.imdb.com/title/tt33265399/",
+            "rating": 6.9,
+            "votes": 38
+          },
+          "filmweb": {
+            "id": "10058563",
+            "url": "https://www.filmweb.pl/film/Przez+%C5%9Bcian%C4%99-2026-10058563",
+            "genres": [
+              "Melodramat"
+            ],
+            "rating": 7.4,
+            "votes": 1239
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/through_the_wall_2",
+            "title": "Through the Wall",
+            "year": "",
+            "directors": [
+              "Maciej Sobieszczanski"
+            ],
+            "criticsRating": null,
+            "criticsVotes": null,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "“Przez ścianę” to historia, która wydarzyła się naprawdę.\n\nW 1947 roku 27-letnia Wiesława Pajdak zostaje aresztowana i trafia do komunistycznego więzienia na Rakowieckiej. Kilka dni później do tego samego więzienia trafia 27-letni Jerzy Śmiechowski. Pewnej nocy rozpoczynają rozmowę przez ścianę za pomocą kodu Morse’a. Choć trudno w to uwierzyć, młodzi zakochują się w sobie. Po sześciu latach od poznania, po raz pierwszy widzą się “nażywo” podczas swojego ślubu w więzieniu.\n\nPo wyjściu na wolność żyją razem szczęśliwie przez 55 lat. To opowieść niezwykłego spotkania i miłości, która ocaliła ich oboje.",
+        "poster": "media/posters/502debb3eedbf96b4457.webp"
       }
     ]
   }

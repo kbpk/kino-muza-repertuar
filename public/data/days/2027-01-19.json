@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-19",
-  "updatedAt": "2026-12-29T17:56:07.428Z",
+  "updatedAt": "2026-12-30T17:41:57.834Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "21",
+    "id": "20",
     "date": "19.01",
-    "now": "2026-12-29 18:55:49",
+    "now": "2026-12-30 18:40:24",
     "info": [],
     "repertoire": [
       {
@@ -46,7 +46,7 @@
             "id": "tt43598591",
             "url": "https://www.imdb.com/title/tt43598591/",
             "rating": 7.8,
-            "votes": 370
+            "votes": 393
           },
           "filmweb": {
             "id": "10137233",
@@ -61,6 +61,71 @@
         },
         "longDescription": "Oparta na faktach, pokrzepiająca serce historia: przyjaźń nie zna granic (wiekowych)! \n\nCo łączy 31-letniego homoseksualnego uchodźcę i 101-letnią berlińską nestorkę? Odpowiedź brzmi: wspólne mieszkanie. Agnes potrzebuje Amira jako współlokatora, aby uniknąć przeprowadzki do domu spokojnej starości. \n\nTo, co początkowo jest jedynie pełnym sceptycyzmu układem z rozsądku, z czasem przeradza się w coś więcej, a oboje bohaterowie odnajdują oparcie, odwagę i nowe perspektywy na życie.",
         "poster": "media/posters/a977f7c58310f277a310.webp"
+      },
+      {
+        "hour": "20:00",
+        "datetime": "2027-01-19 20:00:00",
+        "title": "Werwulf",
+        "originalTitle": "",
+        "director": "Robert Eggers",
+        "year": "2026",
+        "premiereDate": "2027-01-08",
+        "duration": "120",
+        "countries": "USA, Wielka Brytania",
+        "shortDesc": "<div class=\"filmPosterSection__posterWrapper\">\n<div class=\"filmPosterSection__poster \">\n<div class=\"filmPosterSection__posterCount\" data-poster-count=\"20\">W XIII-wiecznej Anglii tajemnicza istota przemierza spowite mgłą tereny, a lokalne legendy zaczynają przerażająco urzeczywistniać się na oczach mieszkańców.</div>\n</div>\n</div>\n",
+        "lang": "en",
+        "subtitlesLang": "pl",
+        "age": "16",
+        "credits": "reż. Robert Eggers <br>USA, Wielka Brytania <br>2026,120’",
+        "desc": "<div class=\"filmPosterSection__posterWrapper\">\n<div class=\"filmPosterSection__poster \">\n<div class=\"filmPosterSection__posterCount\" data-poster-count=\"20\">W XIII-wiecznej Anglii tajemnicza istota przemierza spowite mgłą tereny, a lokalne legendy zaczynają przerażająco urzeczywistniać się na oczach mieszkańców.</div>\n</div>\n</div>\n",
+        "hall": "1",
+        "movieLink": "https://www.kinomuza.pl/movie/werwulf/",
+        "ticketLink": "https://estradapoznan.bilety24.pl/kup-bilety/?id=1045226#total",
+        "prePremier": false,
+        "tape35mm": false,
+        "ad": false,
+        "deaf": false,
+        "ticketPrice": "",
+        "ticketHalfPrice": "",
+        "alt": "Werwulf",
+        "thumb": "https://www.kinomuza.pl/content/uploads/2026/11/WERWULF-2-800x450.jpg",
+        "cycle": "dkf kamera",
+        "description": "W XIII-wiecznej Anglii tajemnicza istota przemierza spowite mgłą tereny, a lokalne legendy zaczynają przerażająco urzeczywistniać się na oczach mieszkańców.",
+        "shortDescription": "W XIII-wiecznej Anglii tajemnicza istota przemierza spowite mgłą tereny, a lokalne legendy zaczynają przerażająco urzeczywistniać się na oczach mieszkańców.",
+        "genres": [
+          "Horror"
+        ],
+        "external": {
+          "imdb": {
+            "id": "tt35514120",
+            "url": "https://www.imdb.com/title/tt35514120/",
+            "rating": 7.5,
+            "votes": 7897
+          },
+          "filmweb": {
+            "id": "10074424",
+            "url": "https://www.filmweb.pl/film/Werwulf-2026-10074424",
+            "genres": [
+              "Horror"
+            ],
+            "rating": 6.9,
+            "votes": 55
+          },
+          "rottenTomatoes": {
+            "url": "https://www.rottentomatoes.com/m/werwulf",
+            "title": "Werwulf",
+            "year": "2026",
+            "directors": [
+              "Robert Eggers"
+            ],
+            "criticsRating": null,
+            "criticsVotes": 178,
+            "audienceRating": null,
+            "audienceVotes": null
+          }
+        },
+        "longDescription": "W XIII-wiecznej Anglii tajemnicza istota przemierza spowite mgłą tereny, a lokalne legendy zaczynają przerażająco urzeczywistniać się na oczach mieszkańców.\n\nNowy film Roberta Eggersa realizowany przez Focus Features.\n\nScenariusz do nowego filmu „Werwulf” Eggers pisze razem z islandzkim poetą i prozaikiem – Sjónem, który również był współautorem scenariusza do „Wikinga”. Akcja horroru będzie się toczyła w XIII Anglii.\n\nW rolach głownych zobaczymy : Aarona Taylora-Johnsona, Willema Daffoe, Lily Rose-Depp.\n\nZarówno Eggers, jak i Sjón będą producentami filmu, a Chris i Eleanor Columbus producentami wykonawczymi.",
+        "poster": "media/posters/6ab77473df85362281a9.webp"
       }
     ]
   }

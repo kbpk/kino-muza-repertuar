@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-10",
-  "updatedAt": "2026-12-29T17:56:07.428Z",
+  "updatedAt": "2026-12-30T17:41:57.834Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "12",
+    "id": "11",
     "date": "10.01",
-    "now": "2026-12-29 18:55:25",
+    "now": "2026-12-30 18:39:21",
     "info": [],
     "repertoire": [
       {
@@ -50,7 +50,7 @@
               "Robert Eggers"
             ],
             "criticsRating": null,
-            "criticsVotes": 170,
+            "criticsVotes": 178,
             "audienceRating": null,
             "audienceVotes": null
           }

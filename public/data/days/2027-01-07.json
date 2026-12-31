@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-07",
-  "updatedAt": "2026-12-30T17:41:57.834Z",
+  "updatedAt": "2026-12-31T17:53:57.802Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "08",
+    "id": "07",
     "date": "07.01",
-    "now": "2026-12-30 18:38:58",
+    "now": "2026-12-31 18:51:33",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt33265399",
             "url": "https://www.imdb.com/title/tt33265399/",
             "rating": 6.9,
-            "votes": 38
+            "votes": 39
           },
           "filmweb": {
             "id": "10058563",
@@ -56,7 +56,7 @@
               "Melodramat"
             ],
             "rating": 7.4,
-            "votes": 1239
+            "votes": 1256
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/through_the_wall_2",
@@ -123,7 +123,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 3703
+            "votes": 3733
           },
           "rottenTomatoes": null
         },
@@ -168,7 +168,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.8,
-            "votes": 4898
+            "votes": 5511
           },
           "filmweb": {
             "id": "10127603",
@@ -177,7 +177,7 @@
               "Komedia"
             ],
             "rating": 7,
-            "votes": 2646
+            "votes": 2972
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -187,7 +187,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 221,
+            "criticsVotes": 225,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -234,7 +234,7 @@
             "id": "tt15799564",
             "url": "https://www.imdb.com/title/tt15799564/",
             "rating": 8.1,
-            "votes": 39520
+            "votes": 39721
           },
           "filmweb": {
             "id": "10075493",
@@ -244,7 +244,7 @@
               "Szpiegowski"
             ],
             "rating": 8,
-            "votes": 10253
+            "votes": 10366
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wild_horse_nine",
@@ -254,7 +254,7 @@
               "Martin McDonagh"
             ],
             "criticsRating": null,
-            "criticsVotes": 290,
+            "criticsVotes": 291,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -301,7 +301,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 22343
+            "votes": 22593
           },
           "filmweb": {
             "id": "10108008",
@@ -311,7 +311,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 3184
+            "votes": 3249
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -368,7 +368,7 @@
             "id": "tt33265399",
             "url": "https://www.imdb.com/title/tt33265399/",
             "rating": 6.9,
-            "votes": 38
+            "votes": 39
           },
           "filmweb": {
             "id": "10058563",
@@ -377,7 +377,7 @@
               "Melodramat"
             ],
             "rating": 7.4,
-            "votes": 1239
+            "votes": 1256
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/through_the_wall_2",
@@ -433,7 +433,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.8,
-            "votes": 4898
+            "votes": 5511
           },
           "filmweb": {
             "id": "10127603",
@@ -442,7 +442,7 @@
               "Komedia"
             ],
             "rating": 7,
-            "votes": 2646
+            "votes": 2972
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -452,7 +452,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 221,
+            "criticsVotes": 225,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -498,7 +498,7 @@
             "id": "tt33451014",
             "url": "https://www.imdb.com/title/tt33451014/",
             "rating": 7.2,
-            "votes": 5990
+            "votes": 6040
           },
           "filmweb": {
             "id": "10084250",
@@ -507,7 +507,7 @@
               "Dramat"
             ],
             "rating": 7.2,
-            "votes": 1342
+            "votes": 1372
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_beloved_2026",
@@ -564,7 +564,7 @@
             "id": "tt38058097",
             "url": "https://www.imdb.com/title/tt38058097/",
             "rating": 7.9,
-            "votes": 12714
+            "votes": 13130
           },
           "filmweb": {
             "id": "10120909",
@@ -573,8 +573,8 @@
               "Dramat",
               "Komedia"
             ],
-            "rating": 7.7,
-            "votes": 1009
+            "rating": 7.6,
+            "votes": 1049
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/club_kid",
@@ -584,7 +584,7 @@
               "Jordan Firstman"
             ],
             "criticsRating": null,
-            "criticsVotes": 190,
+            "criticsVotes": 191,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -633,7 +633,7 @@
               "Robert Eggers"
             ],
             "criticsRating": null,
-            "criticsVotes": 178,
+            "criticsVotes": 189,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -679,7 +679,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 22343
+            "votes": 22593
           },
           "filmweb": {
             "id": "10108008",
@@ -689,7 +689,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 3184
+            "votes": 3249
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -747,7 +747,7 @@
             "id": "tt38058097",
             "url": "https://www.imdb.com/title/tt38058097/",
             "rating": 7.9,
-            "votes": 12714
+            "votes": 13130
           },
           "filmweb": {
             "id": "10120909",
@@ -756,8 +756,8 @@
               "Dramat",
               "Komedia"
             ],
-            "rating": 7.7,
-            "votes": 1009
+            "rating": 7.6,
+            "votes": 1049
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/club_kid",
@@ -767,7 +767,7 @@
               "Jordan Firstman"
             ],
             "criticsRating": null,
-            "criticsVotes": 190,
+            "criticsVotes": 191,
             "audienceRating": null,
             "audienceVotes": null
           }

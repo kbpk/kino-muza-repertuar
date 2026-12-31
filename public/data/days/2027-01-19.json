@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-19",
-  "updatedAt": "2026-12-30T17:41:57.834Z",
+  "updatedAt": "2026-12-31T17:53:57.802Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "20",
+    "id": "19",
     "date": "19.01",
-    "now": "2026-12-30 18:40:24",
+    "now": "2026-12-31 18:53:19",
     "info": [],
     "repertoire": [
       {
@@ -46,7 +46,7 @@
             "id": "tt43598591",
             "url": "https://www.imdb.com/title/tt43598591/",
             "rating": 7.8,
-            "votes": 393
+            "votes": 402
           },
           "filmweb": {
             "id": "10137233",
@@ -100,7 +100,7 @@
             "id": "tt35514120",
             "url": "https://www.imdb.com/title/tt35514120/",
             "rating": 7.5,
-            "votes": 7897
+            "votes": 9492
           },
           "filmweb": {
             "id": "10074424",
@@ -108,8 +108,8 @@
             "genres": [
               "Horror"
             ],
-            "rating": 6.9,
-            "votes": 55
+            "rating": 7,
+            "votes": 96
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/werwulf",
@@ -119,7 +119,7 @@
               "Robert Eggers"
             ],
             "criticsRating": null,
-            "criticsVotes": 178,
+            "criticsVotes": 189,
             "audienceRating": null,
             "audienceVotes": null
           }

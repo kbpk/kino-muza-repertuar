@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "updatedAt": "2026-12-30T17:41:57.834Z",
+  "updatedAt": "2026-12-31T17:53:57.802Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "01",
+    "id": "00",
     "date": "31.12",
-    "now": "2026-12-30 18:38:42",
+    "now": "2026-12-31 18:51:18",
     "info": [],
     "repertoire": [
       {
@@ -507,7 +507,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.8,
-            "votes": 4898
+            "votes": 5511
           },
           "filmweb": {
             "id": "10127603",
@@ -516,7 +516,7 @@
               "Komedia"
             ],
             "rating": 7,
-            "votes": 2646
+            "votes": 2972
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -526,7 +526,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 221,
+            "criticsVotes": 225,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -565,25 +565,25 @@
         "description": "Rok 1969. Ambitny wydawca Rupert Murdoch przejmuje brytyjski dziennik „The Sun” i powierza jego prowadzenie bezkompromisowemu redaktorowi Larry&#8217;emu Lambowi.",
         "shortDescription": "Rok 1969. Ambitny wydawca Rupert Murdoch przejmuje brytyjski dziennik „The Sun” i powierza jego prowadzenie bezkompromisowemu redaktorowi Larry&#8217;emu Lambowi.",
         "genres": [
-          "Biograficzny",
-          "Dramat"
+          "Dramat",
+          "Biograficzny"
         ],
         "external": {
           "imdb": {
             "id": "tt37967547",
             "url": "https://www.imdb.com/title/tt37967547/",
             "rating": 6.9,
-            "votes": 1588
+            "votes": 1598
           },
           "filmweb": {
             "id": "10100972",
             "url": "https://www.filmweb.pl/film/Tabloid-2026-10100972",
             "genres": [
-              "Biograficzny",
-              "Dramat"
+              "Dramat",
+              "Biograficzny"
             ],
             "rating": 6.6,
-            "votes": 269
+            "votes": 275
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/ink_2026",
@@ -593,7 +593,7 @@
               "Danny Boyle"
             ],
             "criticsRating": null,
-            "criticsVotes": 130,
+            "criticsVotes": 131,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -639,7 +639,7 @@
             "id": "tt37363222",
             "url": "https://www.imdb.com/title/tt37363222/",
             "rating": 7.8,
-            "votes": 3150
+            "votes": 3181
           },
           "filmweb": {
             "id": "10112663",
@@ -648,7 +648,7 @@
               "Dramat"
             ],
             "rating": 7.8,
-            "votes": 601
+            "votes": 661
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/elsinore",

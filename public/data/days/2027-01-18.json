@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-18",
-  "updatedAt": "2026-12-30T17:41:57.834Z",
+  "updatedAt": "2026-12-31T17:53:57.802Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "19",
+    "id": "18",
     "date": "18.01",
-    "now": "2026-12-30 18:40:14",
+    "now": "2026-12-31 18:53:16",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt33888334",
             "url": "https://www.imdb.com/title/tt33888334/",
             "rating": 7.5,
-            "votes": 1759
+            "votes": 1761
           },
           "filmweb": {
             "id": "332273",

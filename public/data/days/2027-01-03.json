@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-03",
-  "updatedAt": "2026-12-31T17:53:57.802Z",
+  "updatedAt": "2027-01-02T00:08:23.683Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "03",
+    "id": "01",
     "date": "03.01",
-    "now": "2026-12-31 18:51:19",
+    "now": "2027-01-02 01:06:33",
     "info": [],
     "repertoire": [
       {
@@ -102,7 +102,7 @@
               "Dramat"
             ],
             "rating": 6,
-            "votes": 3733
+            "votes": 3752
           },
           "rottenTomatoes": null
         },
@@ -142,28 +142,28 @@
         "shortDescription": "Eliksir młodości w magicznym wywarze? Co może pójść nie tak! Czas na wielką afrykańską przygodę Asteriksa i Obeliksa, czyli najśmieszniejszych Galów świata.",
         "genres": [
           "Animacja",
+          "Przygodowy",
           "Familijny",
-          "Komedia",
-          "Przygodowy"
+          "Komedia"
         ],
         "external": {
           "imdb": {
             "id": "tt32243339",
             "url": "https://www.imdb.com/title/tt32243339/",
             "rating": 6.5,
-            "votes": 708
+            "votes": 735
           },
           "filmweb": {
             "id": "10053410",
             "url": "https://www.filmweb.pl/film/Asteriks+i+Obeliks%3A+Kr%C3%B3lestwo+Nubii-2026-10053410",
             "genres": [
               "Animacja",
+              "Przygodowy",
               "Familijny",
-              "Komedia",
-              "Przygodowy"
+              "Komedia"
             ],
             "rating": 6.5,
-            "votes": 868
+            "votes": 890
           },
           "rottenTomatoes": null
         },
@@ -207,7 +207,7 @@
             "id": "tt33451014",
             "url": "https://www.imdb.com/title/tt33451014/",
             "rating": 7.2,
-            "votes": 6040
+            "votes": 6086
           },
           "filmweb": {
             "id": "10084250",
@@ -216,7 +216,7 @@
               "Dramat"
             ],
             "rating": 7.2,
-            "votes": 1372
+            "votes": 1444
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_beloved_2026",
@@ -272,7 +272,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 22593
+            "votes": 22824
           },
           "filmweb": {
             "id": "10108008",
@@ -282,7 +282,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 3249
+            "votes": 3304
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -338,7 +338,7 @@
             "id": "tt39150043",
             "url": "https://www.imdb.com/title/tt39150043/",
             "rating": 7.5,
-            "votes": 252
+            "votes": 259
           },
           "filmweb": {
             "id": "10111401",
@@ -347,7 +347,7 @@
               "Dokumentalny"
             ],
             "rating": 7.5,
-            "votes": 335
+            "votes": 338
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/to_hold_a_mountain",
@@ -358,7 +358,7 @@
               "Petar Glomazić"
             ],
             "criticsRating": null,
-            "criticsVotes": 29,
+            "criticsVotes": 30,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -403,7 +403,7 @@
             "id": "tt35511966",
             "url": "https://www.imdb.com/title/tt35511966/",
             "rating": 8,
-            "votes": 27757
+            "votes": 28180
           },
           "filmweb": {
             "id": "10099866",
@@ -412,7 +412,7 @@
               "Dramat historyczny"
             ],
             "rating": 7.7,
-            "votes": 1887
+            "votes": 2005
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/la_bola_negra",
@@ -423,7 +423,7 @@
               "Javier Calvo"
             ],
             "criticsRating": null,
-            "criticsVotes": 220,
+            "criticsVotes": 222,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -468,7 +468,7 @@
             "id": "tt33451014",
             "url": "https://www.imdb.com/title/tt33451014/",
             "rating": 7.2,
-            "votes": 6040
+            "votes": 6086
           },
           "filmweb": {
             "id": "10084250",
@@ -477,7 +477,7 @@
               "Dramat"
             ],
             "rating": 7.2,
-            "votes": 1372
+            "votes": 1444
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_beloved_2026",
@@ -533,7 +533,7 @@
             "id": "tt38058097",
             "url": "https://www.imdb.com/title/tt38058097/",
             "rating": 7.9,
-            "votes": 13130
+            "votes": 13791
           },
           "filmweb": {
             "id": "10120909",
@@ -543,7 +543,7 @@
               "Komedia"
             ],
             "rating": 7.6,
-            "votes": 1049
+            "votes": 1207
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/club_kid",
@@ -602,7 +602,7 @@
               "Robert Eggers"
             ],
             "criticsRating": null,
-            "criticsVotes": 189,
+            "criticsVotes": 195,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -647,7 +647,7 @@
             "id": "tt33265399",
             "url": "https://www.imdb.com/title/tt33265399/",
             "rating": 6.9,
-            "votes": 39
+            "votes": 40
           },
           "filmweb": {
             "id": "10058563",
@@ -656,7 +656,7 @@
               "Melodramat"
             ],
             "rating": 7.4,
-            "votes": 1256
+            "votes": 1325
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/through_the_wall_2",
@@ -711,7 +711,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.8,
-            "votes": 5511
+            "votes": 6044
           },
           "filmweb": {
             "id": "10127603",
@@ -720,7 +720,7 @@
               "Komedia"
             ],
             "rating": 7,
-            "votes": 2972
+            "votes": 3114
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -730,7 +730,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 225,
+            "criticsVotes": 226,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -776,7 +776,7 @@
             "id": "tt38058097",
             "url": "https://www.imdb.com/title/tt38058097/",
             "rating": 7.9,
-            "votes": 13130
+            "votes": 13791
           },
           "filmweb": {
             "id": "10120909",
@@ -786,7 +786,7 @@
               "Komedia"
             ],
             "rating": 7.6,
-            "votes": 1049
+            "votes": 1207
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/club_kid",
@@ -841,7 +841,7 @@
             "id": "tt34718200",
             "url": "https://www.imdb.com/title/tt34718200/",
             "rating": 7.8,
-            "votes": 5511
+            "votes": 6044
           },
           "filmweb": {
             "id": "10127603",
@@ -850,7 +850,7 @@
               "Komedia"
             ],
             "rating": 7,
-            "votes": 2972
+            "votes": 3114
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_debut_2026",
@@ -860,7 +860,7 @@
               "Jesse Eisenberg"
             ],
             "criticsRating": null,
-            "criticsVotes": 225,
+            "criticsVotes": 226,
             "audienceRating": null,
             "audienceVotes": null
           }
@@ -905,7 +905,7 @@
             "id": "tt33265399",
             "url": "https://www.imdb.com/title/tt33265399/",
             "rating": 6.9,
-            "votes": 39
+            "votes": 40
           },
           "filmweb": {
             "id": "10058563",
@@ -914,7 +914,7 @@
               "Melodramat"
             ],
             "rating": 7.4,
-            "votes": 1256
+            "votes": 1325
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/through_the_wall_2",

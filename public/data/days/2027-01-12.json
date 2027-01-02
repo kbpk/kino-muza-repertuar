@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-12",
-  "updatedAt": "2026-12-31T17:53:57.802Z",
+  "updatedAt": "2027-01-02T00:08:23.683Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "12",
+    "id": "10",
     "date": "12.01",
-    "now": "2026-12-31 18:52:45",
+    "now": "2027-01-02 01:07:17",
     "info": [],
     "repertoire": [
       {
@@ -48,7 +48,7 @@
             "id": "tt0010323",
             "url": "https://www.imdb.com/title/tt0010323/",
             "rating": 8,
-            "votes": 77869
+            "votes": 77878
           },
           "filmweb": {
             "id": "30689",
@@ -58,7 +58,7 @@
               "Horror"
             ],
             "rating": 7.8,
-            "votes": 23111
+            "votes": 23110
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/the_cabinet_of_dr_caligari",

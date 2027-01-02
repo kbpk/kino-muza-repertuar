@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-26",
-  "updatedAt": "2026-12-31T17:53:57.802Z",
+  "updatedAt": "2027-01-02T00:08:23.683Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "26",
+    "id": "24",
     "date": "26.01",
-    "now": "2026-12-31 18:53:25",
+    "now": "2027-01-02 01:07:48",
     "info": [],
     "repertoire": [
       {
@@ -47,7 +47,7 @@
             "id": "tt0246578",
             "url": "https://www.imdb.com/title/tt0246578/",
             "rating": 8,
-            "votes": 928657
+            "votes": 928759
           },
           "filmweb": {
             "id": "5158",
@@ -56,7 +56,7 @@
               "Dramat"
             ],
             "rating": 7.7,
-            "votes": 219653
+            "votes": 219669
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/donnie_darko",

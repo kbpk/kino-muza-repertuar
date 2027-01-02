@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-20",
-  "updatedAt": "2026-12-31T17:53:57.802Z",
+  "updatedAt": "2027-01-02T00:08:23.683Z",
   "source": "https://www.kinomuza.pl/repertoire/day/",
   "day": {
-    "id": "20",
+    "id": "18",
     "date": "20.01",
-    "now": "2026-12-31 18:53:19",
+    "now": "2027-01-02 01:07:40",
     "info": [],
     "repertoire": [
       {
@@ -48,7 +48,7 @@
             "id": "tt29611136",
             "url": "https://www.imdb.com/title/tt29611136/",
             "rating": 7.2,
-            "votes": 22593
+            "votes": 22824
           },
           "filmweb": {
             "id": "10108008",
@@ -58,7 +58,7 @@
               "Komedia rom."
             ],
             "rating": 6.9,
-            "votes": 3249
+            "votes": 3304
           },
           "rottenTomatoes": {
             "url": "https://www.rottentomatoes.com/m/wicker",
@@ -107,8 +107,8 @@
         "description": "Żyjąc w ciągłej niepewności, uzdolniona Tilda musi podjąć trudną decyzję: czy ubiegać się o miejsce na studiach doktoranckich w Berlinie? Decyzję tę podejmuje nie tylko jako młoda studentka, ale także jedyna osoba, na której może polegać jej młodsza siostra.",
         "shortDescription": "Żyjąc w ciągłej niepewności, uzdolniona Tilda musi podjąć trudną decyzję: czy ubiegać się o miejsce na studiach doktoranckich w Berlinie? Decyzję tę podejmuje nie tylko jako młoda studentka, ale także jedyna osoba, na której może polegać jej młodsza siostra.",
         "genres": [
-          "Komedia",
-          "Dramat"
+          "Dramat",
+          "Komedia"
         ],
         "external": {
           "imdb": {
@@ -121,8 +121,8 @@
             "id": "10093251",
             "url": "https://www.filmweb.pl/film/22+d%C5%82ugo%C5%9Bci-2025-10093251",
             "genres": [
-              "Komedia",
-              "Dramat"
+              "Dramat",
+              "Komedia"
             ],
             "rating": 6.8,
             "votes": 26
@@ -173,7 +173,7 @@
               "Robert Eggers"
             ],
             "criticsRating": null,
-            "criticsVotes": 189,
+            "criticsVotes": 195,
             "audienceRating": null,
             "audienceVotes": null
           }
